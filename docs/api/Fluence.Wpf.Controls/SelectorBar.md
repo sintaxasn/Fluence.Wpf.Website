@@ -43,7 +43,7 @@ Creates a new `SelectorBar` instance.
 protected override DependencyObject GetContainerForItemOverride()
 ```
 
-Documentation inherited from the [ListBox API](../Fluence.Wpf.Controls/ListBox.md).
+Documentation inherited from the [ListBox API](ListBox.md).
 
 <a id="api-2e34c027a7a1"></a>
 
@@ -53,7 +53,7 @@ Documentation inherited from the [ListBox API](../Fluence.Wpf.Controls/ListBox.m
 protected override bool IsItemItsOwnContainerOverride(object item)
 ```
 
-Documentation inherited from the [ListBox API](../Fluence.Wpf.Controls/ListBox.md).
+Documentation inherited from the [ListBox API](ListBox.md).
 
 <a id="api-bed42ce8081e"></a>
 
@@ -63,7 +63,7 @@ Documentation inherited from the [ListBox API](../Fluence.Wpf.Controls/ListBox.m
 protected override void OnGotKeyboardFocus(KeyboardFocusChangedEventArgs e)
 ```
 
-Documentation inherited from the [ListBox API](../Fluence.Wpf.Controls/ListBox.md).
+Documentation inherited from the [ListBox API](ListBox.md).
 
 **Remarks:** WinUI's SelectorBar selects the current item, or the first one, when the bar takes focus with nothing selected (SelectorBar.cpp OnGotFocus), so a keyboard user never lands on a bar with no pill.
 
@@ -75,7 +75,7 @@ Documentation inherited from the [ListBox API](../Fluence.Wpf.Controls/ListBox.m
 protected override void OnSelectionChanged(SelectionChangedEventArgs e)
 ```
 
-Documentation inherited from the [ListBox API](../Fluence.Wpf.Controls/ListBox.md).
+Documentation inherited from the [ListBox API](ListBox.md).
 
 **Remarks:** The bar never settles with nothing selected. [SelectorBarItem](SelectorBarItem.md) already swallows the two deselect gestures WPF's [ListBox](ListBox.md) honours in `Single`, so this is the net under anything else that empties the selection: the item that just left is put back, because the pill is the page's current destination and WinUI's SelectorBar has no state without one.
 
@@ -87,7 +87,7 @@ Documentation inherited from the [ListBox API](../Fluence.Wpf.Controls/ListBox.m
 protected override void PrepareContainerForItemOverride(DependencyObject element, object item)
 ```
 
-Documentation inherited from the [ListBox API](../Fluence.Wpf.Controls/ListBox.md).
+Documentation inherited from the [ListBox API](ListBox.md).
 
 ## Related types
 

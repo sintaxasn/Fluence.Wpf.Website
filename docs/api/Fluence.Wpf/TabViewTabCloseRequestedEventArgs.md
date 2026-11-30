@@ -81,7 +81,7 @@ protected override void InvokeEventHandler(Delegate genericHandler, object gener
 
 Documentation inherited from the [`RoutedEventArgs` API](https://learn.microsoft.com/dotnet/api/system.windows.routedeventargs).
 
-**Remarks:** The routed event declares `EventHandler`1` rather than `RoutedEventHandler`, so the base implementation would fall back to `DynamicInvoke`. Casting here keeps dispatch a direct call.
+**Remarks:** The routed event declares `EventHandler` rather than `RoutedEventHandler`, so the base implementation would fall back to `DynamicInvoke`. Casting here keeps dispatch a direct call.
 
 ## Related types
 

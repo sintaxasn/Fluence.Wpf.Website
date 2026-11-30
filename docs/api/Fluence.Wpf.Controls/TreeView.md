@@ -29,6 +29,26 @@ Initializes a new instance of the [TreeView](TreeView.md) class.
 
 ## Properties
 
+<a id="api-46e7bffb00a4"></a>
+
+### DataSelectionAdapter
+
+```csharp
+public ITreeViewSelectionAdapter? DataSelectionAdapter { get; set; }
+```
+
+Gets or sets the optional data-owned selection contract. In Multiple mode this enables selection of unrealized descendants and virtualized scrolling.
+
+<a id="api-0357511a7bdc"></a>
+
+### IsDataSelectionActive
+
+```csharp
+public bool IsDataSelectionActive { get; }
+```
+
+Gets whether Multiple mode uses the data-owned selection contract.
+
 <a id="api-42457807b594"></a>
 
 ### SelectedItems
@@ -121,9 +141,39 @@ protected override void PrepareContainerForItemOverride(DependencyObject element
 
 Documentation inherited from the [`TreeView` API](https://learn.microsoft.com/dotnet/api/system.windows.controls.treeview).
 
+<a id="api-71cdf731d54c"></a>
+
+### RefreshDataSelection
+
+```csharp
+public void RefreshDataSelection()
+```
+
+Reconciles selection after an adapter-owned model change.
+
 ## Dependency property identifiers
 
 Use these identifiers with WPF property APIs. The matching CLR properties appear above when the control exposes them.
+
+<a id="api-dad747801294"></a>
+
+### DataSelectionAdapterProperty
+
+```csharp
+public static readonly DependencyProperty DataSelectionAdapterProperty
+```
+
+Identifies [DataSelectionAdapter](TreeView.md#api-46e7bffb00a4).
+
+<a id="api-2044cc9f1663"></a>
+
+### IsDataSelectionActiveProperty
+
+```csharp
+public static readonly DependencyProperty IsDataSelectionActiveProperty
+```
+
+Identifies the read-only [IsDataSelectionActive](TreeView.md#api-0357511a7bdc) property.
 
 <a id="api-9239c9d40c13"></a>
 
@@ -137,4 +187,5 @@ Identifies the [SelectionMode](TreeView.md#api-8f030bfa4eb8) dependency property
 
 ## Related types
 
+- [Fluence.Wpf.Controls.ITreeViewSelectionAdapter](ITreeViewSelectionAdapter.md)
 - [Fluence.Wpf.TreeViewSelectionMode](../Fluence.Wpf/TreeViewSelectionMode.md)

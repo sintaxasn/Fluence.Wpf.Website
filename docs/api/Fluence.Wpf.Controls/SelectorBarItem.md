@@ -65,7 +65,7 @@ Gets or sets the label shown beside the optional [Icon](SelectorBarItem.md#api-f
 public override void OnApplyTemplate()
 ```
 
-Documentation inherited from the [ListBoxItem API](../Fluence.Wpf.Controls/ListBoxItem.md).
+Documentation inherited from the [ListBoxItem API](ListBoxItem.md).
 
 <a id="api-dcb70caeb0f4"></a>
 
@@ -75,7 +75,7 @@ Documentation inherited from the [ListBoxItem API](../Fluence.Wpf.Controls/ListB
 protected override AutomationPeer OnCreateAutomationPeer()
 ```
 
-Documentation inherited from the [ListBoxItem API](../Fluence.Wpf.Controls/ListBoxItem.md).
+Documentation inherited from the [ListBoxItem API](ListBoxItem.md).
 
 <a id="api-301eae71b6e8"></a>
 
@@ -85,7 +85,7 @@ Documentation inherited from the [ListBoxItem API](../Fluence.Wpf.Controls/ListB
 protected override void OnPreviewKeyDown(KeyEventArgs e)
 ```
 
-Documentation inherited from the [ListBoxItem API](../Fluence.Wpf.Controls/ListBoxItem.md).
+Documentation inherited from the [ListBoxItem API](ListBoxItem.md).
 
 **Remarks:** The keyboard half of the same gesture: Ctrl+Space toggles selection on a WPF [ListBoxItem](ListBoxItem.md), and toggling off is what WinUI does not offer.
 
@@ -97,7 +97,7 @@ Documentation inherited from the [ListBoxItem API](../Fluence.Wpf.Controls/ListB
 protected override void OnPreviewMouseLeftButtonDown(MouseButtonEventArgs e)
 ```
 
-Documentation inherited from the [ListBoxItem API](../Fluence.Wpf.Controls/ListBoxItem.md).
+Documentation inherited from the [ListBoxItem API](ListBoxItem.md).
 
 **Remarks:** Swallows the Ctrl+Click deselect gesture on the item that already carries the pill. WPF's [ListBox](ListBox.md) honours it even in `Single`, which would leave the bar with no selection at all; WinUI's SelectorBar has no deselect gesture, and the pill is the page's current destination. Ctrl+Click on any other item still moves the selection there.
 
@@ -109,7 +109,7 @@ Documentation inherited from the [ListBoxItem API](../Fluence.Wpf.Controls/ListB
 protected override void OnSelected(RoutedEventArgs e)
 ```
 
-Documentation inherited from the [ListBoxItem API](../Fluence.Wpf.Controls/ListBoxItem.md).
+Documentation inherited from the [ListBoxItem API](ListBoxItem.md).
 
 <a id="api-6eebc5036af5"></a>
 
@@ -119,7 +119,7 @@ Documentation inherited from the [ListBoxItem API](../Fluence.Wpf.Controls/ListB
 protected override void OnUnselected(RoutedEventArgs e)
 ```
 
-Documentation inherited from the [ListBoxItem API](../Fluence.Wpf.Controls/ListBoxItem.md).
+Documentation inherited from the [ListBoxItem API](ListBoxItem.md).
 
 ## Dependency property identifiers
 

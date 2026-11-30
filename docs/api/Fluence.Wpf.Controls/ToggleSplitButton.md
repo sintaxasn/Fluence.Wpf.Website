@@ -49,7 +49,7 @@ Gets or sets a value indicating whether the toggle split button is checked. A pr
 protected override AutomationPeer OnCreateAutomationPeer()
 ```
 
-Documentation inherited from the [SplitButton API](../Fluence.Wpf.Controls/SplitButton.md).
+Documentation inherited from the [SplitButton API](SplitButton.md).
 
 <a id="api-96508486331d"></a>
 

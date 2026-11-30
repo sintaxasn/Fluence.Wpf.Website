@@ -2,6 +2,7 @@
 
 ## Types
 
+- [EnumValuesExtension](EnumValuesExtension.md)
 - [ThemeDictionary](ThemeDictionary.md)
 - [ThemeResourceDictionary](ThemeResourceDictionary.md)
 - [ThemeResourceDictionaryCollection](ThemeResourceDictionaryCollection.md)

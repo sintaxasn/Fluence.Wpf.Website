@@ -91,7 +91,7 @@ Gets or sets the data template for the on-state content.
 public override void OnApplyTemplate()
 ```
 
-Documentation inherited from the [ToggleButton API](../Fluence.Wpf.Controls/ToggleButton.md).
+Documentation inherited from the [ToggleButton API](ToggleButton.md).
 
 <a id="api-6b46379a8e8f"></a>
 
@@ -101,7 +101,7 @@ Documentation inherited from the [ToggleButton API](../Fluence.Wpf.Controls/Togg
 protected override void OnChecked(RoutedEventArgs e)
 ```
 
-Documentation inherited from the [ToggleButton API](../Fluence.Wpf.Controls/ToggleButton.md).
+Documentation inherited from the [ToggleButton API](ToggleButton.md).
 
 <a id="api-812c7fbd6d24"></a>
 
@@ -111,7 +111,7 @@ Documentation inherited from the [ToggleButton API](../Fluence.Wpf.Controls/Togg
 protected override AutomationPeer OnCreateAutomationPeer()
 ```
 
-Documentation inherited from the [ToggleButton API](../Fluence.Wpf.Controls/ToggleButton.md).
+Documentation inherited from the [ToggleButton API](ToggleButton.md).
 
 <a id="api-56187002c0db"></a>
 
@@ -121,7 +121,7 @@ Documentation inherited from the [ToggleButton API](../Fluence.Wpf.Controls/Togg
 protected override void OnIndeterminate(RoutedEventArgs e)
 ```
 
-Documentation inherited from the [ToggleButton API](../Fluence.Wpf.Controls/ToggleButton.md).
+Documentation inherited from the [ToggleButton API](ToggleButton.md).
 
 <a id="api-c198bfa5d38b"></a>
 
@@ -131,7 +131,7 @@ Documentation inherited from the [ToggleButton API](../Fluence.Wpf.Controls/Togg
 protected override void OnUnchecked(RoutedEventArgs e)
 ```
 
-Documentation inherited from the [ToggleButton API](../Fluence.Wpf.Controls/ToggleButton.md).
+Documentation inherited from the [ToggleButton API](ToggleButton.md).
 
 ## Dependency property identifiers
 

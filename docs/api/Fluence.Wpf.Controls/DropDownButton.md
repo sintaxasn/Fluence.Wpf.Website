@@ -89,7 +89,7 @@ Closes the dropdown flyout popup if it is open. WinUI's `DropDownButton` hosts a
 public override void OnApplyTemplate()
 ```
 
-Documentation inherited from the [ToggleButton API](../Fluence.Wpf.Controls/ToggleButton.md).
+Documentation inherited from the [ToggleButton API](ToggleButton.md).
 
 <a id="api-441d0e3d94c4"></a>
 
@@ -99,7 +99,7 @@ Documentation inherited from the [ToggleButton API](../Fluence.Wpf.Controls/Togg
 protected override AutomationPeer OnCreateAutomationPeer()
 ```
 
-Documentation inherited from the [ToggleButton API](../Fluence.Wpf.Controls/ToggleButton.md).
+Documentation inherited from the [ToggleButton API](ToggleButton.md).
 
 <a id="api-3dd87e76b2bd"></a>
 
@@ -109,7 +109,7 @@ Documentation inherited from the [ToggleButton API](../Fluence.Wpf.Controls/Togg
 protected override void OnPropertyChanged(DependencyPropertyChangedEventArgs e)
 ```
 
-Documentation inherited from the [ToggleButton API](../Fluence.Wpf.Controls/ToggleButton.md).
+Documentation inherited from the [ToggleButton API](ToggleButton.md).
 
 ## Dependency property identifiers
 

@@ -176,9 +176,57 @@
       "provenance": "source-generated"
     },
     {
+      "path": "docs/api/Fluence.Wpf.Collections/IIncrementalPageSource-1.md",
+      "kind": "reference",
+      "sha256": "a8ee8ccbbb1499ec388eb3c9e6887e917a43e3ef501f74f31ccc2d419108a5af",
+      "provenance": "source-generated"
+    },
+    {
+      "path": "docs/api/Fluence.Wpf.Collections/IncrementalLoadingCollection-1.md",
+      "kind": "reference",
+      "sha256": "91f7d6b7f8d35927d854866b9b7e47cbdc8b1a7081ce6e0dffb538e685d61eae",
+      "provenance": "source-generated"
+    },
+    {
+      "path": "docs/api/Fluence.Wpf.Collections/IncrementalPage-1.md",
+      "kind": "reference",
+      "sha256": "3ff31d5531c7d13ac121ad91604db1026c32cfa5d91021f05e87f95eea378e79",
+      "provenance": "source-generated"
+    },
+    {
+      "path": "docs/api/Fluence.Wpf.Collections/index.md",
+      "kind": "reference",
+      "sha256": "dfe05fe95e433f4bf65487603b2cb3e2ce3efa25b5cdbd831536452f7ca7a503",
+      "provenance": "source-generated"
+    },
+    {
+      "path": "docs/api/Fluence.Wpf.Commands/KeyboardAccelerator.md",
+      "kind": "reference",
+      "sha256": "8d9a2b361fe62935e7323efbcf2f7d245eb43e0ad875a9e77864df63d16d1ff5",
+      "provenance": "source-generated"
+    },
+    {
+      "path": "docs/api/Fluence.Wpf.Commands/KeyboardAccelerators.md",
+      "kind": "reference",
+      "sha256": "55c381ce2254e4dc26bfac8e494cee8809d3487f2684e8f3cd5ee224c0fe74dc",
+      "provenance": "source-generated"
+    },
+    {
+      "path": "docs/api/Fluence.Wpf.Commands/index.md",
+      "kind": "reference",
+      "sha256": "cf14c1699f140c28e09559bc60d33c619def205ba262b593a34abbafe9eae516",
+      "provenance": "source-generated"
+    },
+    {
       "path": "docs/api/Fluence.Wpf.Controls/AcrylicElement.md",
       "kind": "reference",
       "sha256": "747272398cc333e3d4decc02617dd4bc5c113c5e22184c719f108aaa851c9351",
+      "provenance": "source-generated"
+    },
+    {
+      "path": "docs/api/Fluence.Wpf.Controls/AnimatedIcon.md",
+      "kind": "reference",
+      "sha256": "5d024cce72452b88805fe53596bb14a7936652d86e8e03e024ba3b3f847d7361",
       "provenance": "source-generated"
     },
     {
@@ -188,9 +236,15 @@
       "provenance": "source-generated"
     },
     {
+      "path": "docs/api/Fluence.Wpf.Controls/AppBarToggleButton.md",
+      "kind": "reference",
+      "sha256": "d6900c8969b8d11cc8b648236f69abb3ec1625bc7f4f0b4be5640076ada30925",
+      "provenance": "source-generated"
+    },
+    {
       "path": "docs/api/Fluence.Wpf.Controls/AutoSuggestBox.md",
       "kind": "reference",
-      "sha256": "d982c18e3d26e06ad07fc3d1c4ef2a379293e22a4812f3d98394b8c4226834b3",
+      "sha256": "71b06b08ea35ca7079c75b8790809645344e5b6c47d6887b1a4e4a848c8ba77f",
       "provenance": "source-generated"
     },
     {
@@ -202,7 +256,7 @@
     {
       "path": "docs/api/Fluence.Wpf.Controls/BreadcrumbBar.md",
       "kind": "reference",
-      "sha256": "af7f3bf57a8ab34b20cae6b340935ef99aaf7ac10d48c3edfccbc258188ce171",
+      "sha256": "02186fec82a837719db9554f9ed0aa79c84be83564a240667fbdf28a083113df",
       "provenance": "source-generated"
     },
     {
@@ -232,13 +286,25 @@
     {
       "path": "docs/api/Fluence.Wpf.Controls/ColorPicker.md",
       "kind": "reference",
-      "sha256": "12f98c9773ddef1345fe4dbaeabcd2bc35c925552ef2ccd6632a93b95ec72e1d",
+      "sha256": "24f1199b4064a70d9f4e1bd7ee853023ed1959f3257b7c624502dcfaf91512db",
+      "provenance": "source-generated"
+    },
+    {
+      "path": "docs/api/Fluence.Wpf.Controls/ColorPickerButton.md",
+      "kind": "reference",
+      "sha256": "724af8074b55fe74a53393bddcf9fcaa613772ccd619ee035af2392c0fb9549e",
       "provenance": "source-generated"
     },
     {
       "path": "docs/api/Fluence.Wpf.Controls/ComboBox.md",
       "kind": "reference",
       "sha256": "b5b509c9f6e46402c68473ee18952ea110621535404486062051c763f97e5b94",
+      "provenance": "source-generated"
+    },
+    {
+      "path": "docs/api/Fluence.Wpf.Controls/CommandBar.md",
+      "kind": "reference",
+      "sha256": "dbb430186bb2aab282359e882e75ff6c7382fd16997b6105665b699ff152598d",
       "provenance": "source-generated"
     },
     {
@@ -254,6 +320,18 @@
       "provenance": "source-generated"
     },
     {
+      "path": "docs/api/Fluence.Wpf.Controls/CommandBarItem.md",
+      "kind": "reference",
+      "sha256": "92e707d6a99a1d80a2496b614c7e58209ddcecf7b45739f1da9e3f72f1211572",
+      "provenance": "source-generated"
+    },
+    {
+      "path": "docs/api/Fluence.Wpf.Controls/CommandBarItemCollection.md",
+      "kind": "reference",
+      "sha256": "f5e8ece118b003aa0b8f52649a37803d4603e95b2458c7d2a8fe6908950814f1",
+      "provenance": "source-generated"
+    },
+    {
       "path": "docs/api/Fluence.Wpf.Controls/ContentDialog.md",
       "kind": "reference",
       "sha256": "398cb8f6542b3831f367ea58634f6e1f13cf5a284226ba0136451ec0a55ff6ac",
@@ -266,15 +344,21 @@
       "provenance": "source-generated"
     },
     {
+      "path": "docs/api/Fluence.Wpf.Controls/ControlSizeTrigger.md",
+      "kind": "reference",
+      "sha256": "865b4c6c2696d4b87098a794ad6500b5c39a6ab7d953fc6959963c3c4a37b7ca",
+      "provenance": "source-generated"
+    },
+    {
       "path": "docs/api/Fluence.Wpf.Controls/DataGrid.md",
       "kind": "reference",
-      "sha256": "9c668b2bbf40f0d5c2438a089424f8bbef68cdd811890a2f2f13f1eadd9fec9d",
+      "sha256": "843493d42c0fd824da6ebc478dbc3cc9c0bbb09a3501f1a1524ec301930ba69e",
       "provenance": "source-generated"
     },
     {
       "path": "docs/api/Fluence.Wpf.Controls/DatePicker.md",
       "kind": "reference",
-      "sha256": "db4fb61b3760bb19787ad0d2fefb606c599017fa447ec31ff5c71597eca40ad2",
+      "sha256": "49721939a0e310ee0cd0ae5ac2534cddf691cd4c59c53173dc548217f1817fe6",
       "provenance": "source-generated"
     },
     {
@@ -286,13 +370,19 @@
     {
       "path": "docs/api/Fluence.Wpf.Controls/DropDownButton.md",
       "kind": "reference",
-      "sha256": "0e294721dedbb503720737d991a68e868ae687a23734bf3004c58024307888e7",
+      "sha256": "3d6e8fdd731834829302ae90d97423b3fde9a5006afb2f43f24cf8329466f0eb",
       "provenance": "source-generated"
     },
     {
       "path": "docs/api/Fluence.Wpf.Controls/Expander.md",
       "kind": "reference",
-      "sha256": "a8f0d3c8b28677b0e3f055c8d7fd69d65752d58b529f93b94a0e97271e988dcf",
+      "sha256": "c644ac7c94a50431c4644ad3f754ab75c0ba2cf98806b7f5fbb4f1390806508e",
+      "provenance": "source-generated"
+    },
+    {
+      "path": "docs/api/Fluence.Wpf.Controls/FlipView.md",
+      "kind": "reference",
+      "sha256": "1609edcf51f12fbfd629a790f56eff9b4db507ccc92fe0806e8584974163392b",
       "provenance": "source-generated"
     },
     {
@@ -332,9 +422,27 @@
       "provenance": "source-generated"
     },
     {
+      "path": "docs/api/Fluence.Wpf.Controls/ITreeViewSelectionAdapter.md",
+      "kind": "reference",
+      "sha256": "7caf8e31177a263348debeee5d0f6500492455ea174b992be81d920a84b33525",
+      "provenance": "source-generated"
+    },
+    {
+      "path": "docs/api/Fluence.Wpf.Controls/IconSourceElement.md",
+      "kind": "reference",
+      "sha256": "6ade62e60a3453c89147e911b446bce219287b18a8710f41fc78d416c5fc2a72",
+      "provenance": "source-generated"
+    },
+    {
       "path": "docs/api/Fluence.Wpf.Controls/Image.md",
       "kind": "reference",
       "sha256": "84ae4d1fa37aadb10882487e0c30c802b6035ab1c68e55aee4edd85c14bec764",
+      "provenance": "source-generated"
+    },
+    {
+      "path": "docs/api/Fluence.Wpf.Controls/ImageCropper.md",
+      "kind": "reference",
+      "sha256": "b2e74f156540fcc85afe1a1003f70b0c41dc8918782208ad39801cfb04543896",
       "provenance": "source-generated"
     },
     {
@@ -347,6 +455,12 @@
       "path": "docs/api/Fluence.Wpf.Controls/InfoBar.md",
       "kind": "reference",
       "sha256": "7277e6d678f47c1c17ad632232f39eef09294caabe01b019887036a6df837e38",
+      "provenance": "source-generated"
+    },
+    {
+      "path": "docs/api/Fluence.Wpf.Controls/ItemContainer.md",
+      "kind": "reference",
+      "sha256": "ba05120bb0ee56affc6ac96c5d317b4746e06d71eb95f1b376f630b853cea93f",
       "provenance": "source-generated"
     },
     {
@@ -368,6 +482,12 @@
       "provenance": "source-generated"
     },
     {
+      "path": "docs/api/Fluence.Wpf.Controls/ListViewExtensions.md",
+      "kind": "reference",
+      "sha256": "8c6537a4696c71c07c6b1d23d63f9a3ed1e9053ca37331c2e62932afa69d4a84",
+      "provenance": "source-generated"
+    },
+    {
       "path": "docs/api/Fluence.Wpf.Controls/Menu.md",
       "kind": "reference",
       "sha256": "3b0c8ecb9c800e7c8a0a2e3620e2d397450df1cea6d9ffdcb54f3b376f5402db",
@@ -380,6 +500,18 @@
       "provenance": "source-generated"
     },
     {
+      "path": "docs/api/Fluence.Wpf.Controls/MetadataControl.md",
+      "kind": "reference",
+      "sha256": "c358cbf80b14f5fb56fa5711e661a7b13bc68e62516443410d649d60078f042d",
+      "provenance": "source-generated"
+    },
+    {
+      "path": "docs/api/Fluence.Wpf.Controls/MetadataItem.md",
+      "kind": "reference",
+      "sha256": "409fcacc80b34d36330d4491cd409b76d3770a36e4ccdcd829cbf44abd6ee764",
+      "provenance": "source-generated"
+    },
+    {
       "path": "docs/api/Fluence.Wpf.Controls/NavigationView.md",
       "kind": "reference",
       "sha256": "f5908ccf7c1e96db4e88e40d93cff8f2bca379ac2416f2b069edf434f3fe33b1",
@@ -388,7 +520,7 @@
     {
       "path": "docs/api/Fluence.Wpf.Controls/NavigationViewItem.md",
       "kind": "reference",
-      "sha256": "34b039e268d52073c74300808c4c41517c1e13ada519bc6fe1d82cb477cca8e7",
+      "sha256": "3a490274fc8af29ac817f3887e433eff2206c703e36b907a2d4d3af4b95da223",
       "provenance": "source-generated"
     },
     {
@@ -406,7 +538,7 @@
     {
       "path": "docs/api/Fluence.Wpf.Controls/NumberBox.md",
       "kind": "reference",
-      "sha256": "2664466429abcfaa15d9927381c512cf4ff7c7948befad68ebfce1832952305e",
+      "sha256": "8405a516411bcc8f0e51090638f015f8fbde6b397fc3300f4190738ff1fc36d3",
       "provenance": "source-generated"
     },
     {
@@ -440,21 +572,57 @@
       "provenance": "source-generated"
     },
     {
+      "path": "docs/api/Fluence.Wpf.Controls/PropertySizer.md",
+      "kind": "reference",
+      "sha256": "c9400596e93d92f43570d4a903a9688059d765f42c7e69041873bf855a224291",
+      "provenance": "source-generated"
+    },
+    {
       "path": "docs/api/Fluence.Wpf.Controls/RadioButton.md",
       "kind": "reference",
       "sha256": "cdd971d1fea7718a20b99025e5496d1c77c7cd06e36ef422ad679b260535d537",
       "provenance": "source-generated"
     },
     {
+      "path": "docs/api/Fluence.Wpf.Controls/RadioButtons.md",
+      "kind": "reference",
+      "sha256": "cd1be1b08b848a43a0ac8b1367be757507175072d9ee9b5a656e383f3f89f507",
+      "provenance": "source-generated"
+    },
+    {
+      "path": "docs/api/Fluence.Wpf.Controls/RadioMenuFlyoutItem.md",
+      "kind": "reference",
+      "sha256": "4390480d338c16ff055c44f4fdb00f639a71dafcdd88e5cb5ed17ccfaabd86b9",
+      "provenance": "source-generated"
+    },
+    {
+      "path": "docs/api/Fluence.Wpf.Controls/RangeSelector.md",
+      "kind": "reference",
+      "sha256": "f92ea298cae15137647aabfad7c383a1d9b5e133df206d094d420dccc0fc816b",
+      "provenance": "source-generated"
+    },
+    {
       "path": "docs/api/Fluence.Wpf.Controls/RatingControl.md",
       "kind": "reference",
-      "sha256": "f00374cc5572fc8d102729375157630bbef673dde7814f3968afb49d286c3fd7",
+      "sha256": "07c5311d119fb88ed54fe4110762cd901d68de0763029b7ecad993f7c9bbca90",
+      "provenance": "source-generated"
+    },
+    {
+      "path": "docs/api/Fluence.Wpf.Controls/RelativePanel.md",
+      "kind": "reference",
+      "sha256": "10486e39d1ec5f5560d7422a4be626e9233adbe6bc0718510d8bb31985563e8a",
       "provenance": "source-generated"
     },
     {
       "path": "docs/api/Fluence.Wpf.Controls/RepeatButton.md",
       "kind": "reference",
       "sha256": "f2d510ffecae03eb4ac9ec23260408bbd006b52d6fd89ca49eebb96bef629731",
+      "provenance": "source-generated"
+    },
+    {
+      "path": "docs/api/Fluence.Wpf.Controls/RichTextEditor.md",
+      "kind": "reference",
+      "sha256": "d21ae1377807b429c03b9aa36fab9876334906e5e65633ed96c0c12e69138358",
       "provenance": "source-generated"
     },
     {
@@ -466,13 +634,13 @@
     {
       "path": "docs/api/Fluence.Wpf.Controls/SelectorBar.md",
       "kind": "reference",
-      "sha256": "8aa4eb029b558156bcba9c853dee4fd58ce2e98eac6ace2033430ddca0732efb",
+      "sha256": "3318c696e29120a1cb7271c2a98f1aae59731cbf00692411b63b34251525516d",
       "provenance": "source-generated"
     },
     {
       "path": "docs/api/Fluence.Wpf.Controls/SelectorBarItem.md",
       "kind": "reference",
-      "sha256": "323f3587c9918a4b9c043aa415fc6b24a899d7d35dec7790d4beeaec75e82492",
+      "sha256": "c692d62c6a7655aa41c574f00eee7229480d89442e533b4f7929fc81ed0761dd",
       "provenance": "source-generated"
     },
     {
@@ -482,9 +650,27 @@
       "provenance": "source-generated"
     },
     {
+      "path": "docs/api/Fluence.Wpf.Controls/SettingsCard.md",
+      "kind": "reference",
+      "sha256": "86ff82aa40cce23e4f6f29a31f716befed0b9e9805c0f50963e467a39937ae22",
+      "provenance": "source-generated"
+    },
+    {
+      "path": "docs/api/Fluence.Wpf.Controls/SettingsExpander.md",
+      "kind": "reference",
+      "sha256": "f014cb46eed42f898e1d656057d7ac7437b28cd87fb5ead67f383f39c5e35ffe",
+      "provenance": "source-generated"
+    },
+    {
+      "path": "docs/api/Fluence.Wpf.Controls/Shimmer.md",
+      "kind": "reference",
+      "sha256": "6c35d76b45b93dd3166f97086466feee9f10abdb2b901a30390b5f6b1d8d7f4f",
+      "provenance": "source-generated"
+    },
+    {
       "path": "docs/api/Fluence.Wpf.Controls/SlideNavigationPresenter.md",
       "kind": "reference",
-      "sha256": "e506c6c0bc72f4f6a7983ee8e15ec84a56172d59d14c747a4f1f3057c64fdf70",
+      "sha256": "cc654595a895e898de6fe1c82f2aa6944e2d564f74271e3554fc1345b455d774",
       "provenance": "source-generated"
     },
     {
@@ -496,7 +682,13 @@
     {
       "path": "docs/api/Fluence.Wpf.Controls/SmoothScrollViewer.md",
       "kind": "reference",
-      "sha256": "cf16fb28eb9154d646821d256d2c359a2657790d8d5fee194bae33aa868125ed",
+      "sha256": "5d1cc6746ddd6fb3664f785e61d4d580a7250fc4432feb7b8b3baac78f8d6708",
+      "provenance": "source-generated"
+    },
+    {
+      "path": "docs/api/Fluence.Wpf.Controls/SpacedWrapPanel.md",
+      "kind": "reference",
+      "sha256": "ee829c650a09e8855137d295686a88e282b07e4710120e8ffe9efd34c17d6696",
       "provenance": "source-generated"
     },
     {
@@ -506,15 +698,39 @@
       "provenance": "source-generated"
     },
     {
+      "path": "docs/api/Fluence.Wpf.Controls/SplitView.md",
+      "kind": "reference",
+      "sha256": "c36b2cc829b91a4a30818a0f962cb6495113444e12cda3d435d94cb11e92fcb9",
+      "provenance": "source-generated"
+    },
+    {
       "path": "docs/api/Fluence.Wpf.Controls/StackPanel.md",
       "kind": "reference",
       "sha256": "c282fe679fe18b2017eb0ee0039a600a23a7f584c669f6ba9ecbce50f13300ca",
       "provenance": "source-generated"
     },
     {
+      "path": "docs/api/Fluence.Wpf.Controls/StaggeredPanel.md",
+      "kind": "reference",
+      "sha256": "8ce7df98416225396cb9600ff93338c55949c1922f147e8546705427a612a7e5",
+      "provenance": "source-generated"
+    },
+    {
+      "path": "docs/api/Fluence.Wpf.Controls/SwitchCase.md",
+      "kind": "reference",
+      "sha256": "ca3705bfea631390d34f6cde5525b1de3b9046cc0364a899db82316fc7ea150c",
+      "provenance": "source-generated"
+    },
+    {
+      "path": "docs/api/Fluence.Wpf.Controls/SwitchPresenter.md",
+      "kind": "reference",
+      "sha256": "ce8c4777bb6bf80ad76bfad6ade48e869833671c757a20395cf354d30a0ee065",
+      "provenance": "source-generated"
+    },
+    {
       "path": "docs/api/Fluence.Wpf.Controls/TabView.md",
       "kind": "reference",
-      "sha256": "d0b575b9f662f91e5a34fed592bc171c3898ecfaa69e2d23e0a8fe073abb23ff",
+      "sha256": "37c246e6c4f673ceeea6d9cac329c105b1ec2aa41bfc62b1bbd11abeed99e853",
       "provenance": "source-generated"
     },
     {
@@ -548,9 +764,15 @@
       "provenance": "source-generated"
     },
     {
+      "path": "docs/api/Fluence.Wpf.Controls/TextBoxExtensions.md",
+      "kind": "reference",
+      "sha256": "c76cbdce2e4ff14798bcae8241328643d09310da53fe85ada38f2590926a003d",
+      "provenance": "source-generated"
+    },
+    {
       "path": "docs/api/Fluence.Wpf.Controls/TimePicker.md",
       "kind": "reference",
-      "sha256": "a64b53761418c8743b90cb5bb853cdd694c9a29fe6006a8fd89a7fa36a82216d",
+      "sha256": "2d9c537bae3e018fa92fdf12c916dee73c86408f00b7ca8cfee732e48ffb47a6",
       "provenance": "source-generated"
     },
     {
@@ -568,13 +790,19 @@
     {
       "path": "docs/api/Fluence.Wpf.Controls/ToggleSplitButton.md",
       "kind": "reference",
-      "sha256": "69475f642c8ae363bda1a069d0ce68149aea35d99a433041a3d61800cca0c80f",
+      "sha256": "2008c43a8567fc694dbc7cb5e034171322a9e711628c890033b977c02473fd25",
       "provenance": "source-generated"
     },
     {
       "path": "docs/api/Fluence.Wpf.Controls/ToggleSwitch.md",
       "kind": "reference",
-      "sha256": "c8bf9147c0d18c4549fdace34660158e57a6b536e5c413ee7ae7896a4f7fb1d2",
+      "sha256": "e0a579872f2d316c88d22bcabe0da2bb9afe6bae1e2b7bff0308667d115f6a2a",
+      "provenance": "source-generated"
+    },
+    {
+      "path": "docs/api/Fluence.Wpf.Controls/TokenizingTextBox.md",
+      "kind": "reference",
+      "sha256": "66d091fb0707cc10da6c068aa0a83952a2eaa24cf0a2794f036395895262bdc8",
       "provenance": "source-generated"
     },
     {
@@ -586,7 +814,7 @@
     {
       "path": "docs/api/Fluence.Wpf.Controls/TreeView.md",
       "kind": "reference",
-      "sha256": "9696d95cab47b192ae373246372a51b5f60e6b1394877d0dba47f8a101f10620",
+      "sha256": "69f4e7bf5c798aa9d6a2fa49cd33284760ff0a344834c04526d5d80b30ab1f66",
       "provenance": "source-generated"
     },
     {
@@ -596,9 +824,99 @@
       "provenance": "source-generated"
     },
     {
+      "path": "docs/api/Fluence.Wpf.Controls/VirtualizingUniformGrid.md",
+      "kind": "reference",
+      "sha256": "8e84af23be8338ee37d490289b1ac6392469aba0d1eea1220836e657b7b6468e",
+      "provenance": "source-generated"
+    },
+    {
       "path": "docs/api/Fluence.Wpf.Controls/index.md",
       "kind": "reference",
-      "sha256": "6f4e5ed3c43caa619f175c4436ba107d5afd6740879f0d70d0cce9495425d926",
+      "sha256": "e530ad8d7255e9333c36eb8a9f6aa16e4bbe4e7fa45e5aa2bda766b3f37211aa",
+      "provenance": "source-generated"
+    },
+    {
+      "path": "docs/api/Fluence.Wpf.Converters/BooleanToVisibilityConverter.md",
+      "kind": "reference",
+      "sha256": "89e2d69a8e0e7147d9e86d016ce5a374f92ef161cb11db9a5a4c71a9b66166f4",
+      "provenance": "source-generated"
+    },
+    {
+      "path": "docs/api/Fluence.Wpf.Converters/SwitchConverter.md",
+      "kind": "reference",
+      "sha256": "370ba49f2e762ac958042d9f5b9d3929ae1dc9194c12d99757e6aafb9777d93e",
+      "provenance": "source-generated"
+    },
+    {
+      "path": "docs/api/Fluence.Wpf.Converters/ThresholdToVisibilityConverter.md",
+      "kind": "reference",
+      "sha256": "e432d91f36ad61ab593a1a21b6b144aae967f33351924d36c5e98d15d330dcb9",
+      "provenance": "source-generated"
+    },
+    {
+      "path": "docs/api/Fluence.Wpf.Converters/index.md",
+      "kind": "reference",
+      "sha256": "6cf3339f42f62e820b9daced82e3bd955e21ffd3c94466550b272e1d393106f2",
+      "provenance": "source-generated"
+    },
+    {
+      "path": "docs/api/Fluence.Wpf.Helpers/ColorContrast.md",
+      "kind": "reference",
+      "sha256": "d2912ace37bf2c89164c27dbbe7919a5da1592e58572fee826bcd45ec3b3b53f",
+      "provenance": "source-generated"
+    },
+    {
+      "path": "docs/api/Fluence.Wpf.Helpers/index.md",
+      "kind": "reference",
+      "sha256": "e934ea390b5886edaaea06baee5b6d38d1c35c884750690b27806e1a9ebd3601",
+      "provenance": "source-generated"
+    },
+    {
+      "path": "docs/api/Fluence.Wpf.Icons/AnimatedIconSource.md",
+      "kind": "reference",
+      "sha256": "58e9f2326511a5636439f769ba9833b6981e450880e27d35a979e1012858c5e2",
+      "provenance": "source-generated"
+    },
+    {
+      "path": "docs/api/Fluence.Wpf.Icons/AnimatedIconTransition.md",
+      "kind": "reference",
+      "sha256": "282e6d8a076f75b08d24342884717038b163d5abf33c71f76145870ba31ddc8b",
+      "provenance": "source-generated"
+    },
+    {
+      "path": "docs/api/Fluence.Wpf.Icons/BitmapIconSource.md",
+      "kind": "reference",
+      "sha256": "024baf86374a436ead9f4c6cefba4a0e0a435ead7db88c0ae633a31e39329e80",
+      "provenance": "source-generated"
+    },
+    {
+      "path": "docs/api/Fluence.Wpf.Icons/IconSource.md",
+      "kind": "reference",
+      "sha256": "a801246f08175cfb05bab76f7996e0d4ab20d89811c14c40b9766614b2842e74",
+      "provenance": "source-generated"
+    },
+    {
+      "path": "docs/api/Fluence.Wpf.Icons/ImageIconSource.md",
+      "kind": "reference",
+      "sha256": "4e515bc93a2c54e61e023f80f4b045c919d5d839cb60f1563551137806edc82a",
+      "provenance": "source-generated"
+    },
+    {
+      "path": "docs/api/Fluence.Wpf.Icons/PathIconSource.md",
+      "kind": "reference",
+      "sha256": "8873bcd0efb78a89639a32bcce5340ff1e7583e46695cb8e12689cb7f73385f5",
+      "provenance": "source-generated"
+    },
+    {
+      "path": "docs/api/Fluence.Wpf.Icons/index.md",
+      "kind": "reference",
+      "sha256": "e4af4ec294b89d41af9555f7fa915d29204d1a1a3924e0b422dd3d4ba0613faa",
+      "provenance": "source-generated"
+    },
+    {
+      "path": "docs/api/Fluence.Wpf.Markup/EnumValuesExtension.md",
+      "kind": "reference",
+      "sha256": "1c8292e651b05dfcc5e0ae46de6f12ad95c9be761a97918a330cec60a93c6d65",
       "provenance": "source-generated"
     },
     {
@@ -628,7 +946,7 @@
     {
       "path": "docs/api/Fluence.Wpf.Markup/index.md",
       "kind": "reference",
-      "sha256": "a43207050d6879785786306444c9084133d32b1a48ef8d87ff5db7645fd6797c",
+      "sha256": "f7755de628d87ddfa51f3b607a233d704e352c4083919da15ef1bcd3675e3621",
       "provenance": "source-generated"
     },
     {
@@ -676,7 +994,7 @@
     {
       "path": "docs/api/Fluence.Wpf/AutoSuggestBoxTextChangedEventArgs.md",
       "kind": "reference",
-      "sha256": "67e3717ab5ba159690b06fe4bb65aa55f2c9e718bfb4e732140972b84f17ca94",
+      "sha256": "b60b9533797b1341298dbb55602c39ae3d35e94640fd1da4225eca6c9b980c6b",
       "provenance": "source-generated"
     },
     {
@@ -707,6 +1025,18 @@
       "path": "docs/api/Fluence.Wpf/ColorPickerColorChangedEventArgs.md",
       "kind": "reference",
       "sha256": "9aeaa90f72a3524a3b9929829d5221fff0fcaab313895ec1330b7f8fa4dd7ad2",
+      "provenance": "source-generated"
+    },
+    {
+      "path": "docs/api/Fluence.Wpf/ColorSpectrumAxes.md",
+      "kind": "reference",
+      "sha256": "546f131af3a61bbac8f4a318801f274c651e582dc19f114e46a5bba835306b9b",
+      "provenance": "source-generated"
+    },
+    {
+      "path": "docs/api/Fluence.Wpf/ColorSpectrumShape.md",
+      "kind": "reference",
+      "sha256": "56eeedc61c5c0775bc65791a57e92adb8ebf5f366b12e85a544e034d9a13a310",
       "provenance": "source-generated"
     },
     {
@@ -838,7 +1168,7 @@
     {
       "path": "docs/api/Fluence.Wpf/NumberBoxSpinButtonPlacementMode.md",
       "kind": "reference",
-      "sha256": "341d7b53aa03100b12a469c226b136baa330d03390aad10d23040e71408ccf27",
+      "sha256": "a6e10148921c38719612aa1de28ea391b7a58caf55fbd15f6beb89a867afdd17",
       "provenance": "source-generated"
     },
     {
@@ -880,7 +1210,19 @@
     {
       "path": "docs/api/Fluence.Wpf/SlideNavigationTransitionEffect.md",
       "kind": "reference",
-      "sha256": "198393af5405d22c5cd27f295467247a1eda9b16bb4db90c9012352779863bb1",
+      "sha256": "8596d8b62722ce6897f03b8d1f66de63e0b8770cc7afd1896277848018b1d779",
+      "provenance": "source-generated"
+    },
+    {
+      "path": "docs/api/Fluence.Wpf/SplitViewDisplayMode.md",
+      "kind": "reference",
+      "sha256": "b677b986753e3e4d9acd23d015fa98771ff9be06b912969a7a913d1dfa988a67",
+      "provenance": "source-generated"
+    },
+    {
+      "path": "docs/api/Fluence.Wpf/SplitViewPanePlacement.md",
+      "kind": "reference",
+      "sha256": "91b73e4470912d4b7e57d4be4f15e5bf1e01d1d48ae53713b763be84e0aaa49f",
       "provenance": "source-generated"
     },
     {
@@ -898,7 +1240,19 @@
     {
       "path": "docs/api/Fluence.Wpf/TabViewTabCloseRequestedEventArgs.md",
       "kind": "reference",
-      "sha256": "d994a0abe9d3e76381f6c661ff53c7861f1dcfb95dc3d57c043e7c0f39d51bc7",
+      "sha256": "064b12223f66dc3302cd15e89d0501eb90c4a35986308dc30fd981ad64ddd966",
+      "provenance": "source-generated"
+    },
+    {
+      "path": "docs/api/Fluence.Wpf/TabViewTabReorderRequestedEventArgs.md",
+      "kind": "reference",
+      "sha256": "a275fedc88ddcc108edc3b46c9f94ae3a2f0385b10553f42ccd503b2ac21eded",
+      "provenance": "source-generated"
+    },
+    {
+      "path": "docs/api/Fluence.Wpf/TabViewTabTransferRequestedEventArgs.md",
+      "kind": "reference",
+      "sha256": "0f296e31535f80d6b379904faff1ca7f59991289b4457a6317bc3d56c42719b1",
       "provenance": "source-generated"
     },
     {
@@ -968,15 +1322,21 @@
       "provenance": "source-generated"
     },
     {
+      "path": "docs/api/Fluence.Wpf/WrapPanelStretchMode.md",
+      "kind": "reference",
+      "sha256": "5b55865bf79d23d789205d71946fddac4beaa99434803856edaaa103ac3c22f4",
+      "provenance": "source-generated"
+    },
+    {
       "path": "docs/api/Fluence.Wpf/index.md",
       "kind": "reference",
-      "sha256": "ad9d0bad471937c307af06dabb976c7d77f7b5f0ffcf97e28bbd1ec8854b070a",
+      "sha256": "cb77170bf5cdb521c5c5c20d40c0ddda7d86e31bcbef41686309aa74e97c6008",
       "provenance": "source-generated"
     },
     {
       "path": "docs/api/index.md",
       "kind": "reference",
-      "sha256": "7a661867f3dbf647875d8ae8cc1b80204639f564ee137594a7311bc68a93d5fb",
+      "sha256": "126af89d3f4335d9a6cc345f399766b947ae6b489f6dd506f3c5f737235825c2",
       "provenance": "source-generated"
     },
     {
@@ -6169,258 +6529,6 @@
       "decision": "material-change"
     },
     {
-      "path": "docs/screenshots/gallery/accessibility-sample-01-dark.png",
-      "kind": "capture",
-      "sha256": "3c084e8b92d8a9c96b010acd641f2c2657bcdfac5c8dfed112495d7c377adbac",
-      "provenance": "Side-by-side review retained the published state. Differences are attributable to capture accent, framing, shadows or animation timing.",
-      "theme": "dark",
-      "state": "default",
-      "mode": "WpfRender",
-      "inputs": [
-        "Fluence.Wpf.Demo/MainWindow.xaml",
-        "Fluence.Wpf.Demo/Pages/GalleryAccessibilityPage.xaml",
-        "Fluence.Wpf.Demo/Resources/DemoSharedStyles.xaml",
-        "Fluence.Wpf/Themes/Colors/Theme.Dark.xaml",
-        "Fluence.Wpf/Themes/Generic.xaml",
-        "Fluence.Wpf/Themes/Typography/Typography.xaml"
-      ],
-      "checkedVisualInputSha256": "21980bab9529da9abb672103732f6ea4d4f0b6c685f56b14f4c87d625c5de6d8",
-      "pngSha256": "3c084e8b92d8a9c96b010acd641f2c2657bcdfac5c8dfed112495d7c377adbac",
-      "decodedPixelSha256": "251e243f4f3d616967e7f0411269c2ee491d5eed8c3e0e9d1632c99983179851",
-      "decision": "visually-unchanged"
-    },
-    {
-      "path": "docs/screenshots/gallery/accessibility-sample-01-light.png",
-      "kind": "capture",
-      "sha256": "bb485e6a2763975c89388b7016fd5446b90c32a8cd75215cf482f0a99b61e14d",
-      "provenance": "Side-by-side review retained the published state. Differences are attributable to capture accent, framing, shadows or animation timing.",
-      "theme": "light",
-      "state": "default",
-      "mode": "WpfRender",
-      "inputs": [
-        "Fluence.Wpf.Demo/MainWindow.xaml",
-        "Fluence.Wpf.Demo/Pages/GalleryAccessibilityPage.xaml",
-        "Fluence.Wpf.Demo/Resources/DemoSharedStyles.xaml",
-        "Fluence.Wpf/Themes/Colors/Theme.Light.xaml",
-        "Fluence.Wpf/Themes/Generic.xaml",
-        "Fluence.Wpf/Themes/Typography/Typography.xaml"
-      ],
-      "checkedVisualInputSha256": "1717488eb47201a18663c6373b3d6f593fc509e1e48f3df2faeaa9309f355420",
-      "pngSha256": "bb485e6a2763975c89388b7016fd5446b90c32a8cd75215cf482f0a99b61e14d",
-      "decodedPixelSha256": "8ec8b7c3d78145d481a12cea814840f89e9e337bfc5bfbd9af23cdf43bde5a00",
-      "decision": "visually-unchanged"
-    },
-    {
-      "path": "docs/screenshots/gallery/accessibility-sample-02-dark.png",
-      "kind": "capture",
-      "sha256": "f9ec10bc49b6cad2b78181c8659073d0f8b288ca9d640a66c0d9e828bbcaa22f",
-      "provenance": "Side-by-side review retained the published state. Differences are attributable to capture accent, framing, shadows or animation timing.",
-      "theme": "dark",
-      "state": "default",
-      "mode": "WpfRender",
-      "inputs": [
-        "Fluence.Wpf.Demo/MainWindow.xaml",
-        "Fluence.Wpf.Demo/Pages/GalleryAccessibilityPage.xaml",
-        "Fluence.Wpf.Demo/Resources/DemoSharedStyles.xaml",
-        "Fluence.Wpf/Themes/Colors/Theme.Dark.xaml",
-        "Fluence.Wpf/Themes/Generic.xaml",
-        "Fluence.Wpf/Themes/Typography/Typography.xaml"
-      ],
-      "checkedVisualInputSha256": "21980bab9529da9abb672103732f6ea4d4f0b6c685f56b14f4c87d625c5de6d8",
-      "pngSha256": "f9ec10bc49b6cad2b78181c8659073d0f8b288ca9d640a66c0d9e828bbcaa22f",
-      "decodedPixelSha256": "1a049a595e6cf7e16195abb25cf4117a41f80a665073f0dfbab2b260a34facdb",
-      "decision": "visually-unchanged"
-    },
-    {
-      "path": "docs/screenshots/gallery/accessibility-sample-02-light.png",
-      "kind": "capture",
-      "sha256": "42842ec25520d7f0bf8e7dc4368cb6f9dada05960301cc8e898a36253c8be810",
-      "provenance": "Side-by-side review retained the published state. Differences are attributable to capture accent, framing, shadows or animation timing.",
-      "theme": "light",
-      "state": "default",
-      "mode": "WpfRender",
-      "inputs": [
-        "Fluence.Wpf.Demo/MainWindow.xaml",
-        "Fluence.Wpf.Demo/Pages/GalleryAccessibilityPage.xaml",
-        "Fluence.Wpf.Demo/Resources/DemoSharedStyles.xaml",
-        "Fluence.Wpf/Themes/Colors/Theme.Light.xaml",
-        "Fluence.Wpf/Themes/Generic.xaml",
-        "Fluence.Wpf/Themes/Typography/Typography.xaml"
-      ],
-      "checkedVisualInputSha256": "1717488eb47201a18663c6373b3d6f593fc509e1e48f3df2faeaa9309f355420",
-      "pngSha256": "42842ec25520d7f0bf8e7dc4368cb6f9dada05960301cc8e898a36253c8be810",
-      "decodedPixelSha256": "1a02174ac43a51a200d3ac70063f63ad174a7b51422a7d686b456da310182826",
-      "decision": "visually-unchanged"
-    },
-    {
-      "path": "docs/screenshots/gallery/accessibility-sample-03-dark.png",
-      "kind": "capture",
-      "sha256": "60ced6b16687a18fa9c6be79a125d58218a98cf9569e05262831248129747502",
-      "provenance": "decoded-pixel-identical",
-      "theme": "dark",
-      "state": "default",
-      "mode": "WpfRender",
-      "inputs": [
-        "Fluence.Wpf.Demo/MainWindow.xaml",
-        "Fluence.Wpf.Demo/Pages/GalleryAccessibilityPage.xaml",
-        "Fluence.Wpf.Demo/Resources/DemoSharedStyles.xaml",
-        "Fluence.Wpf/Themes/Colors/Theme.Dark.xaml",
-        "Fluence.Wpf/Themes/Generic.xaml",
-        "Fluence.Wpf/Themes/Typography/Typography.xaml"
-      ],
-      "checkedVisualInputSha256": "21980bab9529da9abb672103732f6ea4d4f0b6c685f56b14f4c87d625c5de6d8",
-      "pngSha256": "60ced6b16687a18fa9c6be79a125d58218a98cf9569e05262831248129747502",
-      "decodedPixelSha256": "51a9d6f02698b1c3362660946305015e437487972501938972d9f866d44bc802",
-      "decision": "visually-unchanged"
-    },
-    {
-      "path": "docs/screenshots/gallery/accessibility-sample-03-light.png",
-      "kind": "capture",
-      "sha256": "09c141a9439b014d4e89892a44530a9c177d204a5e5b2d625e95a13f5ef3e7ea",
-      "provenance": "decoded-pixel-identical",
-      "theme": "light",
-      "state": "default",
-      "mode": "WpfRender",
-      "inputs": [
-        "Fluence.Wpf.Demo/MainWindow.xaml",
-        "Fluence.Wpf.Demo/Pages/GalleryAccessibilityPage.xaml",
-        "Fluence.Wpf.Demo/Resources/DemoSharedStyles.xaml",
-        "Fluence.Wpf/Themes/Colors/Theme.Light.xaml",
-        "Fluence.Wpf/Themes/Generic.xaml",
-        "Fluence.Wpf/Themes/Typography/Typography.xaml"
-      ],
-      "checkedVisualInputSha256": "1717488eb47201a18663c6373b3d6f593fc509e1e48f3df2faeaa9309f355420",
-      "pngSha256": "09c141a9439b014d4e89892a44530a9c177d204a5e5b2d625e95a13f5ef3e7ea",
-      "decodedPixelSha256": "6615378403e6c5413db868007df3aeab521cf2db51c2d7ff12fb95f45c3f2b1d",
-      "decision": "visually-unchanged"
-    },
-    {
-      "path": "docs/screenshots/gallery/accessibility-sample-04-dark.png",
-      "kind": "capture",
-      "sha256": "705b11380609222fff49a26cc11b98df4e2c2ca5cd624d9f83a6d63eb136926f",
-      "provenance": "decoded-pixel-identical",
-      "theme": "dark",
-      "state": "default",
-      "mode": "WpfRender",
-      "inputs": [
-        "Fluence.Wpf.Demo/MainWindow.xaml",
-        "Fluence.Wpf.Demo/Pages/GalleryAccessibilityPage.xaml",
-        "Fluence.Wpf.Demo/Resources/DemoSharedStyles.xaml",
-        "Fluence.Wpf/Themes/Colors/Theme.Dark.xaml",
-        "Fluence.Wpf/Themes/Generic.xaml",
-        "Fluence.Wpf/Themes/Typography/Typography.xaml"
-      ],
-      "checkedVisualInputSha256": "21980bab9529da9abb672103732f6ea4d4f0b6c685f56b14f4c87d625c5de6d8",
-      "pngSha256": "705b11380609222fff49a26cc11b98df4e2c2ca5cd624d9f83a6d63eb136926f",
-      "decodedPixelSha256": "e5412eec10c374b6cf098e9acf0e50b9ca65a9fb333cf00dc4607ccb4ff514c3",
-      "decision": "visually-unchanged"
-    },
-    {
-      "path": "docs/screenshots/gallery/accessibility-sample-04-light.png",
-      "kind": "capture",
-      "sha256": "abf6657dad68069edcd3a085635606ef2e055fcf9cd719f1bfad797752a25430",
-      "provenance": "decoded-pixel-identical",
-      "theme": "light",
-      "state": "default",
-      "mode": "WpfRender",
-      "inputs": [
-        "Fluence.Wpf.Demo/MainWindow.xaml",
-        "Fluence.Wpf.Demo/Pages/GalleryAccessibilityPage.xaml",
-        "Fluence.Wpf.Demo/Resources/DemoSharedStyles.xaml",
-        "Fluence.Wpf/Themes/Colors/Theme.Light.xaml",
-        "Fluence.Wpf/Themes/Generic.xaml",
-        "Fluence.Wpf/Themes/Typography/Typography.xaml"
-      ],
-      "checkedVisualInputSha256": "1717488eb47201a18663c6373b3d6f593fc509e1e48f3df2faeaa9309f355420",
-      "pngSha256": "abf6657dad68069edcd3a085635606ef2e055fcf9cd719f1bfad797752a25430",
-      "decodedPixelSha256": "b9391df2855e9c41a461fb5a84eaa5f37fc179c7993a95178a68480fcd55e71f",
-      "decision": "visually-unchanged"
-    },
-    {
-      "path": "docs/screenshots/gallery/accessibility-sample-05-dark.png",
-      "kind": "capture",
-      "sha256": "0533c299588a4ef55de5363d9a2359b058bdada966d281efab32889f23981c89",
-      "provenance": "decoded-pixel-identical",
-      "theme": "dark",
-      "state": "default",
-      "mode": "WpfRender",
-      "inputs": [
-        "Fluence.Wpf.Demo/MainWindow.xaml",
-        "Fluence.Wpf.Demo/Pages/GalleryAccessibilityPage.xaml",
-        "Fluence.Wpf.Demo/Resources/DemoSharedStyles.xaml",
-        "Fluence.Wpf/Themes/Colors/Theme.Dark.xaml",
-        "Fluence.Wpf/Themes/Generic.xaml",
-        "Fluence.Wpf/Themes/Typography/Typography.xaml"
-      ],
-      "checkedVisualInputSha256": "21980bab9529da9abb672103732f6ea4d4f0b6c685f56b14f4c87d625c5de6d8",
-      "pngSha256": "0533c299588a4ef55de5363d9a2359b058bdada966d281efab32889f23981c89",
-      "decodedPixelSha256": "a26451b6ecc6b9832668d117f7fc84783e2ab13a5afcd7a75aaf29290488b64c",
-      "decision": "visually-unchanged"
-    },
-    {
-      "path": "docs/screenshots/gallery/accessibility-sample-05-light.png",
-      "kind": "capture",
-      "sha256": "b7cfd7eb45336d66151a5d5fe8e38ec6820cd2cb7a00955816e4fe77d2cdfd8e",
-      "provenance": "decoded-pixel-identical",
-      "theme": "light",
-      "state": "default",
-      "mode": "WpfRender",
-      "inputs": [
-        "Fluence.Wpf.Demo/MainWindow.xaml",
-        "Fluence.Wpf.Demo/Pages/GalleryAccessibilityPage.xaml",
-        "Fluence.Wpf.Demo/Resources/DemoSharedStyles.xaml",
-        "Fluence.Wpf/Themes/Colors/Theme.Light.xaml",
-        "Fluence.Wpf/Themes/Generic.xaml",
-        "Fluence.Wpf/Themes/Typography/Typography.xaml"
-      ],
-      "checkedVisualInputSha256": "1717488eb47201a18663c6373b3d6f593fc509e1e48f3df2faeaa9309f355420",
-      "pngSha256": "b7cfd7eb45336d66151a5d5fe8e38ec6820cd2cb7a00955816e4fe77d2cdfd8e",
-      "decodedPixelSha256": "964639b97e606dc469ba8c797739b2ec1b6db0934d7670d7fd7652eb34b6edf6",
-      "decision": "visually-unchanged"
-    },
-    {
-      "path": "docs/screenshots/gallery/accessibility-sample-06-dark.png",
-      "kind": "capture",
-      "sha256": "d420333d8ba619b63743a3307f8192cf1f7b7f10e86838262646d6dbb3bcaace",
-      "provenance": "decoded-pixel-identical",
-      "theme": "dark",
-      "state": "default",
-      "mode": "WpfRender",
-      "inputs": [
-        "Fluence.Wpf.Demo/MainWindow.xaml",
-        "Fluence.Wpf.Demo/Pages/GalleryAccessibilityPage.xaml",
-        "Fluence.Wpf.Demo/Resources/DemoSharedStyles.xaml",
-        "Fluence.Wpf/Themes/Colors/Theme.Dark.xaml",
-        "Fluence.Wpf/Themes/Generic.xaml",
-        "Fluence.Wpf/Themes/Typography/Typography.xaml"
-      ],
-      "checkedVisualInputSha256": "21980bab9529da9abb672103732f6ea4d4f0b6c685f56b14f4c87d625c5de6d8",
-      "pngSha256": "d420333d8ba619b63743a3307f8192cf1f7b7f10e86838262646d6dbb3bcaace",
-      "decodedPixelSha256": "bc057b707ac38e321a031bb6d202e1183c776858e0915460b2fa9515c3a23611",
-      "decision": "visually-unchanged"
-    },
-    {
-      "path": "docs/screenshots/gallery/accessibility-sample-06-light.png",
-      "kind": "capture",
-      "sha256": "ed0fd066eb310b030ee070ac26f66e97f1695eea18787610282d33b03ae43c29",
-      "provenance": "decoded-pixel-identical",
-      "theme": "light",
-      "state": "default",
-      "mode": "WpfRender",
-      "inputs": [
-        "Fluence.Wpf.Demo/MainWindow.xaml",
-        "Fluence.Wpf.Demo/Pages/GalleryAccessibilityPage.xaml",
-        "Fluence.Wpf.Demo/Resources/DemoSharedStyles.xaml",
-        "Fluence.Wpf/Themes/Colors/Theme.Light.xaml",
-        "Fluence.Wpf/Themes/Generic.xaml",
-        "Fluence.Wpf/Themes/Typography/Typography.xaml"
-      ],
-      "checkedVisualInputSha256": "1717488eb47201a18663c6373b3d6f593fc509e1e48f3df2faeaa9309f355420",
-      "pngSha256": "ed0fd066eb310b030ee070ac26f66e97f1695eea18787610282d33b03ae43c29",
-      "decodedPixelSha256": "a647b1c08753af8ff393ea4ba10587a97ab924e779c4da1aa67f3f0787fff01f",
-      "decision": "visually-unchanged"
-    },
-    {
       "path": "docs/screenshots/gallery/acrylic-dark.png",
       "kind": "capture",
       "sha256": "3a3add8e3b6891d45b07b0abcffd4fea53c6afea8b3b0de7c2f75f8e0c00656d",
@@ -7455,174 +7563,6 @@
       "decision": "material-change"
     },
     {
-      "path": "docs/screenshots/gallery/data-binding-dark.png",
-      "kind": "capture",
-      "sha256": "3ed00ca3abc8240f9e888683033c1b8e958bd852b00a710386aeef8c301d5d54",
-      "provenance": "Side-by-side review verifies the current Gallery shell, documented control state, or PowerShell Tour layout.",
-      "theme": "dark",
-      "state": "default",
-      "mode": "WpfRender",
-      "inputs": [
-        "Fluence.Wpf.Demo/MainWindow.xaml",
-        "Fluence.Wpf.Demo/Pages/GalleryDataBindingPage.xaml",
-        "Fluence.Wpf.Demo/Resources/DemoSharedStyles.xaml",
-        "Fluence.Wpf/Themes/Colors/Theme.Dark.xaml",
-        "Fluence.Wpf/Themes/Generic.xaml",
-        "Fluence.Wpf/Themes/Typography/Typography.xaml"
-      ],
-      "checkedVisualInputSha256": "641c325e08cf24a3deb62713d5d2fb11ade1aa0c203b06aefe2c13bc8ad358c9",
-      "pngSha256": "3ed00ca3abc8240f9e888683033c1b8e958bd852b00a710386aeef8c301d5d54",
-      "decodedPixelSha256": "8c089efdc42bb8d5db69674a0eab28cc61568686d4026f4c8ca9b912cd7b84f8",
-      "decision": "material-change"
-    },
-    {
-      "path": "docs/screenshots/gallery/data-binding-light.png",
-      "kind": "capture",
-      "sha256": "4523b98d540cd10e5bacbd767d42aa1c981f857dfadef1f71982f965335a4316",
-      "provenance": "Side-by-side review verifies the current Gallery shell, documented control state, or PowerShell Tour layout.",
-      "theme": "light",
-      "state": "default",
-      "mode": "WpfRender",
-      "inputs": [
-        "Fluence.Wpf.Demo/MainWindow.xaml",
-        "Fluence.Wpf.Demo/Pages/GalleryDataBindingPage.xaml",
-        "Fluence.Wpf.Demo/Resources/DemoSharedStyles.xaml",
-        "Fluence.Wpf/Themes/Colors/Theme.Light.xaml",
-        "Fluence.Wpf/Themes/Generic.xaml",
-        "Fluence.Wpf/Themes/Typography/Typography.xaml"
-      ],
-      "checkedVisualInputSha256": "6785cb9ad80ed971cab1441b65b8acabdc84f43ac00e6523a791aaea55a74c1e",
-      "pngSha256": "4523b98d540cd10e5bacbd767d42aa1c981f857dfadef1f71982f965335a4316",
-      "decodedPixelSha256": "6c30fa32c562b8fbac545d667afdb153ea49580d4aff0d4e35a8317716dd85c8",
-      "decision": "material-change"
-    },
-    {
-      "path": "docs/screenshots/gallery/data-binding-sample-01-dark.png",
-      "kind": "capture",
-      "sha256": "3acb723ac24dac4b1daf027aca9ac204bbc1111a4c2e7e381d23d58ce712f75b",
-      "provenance": "Side-by-side review retained the published state. Differences are attributable to capture accent, framing, shadows or animation timing.",
-      "theme": "dark",
-      "state": "default",
-      "mode": "WpfRender",
-      "inputs": [
-        "Fluence.Wpf.Demo/MainWindow.xaml",
-        "Fluence.Wpf.Demo/Pages/GalleryDataBindingPage.xaml",
-        "Fluence.Wpf.Demo/Resources/DemoSharedStyles.xaml",
-        "Fluence.Wpf/Themes/Colors/Theme.Dark.xaml",
-        "Fluence.Wpf/Themes/Generic.xaml",
-        "Fluence.Wpf/Themes/Typography/Typography.xaml"
-      ],
-      "checkedVisualInputSha256": "641c325e08cf24a3deb62713d5d2fb11ade1aa0c203b06aefe2c13bc8ad358c9",
-      "pngSha256": "3acb723ac24dac4b1daf027aca9ac204bbc1111a4c2e7e381d23d58ce712f75b",
-      "decodedPixelSha256": "3011893d4fdb88eafbaf1386adee2bfc875097017b7a48d08cc59d99cff10b10",
-      "decision": "visually-unchanged"
-    },
-    {
-      "path": "docs/screenshots/gallery/data-binding-sample-01-light.png",
-      "kind": "capture",
-      "sha256": "8f29b050e8a469b22a49fdcec5400e2cbdda1803bbae1047f4aed6ea52d6f500",
-      "provenance": "Side-by-side review retained the published state. Differences are attributable to capture accent, framing, shadows or animation timing.",
-      "theme": "light",
-      "state": "default",
-      "mode": "WpfRender",
-      "inputs": [
-        "Fluence.Wpf.Demo/MainWindow.xaml",
-        "Fluence.Wpf.Demo/Pages/GalleryDataBindingPage.xaml",
-        "Fluence.Wpf.Demo/Resources/DemoSharedStyles.xaml",
-        "Fluence.Wpf/Themes/Colors/Theme.Light.xaml",
-        "Fluence.Wpf/Themes/Generic.xaml",
-        "Fluence.Wpf/Themes/Typography/Typography.xaml"
-      ],
-      "checkedVisualInputSha256": "6785cb9ad80ed971cab1441b65b8acabdc84f43ac00e6523a791aaea55a74c1e",
-      "pngSha256": "8f29b050e8a469b22a49fdcec5400e2cbdda1803bbae1047f4aed6ea52d6f500",
-      "decodedPixelSha256": "e7515f023f36c62f596724b39b6b61651a9566450562749d0d6e1429acd6b6e5",
-      "decision": "visually-unchanged"
-    },
-    {
-      "path": "docs/screenshots/gallery/data-binding-sample-02-dark.png",
-      "kind": "capture",
-      "sha256": "478070133d8562bfb3db7ffb3c2225ef4e45c738503c36e6636feec8687ba583",
-      "provenance": "Side-by-side review retained the published state. Differences are attributable to capture accent, framing, shadows or animation timing.",
-      "theme": "dark",
-      "state": "default",
-      "mode": "WpfRender",
-      "inputs": [
-        "Fluence.Wpf.Demo/MainWindow.xaml",
-        "Fluence.Wpf.Demo/Pages/GalleryDataBindingPage.xaml",
-        "Fluence.Wpf.Demo/Resources/DemoSharedStyles.xaml",
-        "Fluence.Wpf/Themes/Colors/Theme.Dark.xaml",
-        "Fluence.Wpf/Themes/Generic.xaml",
-        "Fluence.Wpf/Themes/Typography/Typography.xaml"
-      ],
-      "checkedVisualInputSha256": "641c325e08cf24a3deb62713d5d2fb11ade1aa0c203b06aefe2c13bc8ad358c9",
-      "pngSha256": "478070133d8562bfb3db7ffb3c2225ef4e45c738503c36e6636feec8687ba583",
-      "decodedPixelSha256": "a142660c4f7bb97cd8f9b8db34edec26f8f46c44929f17c6c4176b4526ed157c",
-      "decision": "visually-unchanged"
-    },
-    {
-      "path": "docs/screenshots/gallery/data-binding-sample-02-light.png",
-      "kind": "capture",
-      "sha256": "d030e4ab6802e7d8f87024e94a4cdf202a7a9f5ba4120cd999c85edfcff51605",
-      "provenance": "Side-by-side review retained the published state. Differences are attributable to capture accent, framing, shadows or animation timing.",
-      "theme": "light",
-      "state": "default",
-      "mode": "WpfRender",
-      "inputs": [
-        "Fluence.Wpf.Demo/MainWindow.xaml",
-        "Fluence.Wpf.Demo/Pages/GalleryDataBindingPage.xaml",
-        "Fluence.Wpf.Demo/Resources/DemoSharedStyles.xaml",
-        "Fluence.Wpf/Themes/Colors/Theme.Light.xaml",
-        "Fluence.Wpf/Themes/Generic.xaml",
-        "Fluence.Wpf/Themes/Typography/Typography.xaml"
-      ],
-      "checkedVisualInputSha256": "6785cb9ad80ed971cab1441b65b8acabdc84f43ac00e6523a791aaea55a74c1e",
-      "pngSha256": "d030e4ab6802e7d8f87024e94a4cdf202a7a9f5ba4120cd999c85edfcff51605",
-      "decodedPixelSha256": "37c97df3fb302164b48b5177d13d0dd2104d5ec3d823f744ba73aeea9f9f9ebe",
-      "decision": "visually-unchanged"
-    },
-    {
-      "path": "docs/screenshots/gallery/data-binding-sample-03-dark.png",
-      "kind": "capture",
-      "sha256": "24d7dce9a318bb4814e87ddcae3c3bc822d7b76a2ade13ed794265526e21c2db",
-      "provenance": "Side-by-side review retained the published state. Differences are attributable to capture accent, framing, shadows or animation timing.",
-      "theme": "dark",
-      "state": "default",
-      "mode": "WpfRender",
-      "inputs": [
-        "Fluence.Wpf.Demo/MainWindow.xaml",
-        "Fluence.Wpf.Demo/Pages/GalleryDataBindingPage.xaml",
-        "Fluence.Wpf.Demo/Resources/DemoSharedStyles.xaml",
-        "Fluence.Wpf/Themes/Colors/Theme.Dark.xaml",
-        "Fluence.Wpf/Themes/Generic.xaml",
-        "Fluence.Wpf/Themes/Typography/Typography.xaml"
-      ],
-      "checkedVisualInputSha256": "641c325e08cf24a3deb62713d5d2fb11ade1aa0c203b06aefe2c13bc8ad358c9",
-      "pngSha256": "24d7dce9a318bb4814e87ddcae3c3bc822d7b76a2ade13ed794265526e21c2db",
-      "decodedPixelSha256": "7ef5e428576218e8e64dd5f8aa0934d9a4791d83aa051acf94bd7d61945ab3b2",
-      "decision": "visually-unchanged"
-    },
-    {
-      "path": "docs/screenshots/gallery/data-binding-sample-03-light.png",
-      "kind": "capture",
-      "sha256": "3de83fa89eb149a11eb5e21c9a034073a4bc7d442932712406802b7d58ed78b4",
-      "provenance": "Side-by-side review retained the published state. Differences are attributable to capture accent, framing, shadows or animation timing.",
-      "theme": "light",
-      "state": "default",
-      "mode": "WpfRender",
-      "inputs": [
-        "Fluence.Wpf.Demo/MainWindow.xaml",
-        "Fluence.Wpf.Demo/Pages/GalleryDataBindingPage.xaml",
-        "Fluence.Wpf.Demo/Resources/DemoSharedStyles.xaml",
-        "Fluence.Wpf/Themes/Colors/Theme.Light.xaml",
-        "Fluence.Wpf/Themes/Generic.xaml",
-        "Fluence.Wpf/Themes/Typography/Typography.xaml"
-      ],
-      "checkedVisualInputSha256": "6785cb9ad80ed971cab1441b65b8acabdc84f43ac00e6523a791aaea55a74c1e",
-      "pngSha256": "3de83fa89eb149a11eb5e21c9a034073a4bc7d442932712406802b7d58ed78b4",
-      "decodedPixelSha256": "c338093fd73fb5d2b6af540401f1ce15cab4b731c40ea64b51704da64317bb44",
-      "decision": "visually-unchanged"
-    },
-    {
       "path": "docs/screenshots/gallery/data-dark.png",
       "kind": "capture",
       "sha256": "0939992cc75e9a7e8463913507487aff7178436812d58bb62f40b348d519482c",
@@ -8427,54 +8367,6 @@
       "pngSha256": "6e0b012c8083559627ed89a440e6911cce79c7da85bb71858db2f78d8ce2809c",
       "decodedPixelSha256": "e1d027a52f5aae7542e7f62297a5f9e5680dd0fc51ac2c4aaaa6d8b414994592",
       "decision": "material-change"
-    },
-    {
-      "path": "docs/screenshots/gallery/forms-sample-06-dark.png",
-      "kind": "capture",
-      "sha256": "32ab2013d0bb27da6596715bdbd6adb9bb396991cca18fea38893e1895d9fcd4",
-      "provenance": "decoded-pixel-identical",
-      "theme": "dark",
-      "state": "default",
-      "mode": "WpfRender",
-      "inputs": [
-        "Fluence.Wpf.Demo/MainWindow.xaml",
-        "Fluence.Wpf.Demo/Pages/GalleryFormsPage.xaml",
-        "Fluence.Wpf.Demo/Resources/DemoSharedStyles.xaml",
-        "Fluence.Wpf/Themes/Colors/Theme.Dark.xaml",
-        "Fluence.Wpf/Themes/Controls/ColorPicker.xaml",
-        "Fluence.Wpf/Themes/Controls/DatePicker.xaml",
-        "Fluence.Wpf/Themes/Controls/TimePicker.xaml",
-        "Fluence.Wpf/Themes/Generic.xaml",
-        "Fluence.Wpf/Themes/Typography/Typography.xaml"
-      ],
-      "checkedVisualInputSha256": "5d8fc9cc6bea68ccb62c55b7ed009d85e2de717b9fde623181060a82e770fd83",
-      "pngSha256": "32ab2013d0bb27da6596715bdbd6adb9bb396991cca18fea38893e1895d9fcd4",
-      "decodedPixelSha256": "3bfd5ec07138a2ed1e657ee5f58361911d8fe9c5541d71b8ce3f4d8236f3c517",
-      "decision": "visually-unchanged"
-    },
-    {
-      "path": "docs/screenshots/gallery/forms-sample-06-light.png",
-      "kind": "capture",
-      "sha256": "8a447481774e12f3ce9ca54f9bcf0afa36b6bf4003c63e86d1ca6ab66376d9b1",
-      "provenance": "decoded-pixel-identical",
-      "theme": "light",
-      "state": "default",
-      "mode": "WpfRender",
-      "inputs": [
-        "Fluence.Wpf.Demo/MainWindow.xaml",
-        "Fluence.Wpf.Demo/Pages/GalleryFormsPage.xaml",
-        "Fluence.Wpf.Demo/Resources/DemoSharedStyles.xaml",
-        "Fluence.Wpf/Themes/Colors/Theme.Light.xaml",
-        "Fluence.Wpf/Themes/Controls/ColorPicker.xaml",
-        "Fluence.Wpf/Themes/Controls/DatePicker.xaml",
-        "Fluence.Wpf/Themes/Controls/TimePicker.xaml",
-        "Fluence.Wpf/Themes/Generic.xaml",
-        "Fluence.Wpf/Themes/Typography/Typography.xaml"
-      ],
-      "checkedVisualInputSha256": "8bf0515d6d4b77fc2f00be1d3eb1a60a27bede035dec77811121814788e6e4c1",
-      "pngSha256": "8a447481774e12f3ce9ca54f9bcf0afa36b6bf4003c63e86d1ca6ab66376d9b1",
-      "decodedPixelSha256": "261b83a2af6b6d00bab37388b6a5cc817ac24e72baa109e35ec6d8b775defaa5",
-      "decision": "visually-unchanged"
     },
     {
       "path": "docs/screenshots/gallery/home-dark.png",
@@ -11149,48 +11041,6 @@
       "decision": "visually-unchanged"
     },
     {
-      "path": "docs/screenshots/gallery/tabs-sample-03-dark.png",
-      "kind": "capture",
-      "sha256": "2c786689de0bcca52bd35792ce2de6438b31ff0de4df3cdc83267a685b039ac6",
-      "provenance": "Side-by-side review retained the published state. Differences are attributable to capture accent, framing, shadows or animation timing.",
-      "theme": "dark",
-      "state": "default",
-      "mode": "WpfRender",
-      "inputs": [
-        "Fluence.Wpf.Demo/Pages/GalleryTabsPage.xaml",
-        "Fluence.Wpf.Demo/Resources/DemoSharedStyles.xaml",
-        "Fluence.Wpf/Themes/Colors/Theme.Dark.xaml",
-        "Fluence.Wpf/Themes/Controls/TabView.xaml",
-        "Fluence.Wpf/Themes/Generic.xaml",
-        "Fluence.Wpf/Themes/Typography/Typography.xaml"
-      ],
-      "checkedVisualInputSha256": "3b84434a20d6cb8acf7e18e0c25068dea48d52df067330a721f49fcc9db484d7",
-      "pngSha256": "2c786689de0bcca52bd35792ce2de6438b31ff0de4df3cdc83267a685b039ac6",
-      "decodedPixelSha256": "c8a045a15970bc515185ea933697c248dd04b58a6b3ec32df9c5809a4c838658",
-      "decision": "visually-unchanged"
-    },
-    {
-      "path": "docs/screenshots/gallery/tabs-sample-03-light.png",
-      "kind": "capture",
-      "sha256": "618a37be3e6b0f0fa20c4281e2244d7a571d0d45430f7ac5dd8216adfd6d10c2",
-      "provenance": "Side-by-side review retained the published state. Differences are attributable to capture accent, framing, shadows or animation timing.",
-      "theme": "light",
-      "state": "default",
-      "mode": "WpfRender",
-      "inputs": [
-        "Fluence.Wpf.Demo/Pages/GalleryTabsPage.xaml",
-        "Fluence.Wpf.Demo/Resources/DemoSharedStyles.xaml",
-        "Fluence.Wpf/Themes/Colors/Theme.Light.xaml",
-        "Fluence.Wpf/Themes/Controls/TabView.xaml",
-        "Fluence.Wpf/Themes/Generic.xaml",
-        "Fluence.Wpf/Themes/Typography/Typography.xaml"
-      ],
-      "checkedVisualInputSha256": "dc65157de7875d729f1ae225dc48437c955593e3e599c2170737891a0bfe79a6",
-      "pngSha256": "618a37be3e6b0f0fa20c4281e2244d7a571d0d45430f7ac5dd8216adfd6d10c2",
-      "decodedPixelSha256": "5eedac067453bafc532ac9fe5779f941110ebeebbf28c496cec6558c557a2040",
-      "decision": "visually-unchanged"
-    },
-    {
       "path": "docs/screenshots/gallery/trees-dark.png",
       "kind": "capture",
       "sha256": "30fab8cbc9adc3310c1a5cacbb4857b57805e0f92862b5bc5eb046878cf2a89f",
@@ -12239,13 +12089,13 @@
     {
       "path": "docs/theming.md",
       "kind": "reference",
-      "sha256": "675d10ce72acb4416ea20780034f1e043f4376f14379a8308d22c0211b4d7b81",
+      "sha256": "a06bc3b6a93c60028ef01e66968ef0d2b5ec39aec6ddf3c424e8ffbfce6e90c5",
       "provenance": "source-generated"
     },
     {
       "path": "docs/winui-parity.md",
       "kind": "reference",
-      "sha256": "5c08234f99b3a379f7722f825ee95b68231d96f5ffb9cf5bdeb08f8ffbdf4246",
+      "sha256": "1e8fc1d87b39d42bc187dcdb8c5e690cd40e09d156c53480b33a5583196f6caa",
       "provenance": "source-generated"
     }
   ]

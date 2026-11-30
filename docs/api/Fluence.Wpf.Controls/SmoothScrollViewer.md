@@ -39,6 +39,8 @@ public Duration ScrollDuration { get; set; }
 
 Gets or sets the duration of the smooth scroll animation.
 
+**Remarks:** A duration of `Forever` applies wheel offsets immediately.
+
 ## Methods
 
 <a id="api-2a1f0af8c5a9"></a>

@@ -35,6 +35,16 @@ Initializes a new instance of the [BreadcrumbBar](BreadcrumbBar.md) class and su
 
 ## Methods
 
+<a id="api-78b7a3d4eda3"></a>
+
+### ClearContainerForItemOverride
+
+```csharp
+protected override void ClearContainerForItemOverride(DependencyObject element, object item)
+```
+
+Documentation inherited from the [`ItemsControl` API](https://learn.microsoft.com/dotnet/api/system.windows.controls.itemscontrol).
+
 <a id="api-bd2652db3217"></a>
 
 ### GetContainerForItemOverride
