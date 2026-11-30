@@ -19,7 +19,7 @@ For examples, use the [dialogs](how-to/dialogs.md), [forms](how-to/forms-and-val
 
 ## Explore the Controls Tour
 
-The [Controls Tour script](https://github.com/sintaxasn/Fluence.Wpf/blob/60a59e29ee7e9fb206003e3759e369f85f704b90/Fluence.Wpf.PowerShell.Module/examples/06-ControlsTour.ps1#L31-L37) opens on Inputs and uses ten category buttons to switch between pages. It demonstrates the controls together with common variations and event handling. The examples are composed in a custom `FluenceWindow`; the prompt commands above remain the shorter choice when their built-in interaction fits your task.
+The [Controls Tour script](https://github.com/sintaxasn/Fluence.Wpf/blob/main/Fluence.Wpf.PowerShell.Module/examples/06-ControlsTour.ps1) opens on Inputs and uses thirteen category buttons to switch between two-column pages. It demonstrates the controls together with common variations and event handling. The examples are composed in a custom `FluenceWindow`; the prompt commands above remain the shorter choice when their built-in interaction fits your task.
 
 | Category | Examples and variations |
 | --- | --- |
@@ -33,6 +33,9 @@ The [Controls Tour script](https://github.com/sintaxasn/Fluence.Wpf/blob/60a59e2
 | Surfaces | ContentDialog with Save, Discard, and Cancel actions; TeachingTip; Expander; borders; TitleBar; and FlyoutPresenter. |
 | Layout | DockPanel, StackPanel, separators, SmoothScrollViewer with themed scrollbar, icons, Image, typography, and all four Card styles. |
 | Acrylic | Moving source colors and a solid fallback switch for an in-app acrylic surface. |
+| Workflows | Workspace details, loading placeholders, a budget range, date and color choices, segmented views, a persistent split pane, a preview carousel, and keyboard-scoped commands. |
+| Editing | Rich text notes, recipient tokens, tab reordering, image cropping, metadata actions, and a finite animated status icon. |
+| Panels | Wrap and staggered layouts, relative positioning, a resizeable preview, and a virtualized uniform grid with 10,000 items. |
 
 Use a prompt command such as `Show-FluenceDialog` when its supported prompts and result object match the interaction you need. Use `Show-FluenceWindow` when you need to arrange controls in your own XAML or create a different interaction with event handlers. The [Windows from XAML guide](how-to/windows-from-xaml.md) explains those patterns.
 
@@ -110,4 +113,25 @@ Each category has a Light and Dark capture. Expand a category to compare its pag
 
 ![Controls Tour acrylic fallback in Light](../screenshots/powershell-acrylic-light.png)
 ![Controls Tour acrylic fallback in Dark](../screenshots/powershell-acrylic-dark.png)
+</details>
+
+<details>
+<summary>Workflows</summary>
+
+![Controls Tour Workflows page in Light theme](../screenshots/powershell-workflows-light.png)
+![Controls Tour Workflows page in Dark theme](../screenshots/powershell-workflows-dark.png)
+</details>
+
+<details>
+<summary>Editing</summary>
+
+![Controls Tour Editing page in Light theme](../screenshots/powershell-editing-light.png)
+![Controls Tour Editing page in Dark theme](../screenshots/powershell-editing-dark.png)
+</details>
+
+<details>
+<summary>Panels</summary>
+
+![Controls Tour Panels page in Light theme](../screenshots/powershell-panels-light.png)
+![Controls Tour Panels page in Dark theme](../screenshots/powershell-panels-dark.png)
 </details>
