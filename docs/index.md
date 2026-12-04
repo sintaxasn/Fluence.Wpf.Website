@@ -1,18 +1,18 @@
 ﻿# Fluence.Wpf documentation
 
-Fluence.Wpf gives WPF windows and controls the Windows 11 Fluent look, with light, dark, and high contrast themes and custom accent colors. It supports .NET Framework 4.7.2, .NET 8, and .NET 10, so an existing app can adopt it without moving to WinUI or a newer .NET release. It is published as a NuGet package for C# applications and as a PowerShell module for scripts that need a dialog or window.
+Fluence.Wpf gives WPF windows and controls the Windows 11 look. Use light, dark, or high contrast themes and choose your own accent color. You can keep your WPF project on .NET Framework 4.7.2 or .NET 10 when you add the NuGet package. Use the PowerShell module when a script needs a dialog or window.
 
 ## Explore the product
 
-Start with the [Features page](/features) to see the visual system, controls, themes, accent behavior, and Mica or Acrylic backdrops in both themes.
+On the [Features page](/features), you can see the same window change theme and accent and switch from Mica to Acrylic.
 
 ## Build a WPF application in C#
 
-The [C# Library](csharp/index.md) documentation covers installation, the first window, theme setup, control selection, walkthroughs, the control catalog, and the generated API reference. Use it when you are building or maintaining a WPF application.
+Start in the [C# Library](csharp/index.md) to install the package, apply a theme, and open your first window. The same section links to the walkthroughs, control catalog, and API reference.
 
 ## Add Fluent UI to a PowerShell script
 
-The [PowerShell module](powershell/README.md) documentation covers installation, dialogs, validated forms, progress, custom XAML windows, runtime theming, and the function reference. Use it when the script is the application entry point or when you need a small operator-facing UI.
+Start with the [PowerShell module](powershell/README.md) to add a message, validated form, or progress window to a script. The guides also cover loading XAML, changing the theme at runtime, and looking up a command.
 
 ## Shared references
 
@@ -20,4 +20,4 @@ The [PowerShell module](powershell/README.md) documentation covers installation,
 - [WinUI parity notes](winui-parity.md) records where Fluence follows WinUI and where WPF requires a translation.
 - [Accessibility reference](reference/accessibility.md) describes keyboard, focus, automation, high contrast, and right-to-left considerations.
 
-Interested in contributing? Use the [C# contributing guide](csharp/contributing.md) or [PowerShell contributing guide](powershell/contributing.md). Repository-wide policies are in [CONTRIBUTING.md](../CONTRIBUTING.md).
+To contribute, use the [C# contributing guide](csharp/contributing.md) or [PowerShell contributing guide](powershell/contributing.md). Repository-wide policies are in [CONTRIBUTING.md](../CONTRIBUTING.md).

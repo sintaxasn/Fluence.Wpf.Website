@@ -15,7 +15,6 @@ html[data-theme='dark'] .heroLockupDark { display: block; }
 .heroLead { animation-delay: .1s; }
 .heroActions { animation-delay: .2s; }
 .heroMeta { animation-delay: .3s; }
-.kicker { color: var(--fluence-accent-text); font-size: .76rem; font-weight: 700; letter-spacing: .11em; text-transform: uppercase; }
 .heroTitle { margin: 1rem 0 1.3rem; font-size: clamp(2.25rem, 5vw, 3.5rem); font-weight: 700; letter-spacing: -.035em; line-height: 1.3; color: var(--fluence-accent-text); }
 .heroTitleAccent { color: var(--fluence-accent-text); font-style: normal; }
 .heroTitleNeutral { color: var(--fluence-ink); font-weight: 500; font-style: normal; }
@@ -44,7 +43,6 @@ html[data-theme='dark'] .heroScreenshotDark { top: 0; left: 0; z-index: 1; anima
 .benefitsHeading p { max-width: 38rem; margin: 0; color: var(--fluence-muted); line-height: 1.7; font-size: 1.03rem; }
 .benefitGrid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
 .benefitCard { min-width: 0; padding: clamp(1.4rem, 2.4vw, 2rem); border: 1px solid var(--fluence-line-strong); border-radius: 10px; background: var(--fluence-surface); box-shadow: var(--fluence-shadow); }
-.benefitNumber { display: inline-block; margin-bottom: 1.5rem; color: var(--fluence-accent-text); font-size: .78rem; font-weight: 700; letter-spacing: .1em; }
 .benefitCard h3 { margin: 0 0 .7rem; color: var(--fluence-ink); font-size: 1.15rem; line-height: 1.3; }
 .benefitCard p { margin: 0; color: var(--fluence-muted); font-size: .93rem; line-height: 1.65; }
 .textLink { display: inline-flex; align-items: center; gap: .8rem; margin-top: 2rem; color: var(--fluence-accent-text); font-size: .93rem; font-weight: 700; text-decoration: none; transition: color var(--fluence-transition-slow); }

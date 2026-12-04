@@ -25,7 +25,7 @@ A numeric input control with optional spin buttons and min/max clamping.
 public NumberBox()
 ```
 
-Creates a new `NumberBox` instance.
+Initializes a new instance of the [NumberBox](NumberBox.md) class.
 
 ## Properties
 
@@ -37,7 +37,9 @@ Creates a new `NumberBox` instance.
 public bool AcceptsExpression { get; set; }
 ```
 
-Gets or sets whether the control may parse simple expressions (reserved).
+Gets or sets whether committing the input evaluates arithmetic expressions.
+
+**Remarks:** Supports addition, subtraction, multiplication, division, exponentiation, and parentheses.
 
 <a id="api-12e3f44040e7"></a>
 

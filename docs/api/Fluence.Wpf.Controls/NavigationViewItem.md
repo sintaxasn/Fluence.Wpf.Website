@@ -81,7 +81,7 @@ Gets whether the item is currently being pressed by a pointer.
 protected override AutomationPeer OnCreateAutomationPeer()
 ```
 
-Documentation inherited from the [ListBoxItem API](../Fluence.Wpf.Controls/ListBoxItem.md).
+Documentation inherited from the [ListBoxItem API](ListBoxItem.md).
 
 <a id="api-efe1d36bb9f3"></a>
 
@@ -91,7 +91,7 @@ Documentation inherited from the [ListBoxItem API](../Fluence.Wpf.Controls/ListB
 protected override void OnKeyDown(KeyEventArgs e)
 ```
 
-Documentation inherited from the [ListBoxItem API](../Fluence.Wpf.Controls/ListBoxItem.md).
+Documentation inherited from the [ListBoxItem API](ListBoxItem.md).
 
 <a id="api-46b186e26feb"></a>
 
@@ -101,7 +101,7 @@ Documentation inherited from the [ListBoxItem API](../Fluence.Wpf.Controls/ListB
 protected override void OnMouseLeave(MouseEventArgs e)
 ```
 
-Documentation inherited from the [ListBoxItem API](../Fluence.Wpf.Controls/ListBoxItem.md).
+Documentation inherited from the [ListBoxItem API](ListBoxItem.md).
 
 <a id="api-75ef391d0d83"></a>
 
@@ -111,7 +111,7 @@ Documentation inherited from the [ListBoxItem API](../Fluence.Wpf.Controls/ListB
 protected override void OnMouseLeftButtonDown(MouseButtonEventArgs e)
 ```
 
-Documentation inherited from the [ListBoxItem API](../Fluence.Wpf.Controls/ListBoxItem.md).
+Documentation inherited from the [ListBoxItem API](ListBoxItem.md).
 
 <a id="api-517def0cd551"></a>
 
@@ -121,7 +121,7 @@ Documentation inherited from the [ListBoxItem API](../Fluence.Wpf.Controls/ListB
 protected override void OnMouseLeftButtonUp(MouseButtonEventArgs e)
 ```
 
-Documentation inherited from the [ListBoxItem API](../Fluence.Wpf.Controls/ListBoxItem.md).
+Documentation inherited from the [ListBoxItem API](ListBoxItem.md).
 
 <a id="api-de3adc40d544"></a>
 
@@ -131,7 +131,7 @@ Documentation inherited from the [ListBoxItem API](../Fluence.Wpf.Controls/ListB
 protected override void OnPreviewMouseLeftButtonDown(MouseButtonEventArgs e)
 ```
 
-Documentation inherited from the [ListBoxItem API](../Fluence.Wpf.Controls/ListBoxItem.md).
+Documentation inherited from the [ListBoxItem API](ListBoxItem.md).
 
 **Remarks:** Parent [NavigationView](NavigationView.md) derives from `Selector` (not [ListBox](ListBox.md)). [ListBoxItem](ListBoxItem.md) handles mouse on the bubbling route and may mark the event handled before selection sync runs; we handle preview mouse and sync selection on the parent so clicks always update selection.
 
@@ -143,7 +143,7 @@ Documentation inherited from the [ListBoxItem API](../Fluence.Wpf.Controls/ListB
 protected override void OnPropertyChanged(DependencyPropertyChangedEventArgs e)
 ```
 
-Documentation inherited from the [ListBoxItem API](../Fluence.Wpf.Controls/ListBoxItem.md).
+Documentation inherited from the [ListBoxItem API](ListBoxItem.md).
 
 **Remarks:** Evicts the parent [NavigationView](NavigationView.md)'s cached Top-overflow natural width when content is replaced or an item property affecting measure changes. An item collapsed in the overflow menu is never measured, so it cannot raise the ordinary size-change signal. A hidden WPF `TextBlock` is watched separately for text changes. `VisibilityProperty` is excluded from width eviction because the overflow pass itself toggles it without changing the content width.
 

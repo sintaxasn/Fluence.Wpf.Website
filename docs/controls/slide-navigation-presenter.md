@@ -2,9 +2,7 @@
 
 ## Description
 
-SlideNavigationPresenter animates content changes. Set `TransitionEffect` to choose the incoming direction.
-
-Use it when content changes should slide in a direction selected by the caller.
+Set `TransitionEffect` on `SlideNavigationPresenter` to choose which side incoming content slides in from.
 
 | Light | Dark |
 | --- | --- |
@@ -37,7 +35,7 @@ SectionHost.Content = new System.Windows.Controls.TextBlock { Text = "Previous v
 
 ## State and behavior
 
-The default is `FromRight`. The control does not infer navigation direction; the caller sets `FromLeft` before a backward change.
+Incoming content slides in from the right by default. Set `TransitionEffect` to `FromLeft` before changing the content when the user goes back.
 
 ## Related
 

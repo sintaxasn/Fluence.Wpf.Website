@@ -1,6 +1,6 @@
 ﻿# PowerShell basic usage
 
-This short example builds a deployment note prompt and reads the answer. Complete [installation](installation.md) first. You need an interactive Windows desktop.
+Run this from an interactive Windows desktop after [installing the module](installation.md). The script asks whether to continue. Choose Yes to open the deployment note form.
 
 ## 1. Import the module
 
@@ -45,9 +45,9 @@ if ($result.Save)
 }
 ```
 
-Clear the application name and choose Save to see validation keep the dialog open. The result has a property for each named prompt and a Boolean flag for each button, plus `Cancelled` and `TimedOut`. Check the button flag before using input values.
+Clear the application name and click Save. Validation keeps the dialog open when you try to save with a blank name. Check `$result.Save` before reading the input values. The result has a property for each named prompt and a Boolean flag for each button, plus `Cancelled` and `TimedOut`.
 
-The following images show the form layout with example values.
+Here is the form with sample values in both themes.
 
 ![Form dialog in light mode](images/dialog-form-light.png)
 
@@ -55,6 +55,6 @@ The following images show the form layout with example values.
 
 ## 4. Put it in a script
 
-Save the import and the two examples above, in order, as `DeploymentNote.ps1`. Run the script from a PowerShell console after installing the module. The example displays and reads values; it does not deploy an application.
+Save the import and the two examples above, in order, as `DeploymentNote.ps1`. With the module installed, run the script from a PowerShell console. It stops after displaying and reading values, before any deployment work.
 
 Use the [forms walkthrough](how-to/forms-and-validation.md) for other input types and validation rules, or the [Functions Reference](reference/README.md) for parameters and return values.

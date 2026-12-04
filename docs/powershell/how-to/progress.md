@@ -1,6 +1,6 @@
 ﻿# Show progress during a long task
 
-`Show-FluenceProgress` opens a non-modal window and returns a handle immediately. The window has a message, an optional detail line, and a progress bar. A script must close it; the user cannot.
+Use `Show-FluenceProgress` when the script needs to keep working while a window shows a message, an optional detail line, and a progress bar. It returns a handle immediately. Only the script can close the progress window.
 
 ## Open, update, and close
 
@@ -25,13 +25,9 @@ Only one progress window may be open at a time. A second open call throws. Closi
 
 The progress window accepts `-Title` and `-TitleBarIcon`. See [title-bar customization](dialogs.md#customize-the-title-bar) for icon formats. Progress does not expose `-ShowIcon`.
 
-The next capture shows an indeterminate progress bar in light mode.
-
 ![Indeterminate progress window in light mode](../images/progress-indeterminate-light.png)
 
 ## Report measured progress
-
-Progress windows in both captured themes:
 
 ![Progress window in light mode](../images/progress-light.png)
 
@@ -61,7 +57,7 @@ An empty `-Detail` hides that line. An omitted property keeps its current value.
 
 ## Keep an inline window responsive
 
-On a calling STA thread, the progress window shares the script's dispatcher. A long operation that never yields or calls a module command can leave it looking frozen. Call `Update-FluenceProgress` during the work, including with no changed text when needed, to pump pending UI work.
+On an STA thread, the window shares your script’s dispatcher. If a long operation never yields or calls a module command, the window can look frozen. Call `Update-FluenceProgress` during the operation so WPF can process its queue, even when you have no new text to display.
 
 ```powershell
 $job = Start-Job { Start-Sleep -Seconds 20 }

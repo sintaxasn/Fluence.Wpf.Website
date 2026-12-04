@@ -2,7 +2,7 @@
 
 ## Description
 
-Use TeachingTip for contextual, non-blocking coaching anchored to a UI element.
+Anchor a `TeachingTip` to the control you want to explain. Users can keep working while the tip is open.
 
 | Light | Dark |
 | --- | --- |
@@ -41,7 +41,7 @@ var tip = new Fluence.Wpf.Controls.TeachingTip { Title = "Tip", IsOpen = true };
 
 ## State and behavior
 
-IsOpen shows contextual coaching; action or close controls update its open state.
+Set `IsOpen` to show the tip. The action and close controls update its open state.
 
 ## Events
 

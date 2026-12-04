@@ -2,9 +2,7 @@
 
 ## Description
 
-Separator divides related groups of content with a themed stroke.
-
-Use it between related groups of controls or commands.
+Add a `Separator` between groups of controls or commands. Its stroke follows the theme.
 
 | Light | Dark |
 | --- | --- |
@@ -31,11 +29,11 @@ var separator = new Fluence.Wpf.Controls.Separator();
 | Property | Default | Purpose |
 | --- | --- | --- |
 | `Width` | `NaN` (automatic) | Allows layout to determine width. |
-| `Height` | `NaN` (automatic) | Allows layout to determine height. |
+| `Height` | `1` | Sets the thickness in device-independent pixels. |
 
 ## State and behavior
 
-The divider separates content groups and follows theme strokes.
+The divider is 1 DIP high and stretches across the available width.
 
 ## Related
 

@@ -2,9 +2,7 @@
 
 ## Description
 
-Use ContentDialog for modal prompts that require an explicit choice (confirmations, errors, sign-in).
-
-The images show the dialog while it is open. A closed dialog has no visible surface.
+Use `ContentDialog` when the user needs to respond before continuing, such as confirming an action, acknowledging an error, or signing in.
 
 | Light | Dark |
 | --- | --- |
@@ -38,7 +36,7 @@ Call `ShowAsync` on the UI dispatcher while an owner window is active.
 
 ## State and behavior
 
-ShowAsync presents a modal choice; button actions complete it with a result.
+Await `ShowAsync()` to get the result of the user's choice.
 
 ## Additional behavior
 

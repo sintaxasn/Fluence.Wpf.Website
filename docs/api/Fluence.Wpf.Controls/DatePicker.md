@@ -9,7 +9,7 @@
 public class DatePicker : Control
 ```
 
-A control that lets the user pick a calendar date from day, month, and year selector columns hosted in a light-dismiss flyout, mirroring the WinUI 3 `DatePicker`. The always-visible field is a button-styled row showing the selected day, month name, and year ordered by the current culture's short date pattern; the flyout commits the pending column selection through its accept button and discards it through cancel.
+A control that lets the user pick a calendar date from day, month, and year selector columns hosted in a light-dismiss flyout, mirroring the WinUI 3 `DatePicker`. The always-visible field is a button-styled row showing the selected day, month name, and year ordered by an assigned Language or the current culture's short date pattern; the flyout commits the pending column selection through its accept button and discards it through cancel.
 
 **Base type:** [`Control`](https://learn.microsoft.com/dotnet/api/system.windows.controls.control) (including inherited WPF and .NET members)
 
@@ -87,7 +87,7 @@ Gets or sets whether the month segment and selector column are shown.
 public string PlaceholderText { get; set; }
 ```
 
-Gets or sets the placeholder text shown in the field while [SelectedDate](DatePicker.md#api-4d06d707829c) is `null` (for example "Pick a date").
+Gets or sets a prompt to show while [SelectedDate](DatePicker.md#api-4d06d707829c) is `null`. The default empty string displays separate labels for the visible date fields in the picker's date order.
 
 <a id="api-4d06d707829c"></a>
 

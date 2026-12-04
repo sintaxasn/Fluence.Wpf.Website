@@ -51,7 +51,7 @@ public bool CheckCurrent()
 
 Returns whether the text of the [AutoSuggestBox](../Fluence.Wpf.Controls/AutoSuggestBox.md) that raised this event is unchanged since the event was raised. Use this WinUI parity helper to discard stale asynchronous filtering results. Returns `true` for instances not raised by an [AutoSuggestBox](../Fluence.Wpf.Controls/AutoSuggestBox.md).
 
-**Returns:** `true` when the owning box text still matches the text captured when the event was raised; otherwise `false`.
+**Returns:** `true` when no later text change has occurred and, for a lookup, the owning box has not cancelled the request; otherwise `false`.
 
 ## Related types
 

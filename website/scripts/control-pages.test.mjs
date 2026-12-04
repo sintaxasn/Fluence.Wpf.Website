@@ -4,6 +4,7 @@ import os from 'node:os';
 import path from 'node:path';
 import test, { after } from 'node:test';
 import { fileURLToPath } from 'node:url';
+import { listApiNamespaces } from '../plugins/api-sidebar.mjs';
 import {
   GENERATED_MARKER, addCatalogControls, isGeneratedContent, parseApiPage, parseCatalog, rebaseLinks, syncControlPages,
 } from '../plugins/control-pages.mjs';
@@ -251,6 +252,15 @@ test('shows screenshots only when both themed captures exist', () => {
   syncControlPages({ docsRoot: both });
   assert.ok(read(both, 'controls/widget.md').includes(
     '| ![Widget in light mode](../screenshots/controls/widget-light.png) | ![Widget in dark mode](../screenshots/controls/widget-dark.png) |'));
+});
+
+test('lists only namespaces with a generated index after a docs sync', () => {
+  const root = makeDocs({ files: { 'api/Fluence.Wpf.Icons/index.md': '# Icons' } });
+  const api = path.join(root, 'api');
+  const indexes = listApiNamespaces(api);
+  assert.ok(indexes.includes('Fluence.Wpf.Icons'));
+  fs.unlinkSync(path.join(api, 'Fluence.Wpf.Icons', 'index.md'));
+  assert.deepEqual(listApiNamespaces(api), indexes.filter((name) => name !== 'Fluence.Wpf.Icons'));
 });
 
 test('adds unlisted catalog guides to the category of their catalog section', () => {

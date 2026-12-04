@@ -1,6 +1,6 @@
 ﻿# Show messages and dialogs
 
-Use this guide after [importing the module](../usage.md). It covers responses, custom actions, timers, images, placement, and restart decisions.
+After [importing the module](../usage.md), try a Yes/No prompt before wiring up a real action. Decide what the script should do if someone closes the window or lets the timer run out.
 
 ## Ask a question
 
@@ -14,9 +14,7 @@ if ($answer -eq 'Yes')
 }
 ```
 
-Esc and the title bar close button return the cancel button, or the last button if the preset has no cancel button. For `YesNo`, a dismiss returns `No`; for `OK`, it returns `OK`. The command always returns a button name. An array passed to `-Message` displays as separate paragraphs.
-
-The message dialog is shown in both themes here.
+You always get a button name back. If someone presses Esc or closes the window from the title bar, Fluence returns the cancel button when there is one. Otherwise it returns the last button in the preset. That gives you `No` for `YesNo` and `OK` for `OK`. Pass an array to `-Message` to display separate paragraphs.
 
 ![Message dialog in light mode](../images/message-light.png)
 
@@ -96,8 +94,6 @@ Screenshots on this page are rendered offscreen, so they omit the native window 
 
 ## Ask about restarting
 
-The restart prompt appearance is shown in both themes.
-
 ![Restart prompt in light mode](../images/restart-prompt-light.png)
 
 ![Restart prompt in dark mode](../images/restart-prompt-dark.png)
@@ -112,7 +108,7 @@ switch ($outcome)
 }
 ```
 
-The command reports `Restart`, `Later`, or `TimedOut`; the calling script decides whether to restart. Its warning icon and topmost behavior are defaults. Use `-NotTopmost` to change the latter.
+The prompt returns `Restart`, `Later`, or `TimedOut`. Use that value in your script to decide whether to restart. The prompt has a warning icon and stays on top by default. Pass `-NotTopmost` to let other windows cover it.
 
 Appearance options on a dialog set process state. `-Theme` and `-Backdrop` are accepted by dialog commands; `Show-FluenceDialog` also accepts `-Accent`. Later dialogs inherit the applied values until changed. See [change appearance at runtime](theming-at-runtime.md).
 

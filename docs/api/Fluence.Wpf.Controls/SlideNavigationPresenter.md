@@ -43,7 +43,7 @@ Creates a new `SlideNavigationPresenter` instance.
 public SlideNavigationTransitionEffect TransitionEffect { get; set; }
 ```
 
-Gets or sets the side the incoming content enters from on the next content change. Set it before assigning `Content`, the way a WinUI caller passes a fresh transition info to each `Frame.Navigate` call: forward through a set of peers is [FromRight](../Fluence.Wpf/SlideNavigationTransitionEffect.md#api-7038c906e4aa), backward is [FromLeft](../Fluence.Wpf/SlideNavigationTransitionEffect.md#api-9281828995c5).
+Gets or sets the transition to apply on the next content change. Set it before assigning `Content`, the way a WinUI caller passes a fresh transition info to each `Frame.Navigate` call: forward through a set of peers is [FromRight](../Fluence.Wpf/SlideNavigationTransitionEffect.md#api-7038c906e4aa), backward is [FromLeft](../Fluence.Wpf/SlideNavigationTransitionEffect.md#api-9281828995c5).
 
 ## Methods
 

@@ -2,9 +2,7 @@
 
 ## Description
 
-Use ContextMenu for actions that apply to a selected item or region.
-
-The images show the open menu. A closed context menu has no visible surface.
+Put actions that apply to a specific item or region in a `ContextMenu` on that target.
 
 | Light | Dark |
 | --- | --- |
@@ -37,7 +35,7 @@ menu.Items.Add(new Fluence.Wpf.Controls.MenuItem { Header = "Open" });
 
 ## State and behavior
 
-The menu opens at the target and closes after a command or light dismissal.
+The menu opens at its target. Invoking a command or dismissing the menu closes it.
 
 ## Events
 

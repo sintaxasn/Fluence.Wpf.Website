@@ -176,9 +176,57 @@
       "provenance": "source-generated"
     },
     {
+      "path": "docs/api/Fluence.Wpf.Collections/IIncrementalPageSource-1.md",
+      "kind": "reference",
+      "sha256": "a8ee8ccbbb1499ec388eb3c9e6887e917a43e3ef501f74f31ccc2d419108a5af",
+      "provenance": "source-generated"
+    },
+    {
+      "path": "docs/api/Fluence.Wpf.Collections/IncrementalLoadingCollection-1.md",
+      "kind": "reference",
+      "sha256": "91f7d6b7f8d35927d854866b9b7e47cbdc8b1a7081ce6e0dffb538e685d61eae",
+      "provenance": "source-generated"
+    },
+    {
+      "path": "docs/api/Fluence.Wpf.Collections/IncrementalPage-1.md",
+      "kind": "reference",
+      "sha256": "3ff31d5531c7d13ac121ad91604db1026c32cfa5d91021f05e87f95eea378e79",
+      "provenance": "source-generated"
+    },
+    {
+      "path": "docs/api/Fluence.Wpf.Collections/index.md",
+      "kind": "reference",
+      "sha256": "dfe05fe95e433f4bf65487603b2cb3e2ce3efa25b5cdbd831536452f7ca7a503",
+      "provenance": "source-generated"
+    },
+    {
+      "path": "docs/api/Fluence.Wpf.Commands/KeyboardAccelerator.md",
+      "kind": "reference",
+      "sha256": "8d9a2b361fe62935e7323efbcf2f7d245eb43e0ad875a9e77864df63d16d1ff5",
+      "provenance": "source-generated"
+    },
+    {
+      "path": "docs/api/Fluence.Wpf.Commands/KeyboardAccelerators.md",
+      "kind": "reference",
+      "sha256": "55c381ce2254e4dc26bfac8e494cee8809d3487f2684e8f3cd5ee224c0fe74dc",
+      "provenance": "source-generated"
+    },
+    {
+      "path": "docs/api/Fluence.Wpf.Commands/index.md",
+      "kind": "reference",
+      "sha256": "cf14c1699f140c28e09559bc60d33c619def205ba262b593a34abbafe9eae516",
+      "provenance": "source-generated"
+    },
+    {
       "path": "docs/api/Fluence.Wpf.Controls/AcrylicElement.md",
       "kind": "reference",
       "sha256": "747272398cc333e3d4decc02617dd4bc5c113c5e22184c719f108aaa851c9351",
+      "provenance": "source-generated"
+    },
+    {
+      "path": "docs/api/Fluence.Wpf.Controls/AnimatedIcon.md",
+      "kind": "reference",
+      "sha256": "5d024cce72452b88805fe53596bb14a7936652d86e8e03e024ba3b3f847d7361",
       "provenance": "source-generated"
     },
     {
@@ -188,9 +236,15 @@
       "provenance": "source-generated"
     },
     {
+      "path": "docs/api/Fluence.Wpf.Controls/AppBarToggleButton.md",
+      "kind": "reference",
+      "sha256": "d6900c8969b8d11cc8b648236f69abb3ec1625bc7f4f0b4be5640076ada30925",
+      "provenance": "source-generated"
+    },
+    {
       "path": "docs/api/Fluence.Wpf.Controls/AutoSuggestBox.md",
       "kind": "reference",
-      "sha256": "d982c18e3d26e06ad07fc3d1c4ef2a379293e22a4812f3d98394b8c4226834b3",
+      "sha256": "71b06b08ea35ca7079c75b8790809645344e5b6c47d6887b1a4e4a848c8ba77f",
       "provenance": "source-generated"
     },
     {
@@ -202,7 +256,7 @@
     {
       "path": "docs/api/Fluence.Wpf.Controls/BreadcrumbBar.md",
       "kind": "reference",
-      "sha256": "af7f3bf57a8ab34b20cae6b340935ef99aaf7ac10d48c3edfccbc258188ce171",
+      "sha256": "02186fec82a837719db9554f9ed0aa79c84be83564a240667fbdf28a083113df",
       "provenance": "source-generated"
     },
     {
@@ -232,13 +286,25 @@
     {
       "path": "docs/api/Fluence.Wpf.Controls/ColorPicker.md",
       "kind": "reference",
-      "sha256": "12f98c9773ddef1345fe4dbaeabcd2bc35c925552ef2ccd6632a93b95ec72e1d",
+      "sha256": "24f1199b4064a70d9f4e1bd7ee853023ed1959f3257b7c624502dcfaf91512db",
+      "provenance": "source-generated"
+    },
+    {
+      "path": "docs/api/Fluence.Wpf.Controls/ColorPickerButton.md",
+      "kind": "reference",
+      "sha256": "724af8074b55fe74a53393bddcf9fcaa613772ccd619ee035af2392c0fb9549e",
       "provenance": "source-generated"
     },
     {
       "path": "docs/api/Fluence.Wpf.Controls/ComboBox.md",
       "kind": "reference",
       "sha256": "b5b509c9f6e46402c68473ee18952ea110621535404486062051c763f97e5b94",
+      "provenance": "source-generated"
+    },
+    {
+      "path": "docs/api/Fluence.Wpf.Controls/CommandBar.md",
+      "kind": "reference",
+      "sha256": "dbb430186bb2aab282359e882e75ff6c7382fd16997b6105665b699ff152598d",
       "provenance": "source-generated"
     },
     {
@@ -254,6 +320,18 @@
       "provenance": "source-generated"
     },
     {
+      "path": "docs/api/Fluence.Wpf.Controls/CommandBarItem.md",
+      "kind": "reference",
+      "sha256": "92e707d6a99a1d80a2496b614c7e58209ddcecf7b45739f1da9e3f72f1211572",
+      "provenance": "source-generated"
+    },
+    {
+      "path": "docs/api/Fluence.Wpf.Controls/CommandBarItemCollection.md",
+      "kind": "reference",
+      "sha256": "f5e8ece118b003aa0b8f52649a37803d4603e95b2458c7d2a8fe6908950814f1",
+      "provenance": "source-generated"
+    },
+    {
       "path": "docs/api/Fluence.Wpf.Controls/ContentDialog.md",
       "kind": "reference",
       "sha256": "398cb8f6542b3831f367ea58634f6e1f13cf5a284226ba0136451ec0a55ff6ac",
@@ -266,15 +344,21 @@
       "provenance": "source-generated"
     },
     {
+      "path": "docs/api/Fluence.Wpf.Controls/ControlSizeTrigger.md",
+      "kind": "reference",
+      "sha256": "865b4c6c2696d4b87098a794ad6500b5c39a6ab7d953fc6959963c3c4a37b7ca",
+      "provenance": "source-generated"
+    },
+    {
       "path": "docs/api/Fluence.Wpf.Controls/DataGrid.md",
       "kind": "reference",
-      "sha256": "9c668b2bbf40f0d5c2438a089424f8bbef68cdd811890a2f2f13f1eadd9fec9d",
+      "sha256": "843493d42c0fd824da6ebc478dbc3cc9c0bbb09a3501f1a1524ec301930ba69e",
       "provenance": "source-generated"
     },
     {
       "path": "docs/api/Fluence.Wpf.Controls/DatePicker.md",
       "kind": "reference",
-      "sha256": "db4fb61b3760bb19787ad0d2fefb606c599017fa447ec31ff5c71597eca40ad2",
+      "sha256": "49721939a0e310ee0cd0ae5ac2534cddf691cd4c59c53173dc548217f1817fe6",
       "provenance": "source-generated"
     },
     {
@@ -286,13 +370,19 @@
     {
       "path": "docs/api/Fluence.Wpf.Controls/DropDownButton.md",
       "kind": "reference",
-      "sha256": "0e294721dedbb503720737d991a68e868ae687a23734bf3004c58024307888e7",
+      "sha256": "3d6e8fdd731834829302ae90d97423b3fde9a5006afb2f43f24cf8329466f0eb",
       "provenance": "source-generated"
     },
     {
       "path": "docs/api/Fluence.Wpf.Controls/Expander.md",
       "kind": "reference",
-      "sha256": "a8f0d3c8b28677b0e3f055c8d7fd69d65752d58b529f93b94a0e97271e988dcf",
+      "sha256": "c644ac7c94a50431c4644ad3f754ab75c0ba2cf98806b7f5fbb4f1390806508e",
+      "provenance": "source-generated"
+    },
+    {
+      "path": "docs/api/Fluence.Wpf.Controls/FlipView.md",
+      "kind": "reference",
+      "sha256": "1609edcf51f12fbfd629a790f56eff9b4db507ccc92fe0806e8584974163392b",
       "provenance": "source-generated"
     },
     {
@@ -332,9 +422,27 @@
       "provenance": "source-generated"
     },
     {
+      "path": "docs/api/Fluence.Wpf.Controls/ITreeViewSelectionAdapter.md",
+      "kind": "reference",
+      "sha256": "7caf8e31177a263348debeee5d0f6500492455ea174b992be81d920a84b33525",
+      "provenance": "source-generated"
+    },
+    {
+      "path": "docs/api/Fluence.Wpf.Controls/IconSourceElement.md",
+      "kind": "reference",
+      "sha256": "6ade62e60a3453c89147e911b446bce219287b18a8710f41fc78d416c5fc2a72",
+      "provenance": "source-generated"
+    },
+    {
       "path": "docs/api/Fluence.Wpf.Controls/Image.md",
       "kind": "reference",
       "sha256": "84ae4d1fa37aadb10882487e0c30c802b6035ab1c68e55aee4edd85c14bec764",
+      "provenance": "source-generated"
+    },
+    {
+      "path": "docs/api/Fluence.Wpf.Controls/ImageCropper.md",
+      "kind": "reference",
+      "sha256": "b2e74f156540fcc85afe1a1003f70b0c41dc8918782208ad39801cfb04543896",
       "provenance": "source-generated"
     },
     {
@@ -347,6 +455,12 @@
       "path": "docs/api/Fluence.Wpf.Controls/InfoBar.md",
       "kind": "reference",
       "sha256": "7277e6d678f47c1c17ad632232f39eef09294caabe01b019887036a6df837e38",
+      "provenance": "source-generated"
+    },
+    {
+      "path": "docs/api/Fluence.Wpf.Controls/ItemContainer.md",
+      "kind": "reference",
+      "sha256": "ba05120bb0ee56affc6ac96c5d317b4746e06d71eb95f1b376f630b853cea93f",
       "provenance": "source-generated"
     },
     {
@@ -368,6 +482,12 @@
       "provenance": "source-generated"
     },
     {
+      "path": "docs/api/Fluence.Wpf.Controls/ListViewExtensions.md",
+      "kind": "reference",
+      "sha256": "8c6537a4696c71c07c6b1d23d63f9a3ed1e9053ca37331c2e62932afa69d4a84",
+      "provenance": "source-generated"
+    },
+    {
       "path": "docs/api/Fluence.Wpf.Controls/Menu.md",
       "kind": "reference",
       "sha256": "3b0c8ecb9c800e7c8a0a2e3620e2d397450df1cea6d9ffdcb54f3b376f5402db",
@@ -380,6 +500,18 @@
       "provenance": "source-generated"
     },
     {
+      "path": "docs/api/Fluence.Wpf.Controls/MetadataControl.md",
+      "kind": "reference",
+      "sha256": "c358cbf80b14f5fb56fa5711e661a7b13bc68e62516443410d649d60078f042d",
+      "provenance": "source-generated"
+    },
+    {
+      "path": "docs/api/Fluence.Wpf.Controls/MetadataItem.md",
+      "kind": "reference",
+      "sha256": "409fcacc80b34d36330d4491cd409b76d3770a36e4ccdcd829cbf44abd6ee764",
+      "provenance": "source-generated"
+    },
+    {
       "path": "docs/api/Fluence.Wpf.Controls/NavigationView.md",
       "kind": "reference",
       "sha256": "f5908ccf7c1e96db4e88e40d93cff8f2bca379ac2416f2b069edf434f3fe33b1",
@@ -388,7 +520,7 @@
     {
       "path": "docs/api/Fluence.Wpf.Controls/NavigationViewItem.md",
       "kind": "reference",
-      "sha256": "34b039e268d52073c74300808c4c41517c1e13ada519bc6fe1d82cb477cca8e7",
+      "sha256": "3a490274fc8af29ac817f3887e433eff2206c703e36b907a2d4d3af4b95da223",
       "provenance": "source-generated"
     },
     {
@@ -406,7 +538,7 @@
     {
       "path": "docs/api/Fluence.Wpf.Controls/NumberBox.md",
       "kind": "reference",
-      "sha256": "2664466429abcfaa15d9927381c512cf4ff7c7948befad68ebfce1832952305e",
+      "sha256": "8405a516411bcc8f0e51090638f015f8fbde6b397fc3300f4190738ff1fc36d3",
       "provenance": "source-generated"
     },
     {
@@ -440,21 +572,57 @@
       "provenance": "source-generated"
     },
     {
+      "path": "docs/api/Fluence.Wpf.Controls/PropertySizer.md",
+      "kind": "reference",
+      "sha256": "c9400596e93d92f43570d4a903a9688059d765f42c7e69041873bf855a224291",
+      "provenance": "source-generated"
+    },
+    {
       "path": "docs/api/Fluence.Wpf.Controls/RadioButton.md",
       "kind": "reference",
       "sha256": "cdd971d1fea7718a20b99025e5496d1c77c7cd06e36ef422ad679b260535d537",
       "provenance": "source-generated"
     },
     {
+      "path": "docs/api/Fluence.Wpf.Controls/RadioButtons.md",
+      "kind": "reference",
+      "sha256": "cd1be1b08b848a43a0ac8b1367be757507175072d9ee9b5a656e383f3f89f507",
+      "provenance": "source-generated"
+    },
+    {
+      "path": "docs/api/Fluence.Wpf.Controls/RadioMenuFlyoutItem.md",
+      "kind": "reference",
+      "sha256": "4390480d338c16ff055c44f4fdb00f639a71dafcdd88e5cb5ed17ccfaabd86b9",
+      "provenance": "source-generated"
+    },
+    {
+      "path": "docs/api/Fluence.Wpf.Controls/RangeSelector.md",
+      "kind": "reference",
+      "sha256": "f92ea298cae15137647aabfad7c383a1d9b5e133df206d094d420dccc0fc816b",
+      "provenance": "source-generated"
+    },
+    {
       "path": "docs/api/Fluence.Wpf.Controls/RatingControl.md",
       "kind": "reference",
-      "sha256": "f00374cc5572fc8d102729375157630bbef673dde7814f3968afb49d286c3fd7",
+      "sha256": "07c5311d119fb88ed54fe4110762cd901d68de0763029b7ecad993f7c9bbca90",
+      "provenance": "source-generated"
+    },
+    {
+      "path": "docs/api/Fluence.Wpf.Controls/RelativePanel.md",
+      "kind": "reference",
+      "sha256": "10486e39d1ec5f5560d7422a4be626e9233adbe6bc0718510d8bb31985563e8a",
       "provenance": "source-generated"
     },
     {
       "path": "docs/api/Fluence.Wpf.Controls/RepeatButton.md",
       "kind": "reference",
       "sha256": "f2d510ffecae03eb4ac9ec23260408bbd006b52d6fd89ca49eebb96bef629731",
+      "provenance": "source-generated"
+    },
+    {
+      "path": "docs/api/Fluence.Wpf.Controls/RichTextEditor.md",
+      "kind": "reference",
+      "sha256": "d21ae1377807b429c03b9aa36fab9876334906e5e65633ed96c0c12e69138358",
       "provenance": "source-generated"
     },
     {
@@ -466,13 +634,13 @@
     {
       "path": "docs/api/Fluence.Wpf.Controls/SelectorBar.md",
       "kind": "reference",
-      "sha256": "8aa4eb029b558156bcba9c853dee4fd58ce2e98eac6ace2033430ddca0732efb",
+      "sha256": "3318c696e29120a1cb7271c2a98f1aae59731cbf00692411b63b34251525516d",
       "provenance": "source-generated"
     },
     {
       "path": "docs/api/Fluence.Wpf.Controls/SelectorBarItem.md",
       "kind": "reference",
-      "sha256": "323f3587c9918a4b9c043aa415fc6b24a899d7d35dec7790d4beeaec75e82492",
+      "sha256": "c692d62c6a7655aa41c574f00eee7229480d89442e533b4f7929fc81ed0761dd",
       "provenance": "source-generated"
     },
     {
@@ -482,9 +650,27 @@
       "provenance": "source-generated"
     },
     {
+      "path": "docs/api/Fluence.Wpf.Controls/SettingsCard.md",
+      "kind": "reference",
+      "sha256": "86ff82aa40cce23e4f6f29a31f716befed0b9e9805c0f50963e467a39937ae22",
+      "provenance": "source-generated"
+    },
+    {
+      "path": "docs/api/Fluence.Wpf.Controls/SettingsExpander.md",
+      "kind": "reference",
+      "sha256": "f014cb46eed42f898e1d656057d7ac7437b28cd87fb5ead67f383f39c5e35ffe",
+      "provenance": "source-generated"
+    },
+    {
+      "path": "docs/api/Fluence.Wpf.Controls/Shimmer.md",
+      "kind": "reference",
+      "sha256": "6c35d76b45b93dd3166f97086466feee9f10abdb2b901a30390b5f6b1d8d7f4f",
+      "provenance": "source-generated"
+    },
+    {
       "path": "docs/api/Fluence.Wpf.Controls/SlideNavigationPresenter.md",
       "kind": "reference",
-      "sha256": "e506c6c0bc72f4f6a7983ee8e15ec84a56172d59d14c747a4f1f3057c64fdf70",
+      "sha256": "cc654595a895e898de6fe1c82f2aa6944e2d564f74271e3554fc1345b455d774",
       "provenance": "source-generated"
     },
     {
@@ -496,7 +682,13 @@
     {
       "path": "docs/api/Fluence.Wpf.Controls/SmoothScrollViewer.md",
       "kind": "reference",
-      "sha256": "cf16fb28eb9154d646821d256d2c359a2657790d8d5fee194bae33aa868125ed",
+      "sha256": "5d1cc6746ddd6fb3664f785e61d4d580a7250fc4432feb7b8b3baac78f8d6708",
+      "provenance": "source-generated"
+    },
+    {
+      "path": "docs/api/Fluence.Wpf.Controls/SpacedWrapPanel.md",
+      "kind": "reference",
+      "sha256": "ee829c650a09e8855137d295686a88e282b07e4710120e8ffe9efd34c17d6696",
       "provenance": "source-generated"
     },
     {
@@ -506,15 +698,39 @@
       "provenance": "source-generated"
     },
     {
+      "path": "docs/api/Fluence.Wpf.Controls/SplitView.md",
+      "kind": "reference",
+      "sha256": "c36b2cc829b91a4a30818a0f962cb6495113444e12cda3d435d94cb11e92fcb9",
+      "provenance": "source-generated"
+    },
+    {
       "path": "docs/api/Fluence.Wpf.Controls/StackPanel.md",
       "kind": "reference",
       "sha256": "c282fe679fe18b2017eb0ee0039a600a23a7f584c669f6ba9ecbce50f13300ca",
       "provenance": "source-generated"
     },
     {
+      "path": "docs/api/Fluence.Wpf.Controls/StaggeredPanel.md",
+      "kind": "reference",
+      "sha256": "8ce7df98416225396cb9600ff93338c55949c1922f147e8546705427a612a7e5",
+      "provenance": "source-generated"
+    },
+    {
+      "path": "docs/api/Fluence.Wpf.Controls/SwitchCase.md",
+      "kind": "reference",
+      "sha256": "ca3705bfea631390d34f6cde5525b1de3b9046cc0364a899db82316fc7ea150c",
+      "provenance": "source-generated"
+    },
+    {
+      "path": "docs/api/Fluence.Wpf.Controls/SwitchPresenter.md",
+      "kind": "reference",
+      "sha256": "ce8c4777bb6bf80ad76bfad6ade48e869833671c757a20395cf354d30a0ee065",
+      "provenance": "source-generated"
+    },
+    {
       "path": "docs/api/Fluence.Wpf.Controls/TabView.md",
       "kind": "reference",
-      "sha256": "d0b575b9f662f91e5a34fed592bc171c3898ecfaa69e2d23e0a8fe073abb23ff",
+      "sha256": "37c246e6c4f673ceeea6d9cac329c105b1ec2aa41bfc62b1bbd11abeed99e853",
       "provenance": "source-generated"
     },
     {
@@ -548,9 +764,15 @@
       "provenance": "source-generated"
     },
     {
+      "path": "docs/api/Fluence.Wpf.Controls/TextBoxExtensions.md",
+      "kind": "reference",
+      "sha256": "c76cbdce2e4ff14798bcae8241328643d09310da53fe85ada38f2590926a003d",
+      "provenance": "source-generated"
+    },
+    {
       "path": "docs/api/Fluence.Wpf.Controls/TimePicker.md",
       "kind": "reference",
-      "sha256": "a64b53761418c8743b90cb5bb853cdd694c9a29fe6006a8fd89a7fa36a82216d",
+      "sha256": "2d9c537bae3e018fa92fdf12c916dee73c86408f00b7ca8cfee732e48ffb47a6",
       "provenance": "source-generated"
     },
     {
@@ -568,13 +790,19 @@
     {
       "path": "docs/api/Fluence.Wpf.Controls/ToggleSplitButton.md",
       "kind": "reference",
-      "sha256": "69475f642c8ae363bda1a069d0ce68149aea35d99a433041a3d61800cca0c80f",
+      "sha256": "2008c43a8567fc694dbc7cb5e034171322a9e711628c890033b977c02473fd25",
       "provenance": "source-generated"
     },
     {
       "path": "docs/api/Fluence.Wpf.Controls/ToggleSwitch.md",
       "kind": "reference",
-      "sha256": "c8bf9147c0d18c4549fdace34660158e57a6b536e5c413ee7ae7896a4f7fb1d2",
+      "sha256": "e0a579872f2d316c88d22bcabe0da2bb9afe6bae1e2b7bff0308667d115f6a2a",
+      "provenance": "source-generated"
+    },
+    {
+      "path": "docs/api/Fluence.Wpf.Controls/TokenizingTextBox.md",
+      "kind": "reference",
+      "sha256": "66d091fb0707cc10da6c068aa0a83952a2eaa24cf0a2794f036395895262bdc8",
       "provenance": "source-generated"
     },
     {
@@ -586,7 +814,7 @@
     {
       "path": "docs/api/Fluence.Wpf.Controls/TreeView.md",
       "kind": "reference",
-      "sha256": "9696d95cab47b192ae373246372a51b5f60e6b1394877d0dba47f8a101f10620",
+      "sha256": "69f4e7bf5c798aa9d6a2fa49cd33284760ff0a344834c04526d5d80b30ab1f66",
       "provenance": "source-generated"
     },
     {
@@ -596,9 +824,99 @@
       "provenance": "source-generated"
     },
     {
+      "path": "docs/api/Fluence.Wpf.Controls/VirtualizingUniformGrid.md",
+      "kind": "reference",
+      "sha256": "8e84af23be8338ee37d490289b1ac6392469aba0d1eea1220836e657b7b6468e",
+      "provenance": "source-generated"
+    },
+    {
       "path": "docs/api/Fluence.Wpf.Controls/index.md",
       "kind": "reference",
-      "sha256": "6f4e5ed3c43caa619f175c4436ba107d5afd6740879f0d70d0cce9495425d926",
+      "sha256": "e530ad8d7255e9333c36eb8a9f6aa16e4bbe4e7fa45e5aa2bda766b3f37211aa",
+      "provenance": "source-generated"
+    },
+    {
+      "path": "docs/api/Fluence.Wpf.Converters/BooleanToVisibilityConverter.md",
+      "kind": "reference",
+      "sha256": "89e2d69a8e0e7147d9e86d016ce5a374f92ef161cb11db9a5a4c71a9b66166f4",
+      "provenance": "source-generated"
+    },
+    {
+      "path": "docs/api/Fluence.Wpf.Converters/SwitchConverter.md",
+      "kind": "reference",
+      "sha256": "370ba49f2e762ac958042d9f5b9d3929ae1dc9194c12d99757e6aafb9777d93e",
+      "provenance": "source-generated"
+    },
+    {
+      "path": "docs/api/Fluence.Wpf.Converters/ThresholdToVisibilityConverter.md",
+      "kind": "reference",
+      "sha256": "e432d91f36ad61ab593a1a21b6b144aae967f33351924d36c5e98d15d330dcb9",
+      "provenance": "source-generated"
+    },
+    {
+      "path": "docs/api/Fluence.Wpf.Converters/index.md",
+      "kind": "reference",
+      "sha256": "6cf3339f42f62e820b9daced82e3bd955e21ffd3c94466550b272e1d393106f2",
+      "provenance": "source-generated"
+    },
+    {
+      "path": "docs/api/Fluence.Wpf.Helpers/ColorContrast.md",
+      "kind": "reference",
+      "sha256": "d2912ace37bf2c89164c27dbbe7919a5da1592e58572fee826bcd45ec3b3b53f",
+      "provenance": "source-generated"
+    },
+    {
+      "path": "docs/api/Fluence.Wpf.Helpers/index.md",
+      "kind": "reference",
+      "sha256": "e934ea390b5886edaaea06baee5b6d38d1c35c884750690b27806e1a9ebd3601",
+      "provenance": "source-generated"
+    },
+    {
+      "path": "docs/api/Fluence.Wpf.Icons/AnimatedIconSource.md",
+      "kind": "reference",
+      "sha256": "58e9f2326511a5636439f769ba9833b6981e450880e27d35a979e1012858c5e2",
+      "provenance": "source-generated"
+    },
+    {
+      "path": "docs/api/Fluence.Wpf.Icons/AnimatedIconTransition.md",
+      "kind": "reference",
+      "sha256": "282e6d8a076f75b08d24342884717038b163d5abf33c71f76145870ba31ddc8b",
+      "provenance": "source-generated"
+    },
+    {
+      "path": "docs/api/Fluence.Wpf.Icons/BitmapIconSource.md",
+      "kind": "reference",
+      "sha256": "024baf86374a436ead9f4c6cefba4a0e0a435ead7db88c0ae633a31e39329e80",
+      "provenance": "source-generated"
+    },
+    {
+      "path": "docs/api/Fluence.Wpf.Icons/IconSource.md",
+      "kind": "reference",
+      "sha256": "a801246f08175cfb05bab76f7996e0d4ab20d89811c14c40b9766614b2842e74",
+      "provenance": "source-generated"
+    },
+    {
+      "path": "docs/api/Fluence.Wpf.Icons/ImageIconSource.md",
+      "kind": "reference",
+      "sha256": "4e515bc93a2c54e61e023f80f4b045c919d5d839cb60f1563551137806edc82a",
+      "provenance": "source-generated"
+    },
+    {
+      "path": "docs/api/Fluence.Wpf.Icons/PathIconSource.md",
+      "kind": "reference",
+      "sha256": "8873bcd0efb78a89639a32bcce5340ff1e7583e46695cb8e12689cb7f73385f5",
+      "provenance": "source-generated"
+    },
+    {
+      "path": "docs/api/Fluence.Wpf.Icons/index.md",
+      "kind": "reference",
+      "sha256": "e4af4ec294b89d41af9555f7fa915d29204d1a1a3924e0b422dd3d4ba0613faa",
+      "provenance": "source-generated"
+    },
+    {
+      "path": "docs/api/Fluence.Wpf.Markup/EnumValuesExtension.md",
+      "kind": "reference",
+      "sha256": "1c8292e651b05dfcc5e0ae46de6f12ad95c9be761a97918a330cec60a93c6d65",
       "provenance": "source-generated"
     },
     {
@@ -628,7 +946,7 @@
     {
       "path": "docs/api/Fluence.Wpf.Markup/index.md",
       "kind": "reference",
-      "sha256": "a43207050d6879785786306444c9084133d32b1a48ef8d87ff5db7645fd6797c",
+      "sha256": "f7755de628d87ddfa51f3b607a233d704e352c4083919da15ef1bcd3675e3621",
       "provenance": "source-generated"
     },
     {
@@ -658,7 +976,7 @@
     {
       "path": "docs/api/Fluence.Wpf/ApplicationThemeManager.md",
       "kind": "reference",
-      "sha256": "325b048a7dbedc01e004a1bb7c8c1bd3a1650dd6650528ccc36545b2b2a84ded",
+      "sha256": "049138ffc30a30828033367041f07dfa1f0db862f8c0345979b38b17cf5adbee",
       "provenance": "source-generated"
     },
     {
@@ -676,7 +994,7 @@
     {
       "path": "docs/api/Fluence.Wpf/AutoSuggestBoxTextChangedEventArgs.md",
       "kind": "reference",
-      "sha256": "67e3717ab5ba159690b06fe4bb65aa55f2c9e718bfb4e732140972b84f17ca94",
+      "sha256": "b60b9533797b1341298dbb55602c39ae3d35e94640fd1da4225eca6c9b980c6b",
       "provenance": "source-generated"
     },
     {
@@ -707,6 +1025,18 @@
       "path": "docs/api/Fluence.Wpf/ColorPickerColorChangedEventArgs.md",
       "kind": "reference",
       "sha256": "9aeaa90f72a3524a3b9929829d5221fff0fcaab313895ec1330b7f8fa4dd7ad2",
+      "provenance": "source-generated"
+    },
+    {
+      "path": "docs/api/Fluence.Wpf/ColorSpectrumAxes.md",
+      "kind": "reference",
+      "sha256": "546f131af3a61bbac8f4a318801f274c651e582dc19f114e46a5bba835306b9b",
+      "provenance": "source-generated"
+    },
+    {
+      "path": "docs/api/Fluence.Wpf/ColorSpectrumShape.md",
+      "kind": "reference",
+      "sha256": "56eeedc61c5c0775bc65791a57e92adb8ebf5f366b12e85a544e034d9a13a310",
       "provenance": "source-generated"
     },
     {
@@ -838,7 +1168,7 @@
     {
       "path": "docs/api/Fluence.Wpf/NumberBoxSpinButtonPlacementMode.md",
       "kind": "reference",
-      "sha256": "341d7b53aa03100b12a469c226b136baa330d03390aad10d23040e71408ccf27",
+      "sha256": "a6e10148921c38719612aa1de28ea391b7a58caf55fbd15f6beb89a867afdd17",
       "provenance": "source-generated"
     },
     {
@@ -880,7 +1210,19 @@
     {
       "path": "docs/api/Fluence.Wpf/SlideNavigationTransitionEffect.md",
       "kind": "reference",
-      "sha256": "198393af5405d22c5cd27f295467247a1eda9b16bb4db90c9012352779863bb1",
+      "sha256": "8596d8b62722ce6897f03b8d1f66de63e0b8770cc7afd1896277848018b1d779",
+      "provenance": "source-generated"
+    },
+    {
+      "path": "docs/api/Fluence.Wpf/SplitViewDisplayMode.md",
+      "kind": "reference",
+      "sha256": "b677b986753e3e4d9acd23d015fa98771ff9be06b912969a7a913d1dfa988a67",
+      "provenance": "source-generated"
+    },
+    {
+      "path": "docs/api/Fluence.Wpf/SplitViewPanePlacement.md",
+      "kind": "reference",
+      "sha256": "91b73e4470912d4b7e57d4be4f15e5bf1e01d1d48ae53713b763be84e0aaa49f",
       "provenance": "source-generated"
     },
     {
@@ -898,7 +1240,19 @@
     {
       "path": "docs/api/Fluence.Wpf/TabViewTabCloseRequestedEventArgs.md",
       "kind": "reference",
-      "sha256": "d994a0abe9d3e76381f6c661ff53c7861f1dcfb95dc3d57c043e7c0f39d51bc7",
+      "sha256": "064b12223f66dc3302cd15e89d0501eb90c4a35986308dc30fd981ad64ddd966",
+      "provenance": "source-generated"
+    },
+    {
+      "path": "docs/api/Fluence.Wpf/TabViewTabReorderRequestedEventArgs.md",
+      "kind": "reference",
+      "sha256": "a275fedc88ddcc108edc3b46c9f94ae3a2f0385b10553f42ccd503b2ac21eded",
+      "provenance": "source-generated"
+    },
+    {
+      "path": "docs/api/Fluence.Wpf/TabViewTabTransferRequestedEventArgs.md",
+      "kind": "reference",
+      "sha256": "0f296e31535f80d6b379904faff1ca7f59991289b4457a6317bc3d56c42719b1",
       "provenance": "source-generated"
     },
     {
@@ -968,21 +1322,27 @@
       "provenance": "source-generated"
     },
     {
+      "path": "docs/api/Fluence.Wpf/WrapPanelStretchMode.md",
+      "kind": "reference",
+      "sha256": "5b55865bf79d23d789205d71946fddac4beaa99434803856edaaa103ac3c22f4",
+      "provenance": "source-generated"
+    },
+    {
       "path": "docs/api/Fluence.Wpf/index.md",
       "kind": "reference",
-      "sha256": "ad9d0bad471937c307af06dabb976c7d77f7b5f0ffcf97e28bbd1ec8854b070a",
+      "sha256": "cb77170bf5cdb521c5c5c20d40c0ddda7d86e31bcbef41686309aa74e97c6008",
       "provenance": "source-generated"
     },
     {
       "path": "docs/api/index.md",
       "kind": "reference",
-      "sha256": "7a661867f3dbf647875d8ae8cc1b80204639f564ee137594a7311bc68a93d5fb",
+      "sha256": "126af89d3f4335d9a6cc345f399766b947ae6b489f6dd506f3c5f737235825c2",
       "provenance": "source-generated"
     },
     {
       "path": "docs/controls.md",
       "kind": "reference",
-      "sha256": "9dd8ff1161e30ee69e6899460d55f3d6eb85762bc3319439e23c2d79f8217133",
+      "sha256": "163bf36467f071d50b9d4e95bf210450d844293f89b3f49b1893cd4bc50ae0da",
       "provenance": "source-generated"
     },
     {
@@ -1032,8 +1392,8 @@
     {
       "path": "docs/powershell/images/dialog-form-dark.png",
       "kind": "capture",
-      "sha256": "826f10fe21d7b928f45989305fc3192468210f80fc829da1147c9ec5d963e0b7",
-      "provenance": "Side-by-side review retained the published state. Differences are attributable to capture accent, framing, shadows or animation timing.",
+      "sha256": "9aafdb71f84ebae5712a237d20d5a197025c6d2b8c7fd46539201cc79dfaff8f",
+      "provenance": "Reviewed live WPF capture imported in website commit 91930ae. Updates the checked glyph to the current library.",
       "theme": "dark",
       "state": "default",
       "mode": "WpfRender",
@@ -1051,16 +1411,16 @@
         "Fluence.Wpf/Themes/Generic.xaml",
         "Fluence.Wpf/Themes/Typography/Typography.xaml"
       ],
-      "checkedVisualInputSha256": "da96e44d3eefe6b50548837dd2a8fc4a76797a2e4b8ac6a7a3340a47847bd316",
-      "pngSha256": "826f10fe21d7b928f45989305fc3192468210f80fc829da1147c9ec5d963e0b7",
-      "decodedPixelSha256": "87dcc2e7f25646b874527540ba44dfe00f583837cf3865805fc320d4a7598889",
-      "decision": "visually-unchanged"
+      "checkedVisualInputSha256": "96f9fff8c9cf36658fe5a9de6d513ba56736719e774ec555ee1e4b5470cd3a76",
+      "pngSha256": "9aafdb71f84ebae5712a237d20d5a197025c6d2b8c7fd46539201cc79dfaff8f",
+      "decodedPixelSha256": "39d7835a36614c587bd398316e3ddc59e71b7eafb2062b6aaa7f7dd5a51914ad",
+      "decision": "material-change"
     },
     {
       "path": "docs/powershell/images/dialog-form-light.png",
       "kind": "capture",
-      "sha256": "3cca9d07fdfb9f1c6dae6ab95e3899c3a86c9e85c0319b4859ceaacd4059eae9",
-      "provenance": "Side-by-side review retained the published state. Differences are attributable to capture accent, framing, shadows or animation timing.",
+      "sha256": "c56f45833fb6e52f16620aa34300989104c00a6fd4b2b7acbc5eba90180cb504",
+      "provenance": "Reviewed live WPF capture imported in website commit 91930ae. Updates the checked glyph to the current library.",
       "theme": "light",
       "state": "default",
       "mode": "WpfRender",
@@ -1078,10 +1438,10 @@
         "Fluence.Wpf/Themes/Generic.xaml",
         "Fluence.Wpf/Themes/Typography/Typography.xaml"
       ],
-      "checkedVisualInputSha256": "7bee565898f7582c83f6d940f3fea2ffc1d8830b27cb1b7a5396602856032968",
-      "pngSha256": "3cca9d07fdfb9f1c6dae6ab95e3899c3a86c9e85c0319b4859ceaacd4059eae9",
-      "decodedPixelSha256": "cf3031e33a3504fd49649f7ac216bf527a0c5c3126cb998d4b8859e6a01ec24e",
-      "decision": "visually-unchanged"
+      "checkedVisualInputSha256": "f4fd4d8783702ac755163ccc52c22a14fc1d0f8068236f6d17a35078964f6fac",
+      "pngSha256": "c56f45833fb6e52f16620aa34300989104c00a6fd4b2b7acbc5eba90180cb504",
+      "decodedPixelSha256": "209c36e179912d4d3f004984acd75c79bcb2a56de61e799b7bc0614e21a9a68f",
+      "decision": "material-change"
     },
     {
       "path": "docs/powershell/images/dialog-image-dark.png",
@@ -1381,8 +1741,8 @@
     {
       "path": "docs/powershell/images/xaml-window-dark.png",
       "kind": "capture",
-      "sha256": "bf484147b1d5ef0557ffd472580e5cdffcb736c6d09bf4c8cd4fe3566c54d50d",
-      "provenance": "Side-by-side review retained the published state. Differences are attributable to capture accent, framing, shadows or animation timing.",
+      "sha256": "01437de7ab8b7736c0bd41b75be72ad8eea17f895400ead6f16d9dac9350393e",
+      "provenance": "Reviewed live WPF capture imported in website commit 91930ae. Updates the checked glyph to the current library. The capture window was widened to 900 DIPs so the preview shows the full sample.",
       "theme": "dark",
       "state": "default",
       "mode": "WpfRender",
@@ -1396,16 +1756,16 @@
         "Fluence.Wpf/Themes/Generic.xaml",
         "Fluence.Wpf/Themes/Typography/Typography.xaml"
       ],
-      "checkedVisualInputSha256": "f49e493c2e654dc5a107982c3d719a57203ce9c43d0036ed60270ada763692ab",
-      "pngSha256": "bf484147b1d5ef0557ffd472580e5cdffcb736c6d09bf4c8cd4fe3566c54d50d",
-      "decodedPixelSha256": "140a344f9213bb3ad3db60b299b272cfbfb1c95e8c72cbf4c22988f24e9fa697",
-      "decision": "visually-unchanged"
+      "checkedVisualInputSha256": "c0189053c6618ecff544f964d23b326b8584b37fa5fbf130af61e62043ed62fc",
+      "pngSha256": "01437de7ab8b7736c0bd41b75be72ad8eea17f895400ead6f16d9dac9350393e",
+      "decodedPixelSha256": "61dd8266416e7ccb78753065cbd96e3d518d9db2785122f17ef5ad9bd8c70a92",
+      "decision": "material-change"
     },
     {
       "path": "docs/powershell/images/xaml-window-light.png",
       "kind": "capture",
-      "sha256": "a63a9b7192822770be64563308619d2be923f34876830f8558f4e0367bc2c249",
-      "provenance": "Side-by-side review retained the published state. Differences are attributable to capture accent, framing, shadows or animation timing.",
+      "sha256": "972f0ea5ec76d20ad06ed2942ac44fff3379abe4f6f4aca523441e893f59f590",
+      "provenance": "Reviewed live WPF capture imported in website commit 91930ae. Updates the checked glyph to the current library. The capture window was widened to 900 DIPs so the preview shows the full sample.",
       "theme": "light",
       "state": "default",
       "mode": "WpfRender",
@@ -1419,10 +1779,10 @@
         "Fluence.Wpf/Themes/Generic.xaml",
         "Fluence.Wpf/Themes/Typography/Typography.xaml"
       ],
-      "checkedVisualInputSha256": "a5985cfa30d23e5e0310b269f2e460b9300e771e47e19af839ba66964e8fb94b",
-      "pngSha256": "a63a9b7192822770be64563308619d2be923f34876830f8558f4e0367bc2c249",
-      "decodedPixelSha256": "06355ecd8fcf606b3308423808d0f1f61033c4b4afd4fb419b3aa98aebeb1d84",
-      "decision": "visually-unchanged"
+      "checkedVisualInputSha256": "a907d6dd15fd9022b388c39607f2671aaa7110c15b4bf90f089cefd1dc5913f6",
+      "pngSha256": "972f0ea5ec76d20ad06ed2942ac44fff3379abe4f6f4aca523441e893f59f590",
+      "decodedPixelSha256": "0669f5020b838e24565f0f39b184b5380692ce04e29f58b0fc9fa27e181927df",
+      "decision": "material-change"
     },
     {
       "path": "docs/powershell/reference/Close-FluenceProgress.mdx",
@@ -1463,7 +1823,7 @@
     {
       "path": "docs/powershell/reference/README.md",
       "kind": "reference",
-      "sha256": "3c05ffea09a8535162881af893d7b40b623b4f8ab2b8318fa96912475f3cfd10",
+      "sha256": "201ac978b399f700441ce3e7d60a174f90c158e89b230240679d912bbe63cc3c",
       "provenance": "source-generated"
     },
     {
@@ -2019,6 +2379,56 @@
       "decision": "new-capture"
     },
     {
+      "path": "docs/screenshots/controls/animated-icon-dark.png",
+      "kind": "capture",
+      "sha256": "4d7f9f82e1bbbb7ccd97d358b0ab09556db6fb70e1f9fc192aa9aeeaf0661495",
+      "provenance": "Reviewed the Light and Dark Gallery control renders for the authored guide against the live sample, including visibility, theme, content and framing.",
+      "theme": "dark",
+      "state": "default",
+      "mode": "WpfRender",
+      "inputs": [
+        "Fluence.Wpf.Demo/Pages/GalleryButtonsPage.xaml",
+        "Fluence.Wpf.Demo/Pages/GalleryButtonsPage.xaml.cs",
+        "Fluence.Wpf.Demo/Resources/DemoSharedStyles.xaml",
+        "Fluence.Wpf.Tests/Tools/GalleryScreenshotHarness.cs",
+        "Fluence.Wpf/Controls/AnimatedIcon.cs",
+        "Fluence.Wpf/Themes/Colors/Theme.Dark.xaml",
+        "Fluence.Wpf/Themes/Controls/AnimatedIcon.xaml",
+        "Fluence.Wpf/Themes/Controls/IconSourceElement.xaml",
+        "Fluence.Wpf/Themes/Generic.xaml",
+        "Fluence.Wpf/Themes/Typography/Typography.xaml"
+      ],
+      "checkedVisualInputSha256": "7c994e49bdb4b99942eb6b18389f4d761bcd8d1ee3b8e3f7716a2a0fe4a6d628",
+      "pngSha256": "4d7f9f82e1bbbb7ccd97d358b0ab09556db6fb70e1f9fc192aa9aeeaf0661495",
+      "decodedPixelSha256": "5242c78b78c8e95e64536ba2709ffdbd9f81c6cc3954ba565696736185b8a763",
+      "decision": "new-capture"
+    },
+    {
+      "path": "docs/screenshots/controls/animated-icon-light.png",
+      "kind": "capture",
+      "sha256": "8ae26399e91605ae769408025b609c995f7b4c314310635fcc6f537fd04e3858",
+      "provenance": "Reviewed the Light and Dark Gallery control renders for the authored guide against the live sample, including visibility, theme, content and framing.",
+      "theme": "light",
+      "state": "default",
+      "mode": "WpfRender",
+      "inputs": [
+        "Fluence.Wpf.Demo/Pages/GalleryButtonsPage.xaml",
+        "Fluence.Wpf.Demo/Pages/GalleryButtonsPage.xaml.cs",
+        "Fluence.Wpf.Demo/Resources/DemoSharedStyles.xaml",
+        "Fluence.Wpf.Tests/Tools/GalleryScreenshotHarness.cs",
+        "Fluence.Wpf/Controls/AnimatedIcon.cs",
+        "Fluence.Wpf/Themes/Colors/Theme.Light.xaml",
+        "Fluence.Wpf/Themes/Controls/AnimatedIcon.xaml",
+        "Fluence.Wpf/Themes/Controls/IconSourceElement.xaml",
+        "Fluence.Wpf/Themes/Generic.xaml",
+        "Fluence.Wpf/Themes/Typography/Typography.xaml"
+      ],
+      "checkedVisualInputSha256": "c61e5f1bd02336b05a2a9adf194f86564c9dfb8365e1ec44d9a29eb92b2e9ce3",
+      "pngSha256": "8ae26399e91605ae769408025b609c995f7b4c314310635fcc6f537fd04e3858",
+      "decodedPixelSha256": "78fc4b115b19977f5ac2e9342ee58480f17ca7838884ac3a4f98d610f1467d92",
+      "decision": "new-capture"
+    },
+    {
       "path": "docs/screenshots/controls/app-bar-button-dark.png",
       "kind": "capture",
       "sha256": "f7433dc716cbf821a4360cb075d0059c90ca8f5578560d07fb6b8d7602b90092",
@@ -2061,6 +2471,56 @@
       "pngSha256": "ef32559c547b6e85b47bd00133656eb99ac25777f5d170040981b4fa48c3d006",
       "decodedPixelSha256": "f5f71112b3cb058ce3a987445d263cca573b926402f0bf0af542c33580cc37b3",
       "decision": "visually-unchanged"
+    },
+    {
+      "path": "docs/screenshots/controls/app-bar-toggle-button-dark.png",
+      "kind": "capture",
+      "sha256": "e68205d17bba2ee1ef522ffd8712dbf8762ee82c47e8b5c3736423df176b02e7",
+      "provenance": "Reviewed the Light and Dark Gallery control renders for the authored guide against the live sample, including visibility, theme, content and framing.",
+      "theme": "dark",
+      "state": "default",
+      "mode": "WpfRender",
+      "inputs": [
+        "Fluence.Wpf.Demo/Pages/GalleryMenusPage.xaml",
+        "Fluence.Wpf.Demo/Pages/GalleryMenusPage.xaml.cs",
+        "Fluence.Wpf.Demo/Resources/DemoSharedStyles.xaml",
+        "Fluence.Wpf.Tests/Tools/GalleryScreenshotHarness.cs",
+        "Fluence.Wpf/Controls/AppBarToggleButton.cs",
+        "Fluence.Wpf/Themes/Colors/Theme.Dark.xaml",
+        "Fluence.Wpf/Themes/Controls/AppBarToggleButton.xaml",
+        "Fluence.Wpf/Themes/Controls/CommandBar.xaml",
+        "Fluence.Wpf/Themes/Generic.xaml",
+        "Fluence.Wpf/Themes/Typography/Typography.xaml"
+      ],
+      "checkedVisualInputSha256": "d374616078189d8e85fe2a22e8917a000ac945ab466b6eff6a3476057bb45673",
+      "pngSha256": "e68205d17bba2ee1ef522ffd8712dbf8762ee82c47e8b5c3736423df176b02e7",
+      "decodedPixelSha256": "800bab25428580e7fd60284124de5f26fda75f3836822933bb13243cc33ad65b",
+      "decision": "new-capture"
+    },
+    {
+      "path": "docs/screenshots/controls/app-bar-toggle-button-light.png",
+      "kind": "capture",
+      "sha256": "e1c0a91fbf2a5fb4e57a10d678d4ca19077a1bd1200462b7f9eb66f3bb512655",
+      "provenance": "Reviewed the Light and Dark Gallery control renders for the authored guide against the live sample, including visibility, theme, content and framing.",
+      "theme": "light",
+      "state": "default",
+      "mode": "WpfRender",
+      "inputs": [
+        "Fluence.Wpf.Demo/Pages/GalleryMenusPage.xaml",
+        "Fluence.Wpf.Demo/Pages/GalleryMenusPage.xaml.cs",
+        "Fluence.Wpf.Demo/Resources/DemoSharedStyles.xaml",
+        "Fluence.Wpf.Tests/Tools/GalleryScreenshotHarness.cs",
+        "Fluence.Wpf/Controls/AppBarToggleButton.cs",
+        "Fluence.Wpf/Themes/Colors/Theme.Light.xaml",
+        "Fluence.Wpf/Themes/Controls/AppBarToggleButton.xaml",
+        "Fluence.Wpf/Themes/Controls/CommandBar.xaml",
+        "Fluence.Wpf/Themes/Generic.xaml",
+        "Fluence.Wpf/Themes/Typography/Typography.xaml"
+      ],
+      "checkedVisualInputSha256": "d370afef3e0e0a744a5db7681ab2458d9edb2d2398fbcfb90fa384d54b830345",
+      "pngSha256": "e1c0a91fbf2a5fb4e57a10d678d4ca19077a1bd1200462b7f9eb66f3bb512655",
+      "decodedPixelSha256": "baff5f46702ebf0b6360d6bc52ecbbf96661bda0c86e5d99a6a834aca07dc511",
+      "decision": "new-capture"
     },
     {
       "path": "docs/screenshots/controls/auto-suggest-box-dark-open.png",
@@ -2545,6 +3005,56 @@
       "decision": "visually-unchanged"
     },
     {
+      "path": "docs/screenshots/controls/color-picker-button-dark.png",
+      "kind": "capture",
+      "sha256": "ad4baa85ef42f552fd19e264f6f0fa0808218f7671c2892a3a29b9d6c8c3f374",
+      "provenance": "Reviewed the Light and Dark Gallery control renders for the authored guide against the live sample, including visibility, theme, content and framing.",
+      "theme": "dark",
+      "state": "default",
+      "mode": "WpfRender",
+      "inputs": [
+        "Fluence.Wpf.Demo/Pages/GalleryFormsPage.xaml",
+        "Fluence.Wpf.Demo/Pages/GalleryFormsPage.xaml.cs",
+        "Fluence.Wpf.Demo/Resources/DemoSharedStyles.xaml",
+        "Fluence.Wpf.Tests/Tools/GalleryScreenshotHarness.cs",
+        "Fluence.Wpf/Controls/ColorPickerButton.cs",
+        "Fluence.Wpf/Themes/Colors/Theme.Dark.xaml",
+        "Fluence.Wpf/Themes/Controls/ColorPicker.xaml",
+        "Fluence.Wpf/Themes/Controls/ColorPickerButton.xaml",
+        "Fluence.Wpf/Themes/Generic.xaml",
+        "Fluence.Wpf/Themes/Typography/Typography.xaml"
+      ],
+      "checkedVisualInputSha256": "715b1a24e8693176719f530ecdd6b3ffdfa9b2d11463caadf39243e64bbf9820",
+      "pngSha256": "ad4baa85ef42f552fd19e264f6f0fa0808218f7671c2892a3a29b9d6c8c3f374",
+      "decodedPixelSha256": "697a7159e70c204792825c0d4344b7671d9322eca067f29c3bade22066769fe0",
+      "decision": "new-capture"
+    },
+    {
+      "path": "docs/screenshots/controls/color-picker-button-light.png",
+      "kind": "capture",
+      "sha256": "fd228a97942770efbff1999bb3a885884f970dac060268b37282eb02498ef70d",
+      "provenance": "Reviewed the Light and Dark Gallery control renders for the authored guide against the live sample, including visibility, theme, content and framing.",
+      "theme": "light",
+      "state": "default",
+      "mode": "WpfRender",
+      "inputs": [
+        "Fluence.Wpf.Demo/Pages/GalleryFormsPage.xaml",
+        "Fluence.Wpf.Demo/Pages/GalleryFormsPage.xaml.cs",
+        "Fluence.Wpf.Demo/Resources/DemoSharedStyles.xaml",
+        "Fluence.Wpf.Tests/Tools/GalleryScreenshotHarness.cs",
+        "Fluence.Wpf/Controls/ColorPickerButton.cs",
+        "Fluence.Wpf/Themes/Colors/Theme.Light.xaml",
+        "Fluence.Wpf/Themes/Controls/ColorPicker.xaml",
+        "Fluence.Wpf/Themes/Controls/ColorPickerButton.xaml",
+        "Fluence.Wpf/Themes/Generic.xaml",
+        "Fluence.Wpf/Themes/Typography/Typography.xaml"
+      ],
+      "checkedVisualInputSha256": "8e54a42ff4af78e5390fe61bd8f70a1f2ed61ec6bf3248d9d64e0ba79419ed46",
+      "pngSha256": "fd228a97942770efbff1999bb3a885884f970dac060268b37282eb02498ef70d",
+      "decodedPixelSha256": "8db57d26431f560c586e6f8e731cbe4ad8057196fbe35c849a55d914486a964d",
+      "decision": "new-capture"
+    },
+    {
       "path": "docs/screenshots/controls/color-picker-dark.png",
       "kind": "capture",
       "sha256": "ceb2e4244c3abbc5f669d16f3376c213f3be5723058ab75cd18867a71f72cedb",
@@ -2677,6 +3187,31 @@
       "decision": "visually-unchanged"
     },
     {
+      "path": "docs/screenshots/controls/command-bar-dark.png",
+      "kind": "capture",
+      "sha256": "309d1c90d7a020897f3a43ca0a714fb24889395250cf72af60f7eaa977cd009b",
+      "provenance": "Reviewed the Light and Dark Gallery control renders for the authored guide against the live sample, including visibility, theme, content and framing.",
+      "theme": "dark",
+      "state": "default",
+      "mode": "WpfRender",
+      "inputs": [
+        "Fluence.Wpf.Demo/Pages/GalleryMenusPage.xaml",
+        "Fluence.Wpf.Demo/Pages/GalleryMenusPage.xaml.cs",
+        "Fluence.Wpf.Demo/Resources/DemoSharedStyles.xaml",
+        "Fluence.Wpf.Tests/Tools/GalleryScreenshotHarness.cs",
+        "Fluence.Wpf/Controls/CommandBar.cs",
+        "Fluence.Wpf/Themes/Colors/Theme.Dark.xaml",
+        "Fluence.Wpf/Themes/Controls/AppBarToggleButton.xaml",
+        "Fluence.Wpf/Themes/Controls/CommandBar.xaml",
+        "Fluence.Wpf/Themes/Generic.xaml",
+        "Fluence.Wpf/Themes/Typography/Typography.xaml"
+      ],
+      "checkedVisualInputSha256": "91b5c69ae3f6b1775af2e7c45426f60eb197e29a3ad4947d6f0a8d16a37adeea",
+      "pngSha256": "309d1c90d7a020897f3a43ca0a714fb24889395250cf72af60f7eaa977cd009b",
+      "decodedPixelSha256": "3e1cb685aebef6acb631fbc68ff828952a5356ddf8f5924f10137c21fb107142",
+      "decision": "new-capture"
+    },
+    {
       "path": "docs/screenshots/controls/command-bar-flyout-dark-open.png",
       "kind": "capture",
       "sha256": "0fa67c6eff1d098ed5e3505165dfe95fd5f2f4353103a6af3555f422d7336a01",
@@ -2807,6 +3342,31 @@
       "pngSha256": "94784d16f581b05b1f8039b0d5f9c652ac8e5707e6e1be2e50c7e576d0a8be24",
       "decodedPixelSha256": "921e66a9c92f44f4bf87bd0e59d35c9bb2319ec8fcd8623d5b0c7c80edbff244",
       "decision": "visually-unchanged"
+    },
+    {
+      "path": "docs/screenshots/controls/command-bar-light.png",
+      "kind": "capture",
+      "sha256": "2e879052ac5357ece6ac37864149ffab31984760f50055324b82958984960d62",
+      "provenance": "Reviewed the Light and Dark Gallery control renders for the authored guide against the live sample, including visibility, theme, content and framing.",
+      "theme": "light",
+      "state": "default",
+      "mode": "WpfRender",
+      "inputs": [
+        "Fluence.Wpf.Demo/Pages/GalleryMenusPage.xaml",
+        "Fluence.Wpf.Demo/Pages/GalleryMenusPage.xaml.cs",
+        "Fluence.Wpf.Demo/Resources/DemoSharedStyles.xaml",
+        "Fluence.Wpf.Tests/Tools/GalleryScreenshotHarness.cs",
+        "Fluence.Wpf/Controls/CommandBar.cs",
+        "Fluence.Wpf/Themes/Colors/Theme.Light.xaml",
+        "Fluence.Wpf/Themes/Controls/AppBarToggleButton.xaml",
+        "Fluence.Wpf/Themes/Controls/CommandBar.xaml",
+        "Fluence.Wpf/Themes/Generic.xaml",
+        "Fluence.Wpf/Themes/Typography/Typography.xaml"
+      ],
+      "checkedVisualInputSha256": "828f606de7fe019db547e33234ffba2763bd31246cff905b4645f20f2bbb5663",
+      "pngSha256": "2e879052ac5357ece6ac37864149ffab31984760f50055324b82958984960d62",
+      "decodedPixelSha256": "bca79ea06e535204fb1b3312369fcde2af060f63748b502b86bab56a7a1736b7",
+      "decision": "new-capture"
     },
     {
       "path": "docs/screenshots/controls/content-dialog-dark.png",
@@ -3247,6 +3807,60 @@
       "decision": "visually-unchanged"
     },
     {
+      "path": "docs/screenshots/controls/flip-view-dark.png",
+      "kind": "capture",
+      "sha256": "fe28c587a9388229fea4c65138d62226965b224dc3b1d3848a2628d62ab4b7cd",
+      "provenance": "Reviewed the Light and Dark Gallery control renders for the authored guide against the live sample, including visibility, theme, content and framing.",
+      "theme": "dark",
+      "state": "default",
+      "mode": "WpfRender",
+      "inputs": [
+        "Fluence.Wpf.Demo/Pages/GalleryDataPage.xaml",
+        "Fluence.Wpf.Demo/Pages/GalleryDataPage.xaml.cs",
+        "Fluence.Wpf.Demo/Resources/ControlImages/ImageSampleAurora.png",
+        "Fluence.Wpf.Demo/Resources/ControlImages/ImageSampleDawnRidge.png",
+        "Fluence.Wpf.Demo/Resources/ControlImages/ImageSampleHarbourNight.png",
+        "Fluence.Wpf.Demo/Resources/DemoSharedStyles.xaml",
+        "Fluence.Wpf.Tests/Tools/GalleryScreenshotHarness.cs",
+        "Fluence.Wpf/Controls/FlipView.cs",
+        "Fluence.Wpf/Themes/Colors/Theme.Dark.xaml",
+        "Fluence.Wpf/Themes/Controls/FlipView.xaml",
+        "Fluence.Wpf/Themes/Generic.xaml",
+        "Fluence.Wpf/Themes/Typography/Typography.xaml"
+      ],
+      "checkedVisualInputSha256": "9153994cc527aab0f26e085e21e00b9cfc282a8d97caac4eb4185b65088ebefa",
+      "pngSha256": "fe28c587a9388229fea4c65138d62226965b224dc3b1d3848a2628d62ab4b7cd",
+      "decodedPixelSha256": "2346af4225ff15276394e85661ac1e36a8ae9c0f15eb78237d85f33ed7088653",
+      "decision": "new-capture"
+    },
+    {
+      "path": "docs/screenshots/controls/flip-view-light.png",
+      "kind": "capture",
+      "sha256": "cf4bbe3d7efbc767729c53470d49afae8f0999997f3cae80a8d6827c7a2d0b22",
+      "provenance": "Reviewed the Light and Dark Gallery control renders for the authored guide against the live sample, including visibility, theme, content and framing.",
+      "theme": "light",
+      "state": "default",
+      "mode": "WpfRender",
+      "inputs": [
+        "Fluence.Wpf.Demo/Pages/GalleryDataPage.xaml",
+        "Fluence.Wpf.Demo/Pages/GalleryDataPage.xaml.cs",
+        "Fluence.Wpf.Demo/Resources/ControlImages/ImageSampleAurora.png",
+        "Fluence.Wpf.Demo/Resources/ControlImages/ImageSampleDawnRidge.png",
+        "Fluence.Wpf.Demo/Resources/ControlImages/ImageSampleHarbourNight.png",
+        "Fluence.Wpf.Demo/Resources/DemoSharedStyles.xaml",
+        "Fluence.Wpf.Tests/Tools/GalleryScreenshotHarness.cs",
+        "Fluence.Wpf/Controls/FlipView.cs",
+        "Fluence.Wpf/Themes/Colors/Theme.Light.xaml",
+        "Fluence.Wpf/Themes/Controls/FlipView.xaml",
+        "Fluence.Wpf/Themes/Generic.xaml",
+        "Fluence.Wpf/Themes/Typography/Typography.xaml"
+      ],
+      "checkedVisualInputSha256": "3c45004281a845277066f1b93f3d9ad80af119cc4657c5b3f89903fbc623b80b",
+      "pngSha256": "cf4bbe3d7efbc767729c53470d49afae8f0999997f3cae80a8d6827c7a2d0b22",
+      "decodedPixelSha256": "2cc044df57aaaaaa96cf99b1d389d0877cf4fcecc0f41708596e2ab939e48207",
+      "decision": "new-capture"
+    },
+    {
       "path": "docs/screenshots/controls/fluence-window-dark.png",
       "kind": "capture",
       "sha256": "8b591b7cb1d5d6a23ad536bb468aa14b0ae2696438e54f156f3712e98e9b97b9",
@@ -3515,6 +4129,108 @@
       "decision": "visually-unchanged"
     },
     {
+      "path": "docs/screenshots/controls/icon-source-element-dark.png",
+      "kind": "capture",
+      "sha256": "7af8105a19e82cc29cab7a8e0fdd8df910ca255f5ed15cff3985cffe214deff2",
+      "provenance": "Reviewed the Light and Dark Gallery control renders for the authored guide against the live sample, including visibility, theme, content and framing.",
+      "theme": "dark",
+      "state": "default",
+      "mode": "WpfRender",
+      "inputs": [
+        "Fluence.Wpf.Demo/Pages/GalleryButtonsPage.xaml",
+        "Fluence.Wpf.Demo/Pages/GalleryButtonsPage.xaml.cs",
+        "Fluence.Wpf.Demo/Resources/DemoSharedStyles.xaml",
+        "Fluence.Wpf.Tests/Tools/GalleryScreenshotHarness.cs",
+        "Fluence.Wpf/Controls/IconSourceElement.cs",
+        "Fluence.Wpf/Themes/Colors/Theme.Dark.xaml",
+        "Fluence.Wpf/Themes/Controls/IconSourceElement.xaml",
+        "Fluence.Wpf/Themes/Generic.xaml",
+        "Fluence.Wpf/Themes/Typography/Typography.xaml"
+      ],
+      "checkedVisualInputSha256": "be7e2b1ca56da280c2d0c4a8ce03a08541cf0bde2963e2ef220f882ce31f18fa",
+      "pngSha256": "7af8105a19e82cc29cab7a8e0fdd8df910ca255f5ed15cff3985cffe214deff2",
+      "decodedPixelSha256": "5afddcc295eabffe9bb5f7c60aaf465f67f79ddc9876f7e7283cd4b74f48aefc",
+      "decision": "new-capture"
+    },
+    {
+      "path": "docs/screenshots/controls/icon-source-element-light.png",
+      "kind": "capture",
+      "sha256": "75a2f452541f6eb957b96e159e6e591917d3a5f1da49ee242d7696df60430b51",
+      "provenance": "Reviewed the Light and Dark Gallery control renders for the authored guide against the live sample, including visibility, theme, content and framing.",
+      "theme": "light",
+      "state": "default",
+      "mode": "WpfRender",
+      "inputs": [
+        "Fluence.Wpf.Demo/Pages/GalleryButtonsPage.xaml",
+        "Fluence.Wpf.Demo/Pages/GalleryButtonsPage.xaml.cs",
+        "Fluence.Wpf.Demo/Resources/DemoSharedStyles.xaml",
+        "Fluence.Wpf.Tests/Tools/GalleryScreenshotHarness.cs",
+        "Fluence.Wpf/Controls/IconSourceElement.cs",
+        "Fluence.Wpf/Themes/Colors/Theme.Light.xaml",
+        "Fluence.Wpf/Themes/Controls/IconSourceElement.xaml",
+        "Fluence.Wpf/Themes/Generic.xaml",
+        "Fluence.Wpf/Themes/Typography/Typography.xaml"
+      ],
+      "checkedVisualInputSha256": "8f853ca9e56e711c3d3aaecc157ebf2ef3918d4f03fac9ab0eeb7dbea7584297",
+      "pngSha256": "75a2f452541f6eb957b96e159e6e591917d3a5f1da49ee242d7696df60430b51",
+      "decodedPixelSha256": "86b5df9075f74d30d796a689e63b9c795c7a90819a30a40475a4076d2e067fd7",
+      "decision": "new-capture"
+    },
+    {
+      "path": "docs/screenshots/controls/image-cropper-dark.png",
+      "kind": "capture",
+      "sha256": "23b4fa3d660e45c9738b2ee9efd674854c1312b60c53efbb19022d86f69cd2b5",
+      "provenance": "Reviewed the Light and Dark Gallery control renders for the authored guide against the live sample, including visibility, theme, content and framing.",
+      "theme": "dark",
+      "state": "default",
+      "mode": "WpfRender",
+      "inputs": [
+        "Fluence.Wpf.Demo/Pages/GalleryToolkitExtensionsPage.xaml",
+        "Fluence.Wpf.Demo/Pages/GalleryToolkitExtensionsPage.xaml.cs",
+        "Fluence.Wpf.Demo/Resources/ControlImages/ImageSampleAurora.png",
+        "Fluence.Wpf.Demo/Resources/ControlImages/ImageSampleDawnRidge.png",
+        "Fluence.Wpf.Demo/Resources/ControlImages/ImageSampleHarbourNight.png",
+        "Fluence.Wpf.Demo/Resources/DemoSharedStyles.xaml",
+        "Fluence.Wpf.Tests/Tools/GalleryScreenshotHarness.cs",
+        "Fluence.Wpf/Controls/ImageCropper.cs",
+        "Fluence.Wpf/Themes/Colors/Theme.Dark.xaml",
+        "Fluence.Wpf/Themes/Controls/ImageCropper.xaml",
+        "Fluence.Wpf/Themes/Generic.xaml",
+        "Fluence.Wpf/Themes/Typography/Typography.xaml"
+      ],
+      "checkedVisualInputSha256": "5db81dd3e7239b4a9fec078c5fca3cbc1b92b89f652a89d73de612996b972463",
+      "pngSha256": "23b4fa3d660e45c9738b2ee9efd674854c1312b60c53efbb19022d86f69cd2b5",
+      "decodedPixelSha256": "b3a2d7b4300b4b98659b373999d9e42dfb2b87028985cc9a06ee29028d2445cb",
+      "decision": "new-capture"
+    },
+    {
+      "path": "docs/screenshots/controls/image-cropper-light.png",
+      "kind": "capture",
+      "sha256": "34dfa4f2033e9d16d6ccb7956ff0f2859a7419d2be66059adcc5aece19af0b3c",
+      "provenance": "Reviewed the Light and Dark Gallery control renders for the authored guide against the live sample, including visibility, theme, content and framing.",
+      "theme": "light",
+      "state": "default",
+      "mode": "WpfRender",
+      "inputs": [
+        "Fluence.Wpf.Demo/Pages/GalleryToolkitExtensionsPage.xaml",
+        "Fluence.Wpf.Demo/Pages/GalleryToolkitExtensionsPage.xaml.cs",
+        "Fluence.Wpf.Demo/Resources/ControlImages/ImageSampleAurora.png",
+        "Fluence.Wpf.Demo/Resources/ControlImages/ImageSampleDawnRidge.png",
+        "Fluence.Wpf.Demo/Resources/ControlImages/ImageSampleHarbourNight.png",
+        "Fluence.Wpf.Demo/Resources/DemoSharedStyles.xaml",
+        "Fluence.Wpf.Tests/Tools/GalleryScreenshotHarness.cs",
+        "Fluence.Wpf/Controls/ImageCropper.cs",
+        "Fluence.Wpf/Themes/Colors/Theme.Light.xaml",
+        "Fluence.Wpf/Themes/Controls/ImageCropper.xaml",
+        "Fluence.Wpf/Themes/Generic.xaml",
+        "Fluence.Wpf/Themes/Typography/Typography.xaml"
+      ],
+      "checkedVisualInputSha256": "5d093241b4241707176fa36b2cdb4263a6e706ab97c361cab246066c52ca43fa",
+      "pngSha256": "34dfa4f2033e9d16d6ccb7956ff0f2859a7419d2be66059adcc5aece19af0b3c",
+      "decodedPixelSha256": "40eb9d06beddeb8f9a545aaee1391849b4785349cd6fd24cf3313df3af84196c",
+      "decision": "new-capture"
+    },
+    {
       "path": "docs/screenshots/controls/image-dark.png",
       "kind": "capture",
       "sha256": "4afff411217d67bdd95d5f62ce58ec68a9fd06fffaa8fcd4d90119620a6d8474",
@@ -3689,6 +4405,54 @@
       "pngSha256": "8508a50db0107c99d54444ee4103b87e955678e5d0bb88bf680829f4d45dc36f",
       "decodedPixelSha256": "152d681360d142b21bf011d903fcdb45a25217651db679ec9f410ee1b058d934",
       "decision": "visually-unchanged"
+    },
+    {
+      "path": "docs/screenshots/controls/item-container-dark.png",
+      "kind": "capture",
+      "sha256": "7e23a8c82614f1f329b2fa068556d6a5a00a9b4ce22b2e2dfb270ca190e170c1",
+      "provenance": "Reviewed the Light and Dark Gallery control renders for the authored guide against the live sample, including visibility, theme, content and framing.",
+      "theme": "dark",
+      "state": "default",
+      "mode": "WpfRender",
+      "inputs": [
+        "Fluence.Wpf.Demo/Pages/GalleryDataPage.xaml",
+        "Fluence.Wpf.Demo/Pages/GalleryDataPage.xaml.cs",
+        "Fluence.Wpf.Demo/Resources/DemoSharedStyles.xaml",
+        "Fluence.Wpf.Tests/Tools/GalleryScreenshotHarness.cs",
+        "Fluence.Wpf/Controls/ItemContainer.cs",
+        "Fluence.Wpf/Themes/Colors/Theme.Dark.xaml",
+        "Fluence.Wpf/Themes/Controls/ItemContainer.xaml",
+        "Fluence.Wpf/Themes/Generic.xaml",
+        "Fluence.Wpf/Themes/Typography/Typography.xaml"
+      ],
+      "checkedVisualInputSha256": "3304ffc597eecabf66ed5b6701e45e059282b2407cfd0a6834140fafab80283d",
+      "pngSha256": "7e23a8c82614f1f329b2fa068556d6a5a00a9b4ce22b2e2dfb270ca190e170c1",
+      "decodedPixelSha256": "7790155f386d4e2ac80f51256a6a48df4d06610ee2e98a8b128b2df76a124bf1",
+      "decision": "new-capture"
+    },
+    {
+      "path": "docs/screenshots/controls/item-container-light.png",
+      "kind": "capture",
+      "sha256": "fe10985406de30223af64183e5d0657daf3dfa990112f26129fd51e3227f177f",
+      "provenance": "Reviewed the Light and Dark Gallery control renders for the authored guide against the live sample, including visibility, theme, content and framing.",
+      "theme": "light",
+      "state": "default",
+      "mode": "WpfRender",
+      "inputs": [
+        "Fluence.Wpf.Demo/Pages/GalleryDataPage.xaml",
+        "Fluence.Wpf.Demo/Pages/GalleryDataPage.xaml.cs",
+        "Fluence.Wpf.Demo/Resources/DemoSharedStyles.xaml",
+        "Fluence.Wpf.Tests/Tools/GalleryScreenshotHarness.cs",
+        "Fluence.Wpf/Controls/ItemContainer.cs",
+        "Fluence.Wpf/Themes/Colors/Theme.Light.xaml",
+        "Fluence.Wpf/Themes/Controls/ItemContainer.xaml",
+        "Fluence.Wpf/Themes/Generic.xaml",
+        "Fluence.Wpf/Themes/Typography/Typography.xaml"
+      ],
+      "checkedVisualInputSha256": "2294673c4c114709d54661b64f4f6606daf7f692c9f3ee1e6caa9762474a2686",
+      "pngSha256": "fe10985406de30223af64183e5d0657daf3dfa990112f26129fd51e3227f177f",
+      "decodedPixelSha256": "0fa197aaca857092e352f2d87360b69191d37825abe46a399e7513d3bfeede39",
+      "decision": "new-capture"
     },
     {
       "path": "docs/screenshots/controls/list-box-dark.png",
@@ -3951,6 +4715,54 @@
       "pngSha256": "46b738580b3f68a02765741907eac7c31ae29095a5f77f11a771af14a8ce1363",
       "decodedPixelSha256": "89b415e3576bd4b5004fab2c43f33b68af0a84737690e60233be403d85a2405f",
       "decision": "visually-unchanged"
+    },
+    {
+      "path": "docs/screenshots/controls/metadata-control-dark.png",
+      "kind": "capture",
+      "sha256": "4b4450cc2f84333538fcadaa90b59feead3c2afab126b44fdb68e185c7f9fe05",
+      "provenance": "Reviewed the Light and Dark Gallery control renders for the authored guide against the live sample, including visibility, theme, content and framing.",
+      "theme": "dark",
+      "state": "default",
+      "mode": "WpfRender",
+      "inputs": [
+        "Fluence.Wpf.Demo/Pages/GalleryDataPage.xaml",
+        "Fluence.Wpf.Demo/Pages/GalleryDataPage.xaml.cs",
+        "Fluence.Wpf.Demo/Resources/DemoSharedStyles.xaml",
+        "Fluence.Wpf.Tests/Tools/GalleryScreenshotHarness.cs",
+        "Fluence.Wpf/Controls/MetadataControl.cs",
+        "Fluence.Wpf/Themes/Colors/Theme.Dark.xaml",
+        "Fluence.Wpf/Themes/Controls/MetadataControl.xaml",
+        "Fluence.Wpf/Themes/Generic.xaml",
+        "Fluence.Wpf/Themes/Typography/Typography.xaml"
+      ],
+      "checkedVisualInputSha256": "273ad990fb60fc01fd046056f3f9d0c59b6962ca6c91448bb9dac62d2d5dff2f",
+      "pngSha256": "4b4450cc2f84333538fcadaa90b59feead3c2afab126b44fdb68e185c7f9fe05",
+      "decodedPixelSha256": "02125e6ce0beedd32f8e75bd3d8dd1e4d2c515f2d3aa5f118fce99cbbb039255",
+      "decision": "new-capture"
+    },
+    {
+      "path": "docs/screenshots/controls/metadata-control-light.png",
+      "kind": "capture",
+      "sha256": "dfe1047b5e783d4347bbd7aa1d6c557f7785a9c95d55c8f95a54294dcda27181",
+      "provenance": "Reviewed the Light and Dark Gallery control renders for the authored guide against the live sample, including visibility, theme, content and framing.",
+      "theme": "light",
+      "state": "default",
+      "mode": "WpfRender",
+      "inputs": [
+        "Fluence.Wpf.Demo/Pages/GalleryDataPage.xaml",
+        "Fluence.Wpf.Demo/Pages/GalleryDataPage.xaml.cs",
+        "Fluence.Wpf.Demo/Resources/DemoSharedStyles.xaml",
+        "Fluence.Wpf.Tests/Tools/GalleryScreenshotHarness.cs",
+        "Fluence.Wpf/Controls/MetadataControl.cs",
+        "Fluence.Wpf/Themes/Colors/Theme.Light.xaml",
+        "Fluence.Wpf/Themes/Controls/MetadataControl.xaml",
+        "Fluence.Wpf/Themes/Generic.xaml",
+        "Fluence.Wpf/Themes/Typography/Typography.xaml"
+      ],
+      "checkedVisualInputSha256": "2c4603af04f63d7032a2e07bcbeb1715807e225e50de6cc369a50ea54cb1ac73",
+      "pngSha256": "dfe1047b5e783d4347bbd7aa1d6c557f7785a9c95d55c8f95a54294dcda27181",
+      "decodedPixelSha256": "7e37559df1891b4fc4a1382346dc696608ecce31e7c93c68dce30f5f263c6541",
+      "decision": "new-capture"
     },
     {
       "path": "docs/screenshots/controls/navigation-view-dark-compact.png",
@@ -4481,6 +5293,54 @@
       "decision": "visually-unchanged"
     },
     {
+      "path": "docs/screenshots/controls/property-sizer-dark.png",
+      "kind": "capture",
+      "sha256": "d0a923acb1fe33bcfce5b74258e08389aa1dbb6250db5ad7907c53e9dc0f0de4",
+      "provenance": "Reviewed the Light and Dark Gallery control renders for the authored guide against the live sample, including visibility, theme, content and framing.",
+      "theme": "dark",
+      "state": "default",
+      "mode": "WpfRender",
+      "inputs": [
+        "Fluence.Wpf.Demo/Pages/GalleryLayoutPage.xaml",
+        "Fluence.Wpf.Demo/Pages/GalleryLayoutPage.xaml.cs",
+        "Fluence.Wpf.Demo/Resources/DemoSharedStyles.xaml",
+        "Fluence.Wpf.Tests/Tools/GalleryScreenshotHarness.cs",
+        "Fluence.Wpf/Controls/PropertySizer.cs",
+        "Fluence.Wpf/Themes/Colors/Theme.Dark.xaml",
+        "Fluence.Wpf/Themes/Controls/PropertySizer.xaml",
+        "Fluence.Wpf/Themes/Generic.xaml",
+        "Fluence.Wpf/Themes/Typography/Typography.xaml"
+      ],
+      "checkedVisualInputSha256": "fe978d6b5868b3ae050f5771fdd37d271df3fcc29d4cb42f6bc73da9bb687425",
+      "pngSha256": "d0a923acb1fe33bcfce5b74258e08389aa1dbb6250db5ad7907c53e9dc0f0de4",
+      "decodedPixelSha256": "7fb48ccc1409056d4534955df686cccdaa27e1fc8a8ea12d38e63bd87c78d47f",
+      "decision": "new-capture"
+    },
+    {
+      "path": "docs/screenshots/controls/property-sizer-light.png",
+      "kind": "capture",
+      "sha256": "69b1d4a5973bdc14c46fbb2aa57d410bd2043723c8da4c136066e26ed356aafd",
+      "provenance": "Reviewed the Light and Dark Gallery control renders for the authored guide against the live sample, including visibility, theme, content and framing.",
+      "theme": "light",
+      "state": "default",
+      "mode": "WpfRender",
+      "inputs": [
+        "Fluence.Wpf.Demo/Pages/GalleryLayoutPage.xaml",
+        "Fluence.Wpf.Demo/Pages/GalleryLayoutPage.xaml.cs",
+        "Fluence.Wpf.Demo/Resources/DemoSharedStyles.xaml",
+        "Fluence.Wpf.Tests/Tools/GalleryScreenshotHarness.cs",
+        "Fluence.Wpf/Controls/PropertySizer.cs",
+        "Fluence.Wpf/Themes/Colors/Theme.Light.xaml",
+        "Fluence.Wpf/Themes/Controls/PropertySizer.xaml",
+        "Fluence.Wpf/Themes/Generic.xaml",
+        "Fluence.Wpf/Themes/Typography/Typography.xaml"
+      ],
+      "checkedVisualInputSha256": "b2e2976eb5828131f5509148513e40161e545817913f914e1e07fd2db272c0bc",
+      "pngSha256": "69b1d4a5973bdc14c46fbb2aa57d410bd2043723c8da4c136066e26ed356aafd",
+      "decodedPixelSha256": "09b7719005e5e44f10ed113800cdfbfbbf457ffffd975730d621133312f49409",
+      "decision": "new-capture"
+    },
+    {
       "path": "docs/screenshots/controls/radio-button-dark.png",
       "kind": "capture",
       "sha256": "665a1a22c61513f76eb39fbed0a123249a9fa672204f2e35a3499afffe8b5f95",
@@ -4523,6 +5383,152 @@
       "pngSha256": "ff3c26cc46f9eaa669867d8b8d2edb996cfcd593762f9d4c6936be7dbbd0df49",
       "decodedPixelSha256": "b9ae856546c31f272a49b5e11aff78325691b8d2ff1a61fefd090a626a8b584e",
       "decision": "material-change"
+    },
+    {
+      "path": "docs/screenshots/controls/radio-buttons-dark.png",
+      "kind": "capture",
+      "sha256": "2abc1097df7e31e5f009ed9ad0d215da6dcd56a1c5aefc298a25891905a109f6",
+      "provenance": "Reviewed the Light and Dark Gallery control renders for the authored guide against the live sample, including visibility, theme, content and framing.",
+      "theme": "dark",
+      "state": "default",
+      "mode": "WpfRender",
+      "inputs": [
+        "Fluence.Wpf.Demo/Pages/GallerySelectionPage.xaml",
+        "Fluence.Wpf.Demo/Pages/GallerySelectionPage.xaml.cs",
+        "Fluence.Wpf.Demo/Resources/DemoSharedStyles.xaml",
+        "Fluence.Wpf.Tests/Tools/GalleryScreenshotHarness.cs",
+        "Fluence.Wpf/Controls/RadioButtons.cs",
+        "Fluence.Wpf/Themes/Colors/Theme.Dark.xaml",
+        "Fluence.Wpf/Themes/Controls/RadioButtons.xaml",
+        "Fluence.Wpf/Themes/Generic.xaml",
+        "Fluence.Wpf/Themes/Typography/Typography.xaml"
+      ],
+      "checkedVisualInputSha256": "b2d5eac645cceb759aab4956ffc7dcf24b0d71e45deae110fd00f9df12d8e3f0",
+      "pngSha256": "2abc1097df7e31e5f009ed9ad0d215da6dcd56a1c5aefc298a25891905a109f6",
+      "decodedPixelSha256": "fe80ca4e02eefbd622d7f71b5a33b1297f3b0eca4196069e602247148e097a8e",
+      "decision": "new-capture"
+    },
+    {
+      "path": "docs/screenshots/controls/radio-buttons-light.png",
+      "kind": "capture",
+      "sha256": "d61b9b8a820c550b520c15633cf19db0556215feee9ac7e536d2330ef067f735",
+      "provenance": "Reviewed the Light and Dark Gallery control renders for the authored guide against the live sample, including visibility, theme, content and framing.",
+      "theme": "light",
+      "state": "default",
+      "mode": "WpfRender",
+      "inputs": [
+        "Fluence.Wpf.Demo/Pages/GallerySelectionPage.xaml",
+        "Fluence.Wpf.Demo/Pages/GallerySelectionPage.xaml.cs",
+        "Fluence.Wpf.Demo/Resources/DemoSharedStyles.xaml",
+        "Fluence.Wpf.Tests/Tools/GalleryScreenshotHarness.cs",
+        "Fluence.Wpf/Controls/RadioButtons.cs",
+        "Fluence.Wpf/Themes/Colors/Theme.Light.xaml",
+        "Fluence.Wpf/Themes/Controls/RadioButtons.xaml",
+        "Fluence.Wpf/Themes/Generic.xaml",
+        "Fluence.Wpf/Themes/Typography/Typography.xaml"
+      ],
+      "checkedVisualInputSha256": "ac30ba772a1d902459275cec8fd83e6c7a36528061303a316dbd5522f4ef6c79",
+      "pngSha256": "d61b9b8a820c550b520c15633cf19db0556215feee9ac7e536d2330ef067f735",
+      "decodedPixelSha256": "e25c5aaca825269b05fb361ed9deac30737645a0a74873b680104868fb732795",
+      "decision": "new-capture"
+    },
+    {
+      "path": "docs/screenshots/controls/radio-menu-flyout-item-dark.png",
+      "kind": "capture",
+      "sha256": "45a8dcb3d6931300e2659a4b733e402c23b62d5f1ca43cf12005516d41ff2b93",
+      "provenance": "Reviewed the Light and Dark Gallery control renders for the authored guide against the live sample, including visibility, theme, content and framing.",
+      "theme": "dark",
+      "state": "default",
+      "mode": "WpfRender",
+      "inputs": [
+        "Fluence.Wpf.Demo/Pages/GalleryMenusPage.xaml",
+        "Fluence.Wpf.Demo/Pages/GalleryMenusPage.xaml.cs",
+        "Fluence.Wpf.Demo/Resources/DemoSharedStyles.xaml",
+        "Fluence.Wpf.Tests/Tools/GalleryScreenshotHarness.cs",
+        "Fluence.Wpf/Controls/RadioMenuFlyoutItem.cs",
+        "Fluence.Wpf/Themes/Colors/Theme.Dark.xaml",
+        "Fluence.Wpf/Themes/Controls/ContextMenu.xaml",
+        "Fluence.Wpf/Themes/Controls/Menu.xaml",
+        "Fluence.Wpf/Themes/Generic.xaml",
+        "Fluence.Wpf/Themes/Typography/Typography.xaml"
+      ],
+      "checkedVisualInputSha256": "ff4a48f8153a7ddc7dbba7c6d0ac04e43f8f3fce9532efdbe80787ba3a12cd8b",
+      "pngSha256": "45a8dcb3d6931300e2659a4b733e402c23b62d5f1ca43cf12005516d41ff2b93",
+      "decodedPixelSha256": "c14da31ebd779313efebf46d7413b0d4dbdde3b08c62f78950f900bb2a4baf20",
+      "decision": "new-capture"
+    },
+    {
+      "path": "docs/screenshots/controls/radio-menu-flyout-item-light.png",
+      "kind": "capture",
+      "sha256": "2cea79cc04794202b9395fd15a0bf48b598d77e8709452099856e3fdc41825d1",
+      "provenance": "Reviewed the Light and Dark Gallery control renders for the authored guide against the live sample, including visibility, theme, content and framing.",
+      "theme": "light",
+      "state": "default",
+      "mode": "WpfRender",
+      "inputs": [
+        "Fluence.Wpf.Demo/Pages/GalleryMenusPage.xaml",
+        "Fluence.Wpf.Demo/Pages/GalleryMenusPage.xaml.cs",
+        "Fluence.Wpf.Demo/Resources/DemoSharedStyles.xaml",
+        "Fluence.Wpf.Tests/Tools/GalleryScreenshotHarness.cs",
+        "Fluence.Wpf/Controls/RadioMenuFlyoutItem.cs",
+        "Fluence.Wpf/Themes/Colors/Theme.Light.xaml",
+        "Fluence.Wpf/Themes/Controls/ContextMenu.xaml",
+        "Fluence.Wpf/Themes/Controls/Menu.xaml",
+        "Fluence.Wpf/Themes/Generic.xaml",
+        "Fluence.Wpf/Themes/Typography/Typography.xaml"
+      ],
+      "checkedVisualInputSha256": "53508d699aa9e04bbc5f64256e8e0236f00824e586195461d3c6ed21ef79d0c0",
+      "pngSha256": "2cea79cc04794202b9395fd15a0bf48b598d77e8709452099856e3fdc41825d1",
+      "decodedPixelSha256": "368f6c772a553fde7d1e174549b4c863911270c66b65148ee44966af2e73db09",
+      "decision": "new-capture"
+    },
+    {
+      "path": "docs/screenshots/controls/range-selector-dark.png",
+      "kind": "capture",
+      "sha256": "f01a1a9769d8bd134fe0adcbdacc1e24806b5c1b25bda91a4c9a2acbeb80c68a",
+      "provenance": "Reviewed the Light and Dark Gallery control renders for the authored guide against the live sample, including visibility, theme, content and framing.",
+      "theme": "dark",
+      "state": "default",
+      "mode": "WpfRender",
+      "inputs": [
+        "Fluence.Wpf.Demo/Pages/GalleryInputsPage.xaml",
+        "Fluence.Wpf.Demo/Pages/GalleryInputsPage.xaml.cs",
+        "Fluence.Wpf.Demo/Resources/DemoSharedStyles.xaml",
+        "Fluence.Wpf.Tests/Tools/GalleryScreenshotHarness.cs",
+        "Fluence.Wpf/Controls/RangeSelector.cs",
+        "Fluence.Wpf/Themes/Colors/Theme.Dark.xaml",
+        "Fluence.Wpf/Themes/Controls/RangeSelector.xaml",
+        "Fluence.Wpf/Themes/Generic.xaml",
+        "Fluence.Wpf/Themes/Typography/Typography.xaml"
+      ],
+      "checkedVisualInputSha256": "7ce43cbbcd2360969d3d593730096441a8eeb0f151e6aae61b83b049b6ba6b92",
+      "pngSha256": "f01a1a9769d8bd134fe0adcbdacc1e24806b5c1b25bda91a4c9a2acbeb80c68a",
+      "decodedPixelSha256": "adf796f6aa780406002feb83599f86d422fa45025c97da7eeac8616a9bd9f7ca",
+      "decision": "new-capture"
+    },
+    {
+      "path": "docs/screenshots/controls/range-selector-light.png",
+      "kind": "capture",
+      "sha256": "5ca73c0a02d215d84262b7e62e9f6f1cff255df2ae6587656110bfd8428bcc90",
+      "provenance": "Reviewed the Light and Dark Gallery control renders for the authored guide against the live sample, including visibility, theme, content and framing.",
+      "theme": "light",
+      "state": "default",
+      "mode": "WpfRender",
+      "inputs": [
+        "Fluence.Wpf.Demo/Pages/GalleryInputsPage.xaml",
+        "Fluence.Wpf.Demo/Pages/GalleryInputsPage.xaml.cs",
+        "Fluence.Wpf.Demo/Resources/DemoSharedStyles.xaml",
+        "Fluence.Wpf.Tests/Tools/GalleryScreenshotHarness.cs",
+        "Fluence.Wpf/Controls/RangeSelector.cs",
+        "Fluence.Wpf/Themes/Colors/Theme.Light.xaml",
+        "Fluence.Wpf/Themes/Controls/RangeSelector.xaml",
+        "Fluence.Wpf/Themes/Generic.xaml",
+        "Fluence.Wpf/Themes/Typography/Typography.xaml"
+      ],
+      "checkedVisualInputSha256": "50f4104ae1ac16527d82296828f5ca013a93258f8928d41d0cad6332625d5ee4",
+      "pngSha256": "5ca73c0a02d215d84262b7e62e9f6f1cff255df2ae6587656110bfd8428bcc90",
+      "decodedPixelSha256": "8e640dcc312af710d0606a1898155ffb422fb3c24e5662ee9648a919a59b9b69",
+      "decision": "new-capture"
     },
     {
       "path": "docs/screenshots/controls/rating-control-dark.png",
@@ -4569,6 +5575,52 @@
       "decision": "visually-unchanged"
     },
     {
+      "path": "docs/screenshots/controls/relative-panel-dark.png",
+      "kind": "capture",
+      "sha256": "988048f540024db736fe78d91678fa1c03fdfcc5f424822ec47866ae7a8567e9",
+      "provenance": "Reviewed the Light and Dark Gallery control renders for the authored guide against the live sample, including visibility, theme, content and framing.",
+      "theme": "dark",
+      "state": "default",
+      "mode": "WpfRender",
+      "inputs": [
+        "Fluence.Wpf.Demo/Pages/GalleryLayoutPage.xaml",
+        "Fluence.Wpf.Demo/Pages/GalleryLayoutPage.xaml.cs",
+        "Fluence.Wpf.Demo/Resources/DemoSharedStyles.xaml",
+        "Fluence.Wpf.Tests/Tools/GalleryScreenshotHarness.cs",
+        "Fluence.Wpf/Controls/RelativePanel.cs",
+        "Fluence.Wpf/Themes/Colors/Theme.Dark.xaml",
+        "Fluence.Wpf/Themes/Generic.xaml",
+        "Fluence.Wpf/Themes/Typography/Typography.xaml"
+      ],
+      "checkedVisualInputSha256": "08864b32133080fd2fcdcb418807d3f48b8d217e5cef48b39a915ed598b13d13",
+      "pngSha256": "988048f540024db736fe78d91678fa1c03fdfcc5f424822ec47866ae7a8567e9",
+      "decodedPixelSha256": "c6329fcd44246d7c2b7572aa1cf3bcb0304dbe1d6e426230ebae88cc8fc245b9",
+      "decision": "new-capture"
+    },
+    {
+      "path": "docs/screenshots/controls/relative-panel-light.png",
+      "kind": "capture",
+      "sha256": "cb04467bc1857f34c79e9a929cf3f7ddffa7c9dcbcf1a7baea33e66122467610",
+      "provenance": "Reviewed the Light and Dark Gallery control renders for the authored guide against the live sample, including visibility, theme, content and framing.",
+      "theme": "light",
+      "state": "default",
+      "mode": "WpfRender",
+      "inputs": [
+        "Fluence.Wpf.Demo/Pages/GalleryLayoutPage.xaml",
+        "Fluence.Wpf.Demo/Pages/GalleryLayoutPage.xaml.cs",
+        "Fluence.Wpf.Demo/Resources/DemoSharedStyles.xaml",
+        "Fluence.Wpf.Tests/Tools/GalleryScreenshotHarness.cs",
+        "Fluence.Wpf/Controls/RelativePanel.cs",
+        "Fluence.Wpf/Themes/Colors/Theme.Light.xaml",
+        "Fluence.Wpf/Themes/Generic.xaml",
+        "Fluence.Wpf/Themes/Typography/Typography.xaml"
+      ],
+      "checkedVisualInputSha256": "46fe3a5ab5e75139c2da475410585b6bd898275bd806be2fb11a377098ee2445",
+      "pngSha256": "cb04467bc1857f34c79e9a929cf3f7ddffa7c9dcbcf1a7baea33e66122467610",
+      "decodedPixelSha256": "411714dcbf467a0d10c72cbb67dcb2c67e6971f77b69beb4fc3be2b7b4b2044e",
+      "decision": "new-capture"
+    },
+    {
       "path": "docs/screenshots/controls/repeat-button-dark.png",
       "kind": "capture",
       "sha256": "09f440bcb19083104d52e58ff79c96fb777c2610e89db58e8d006afe9f70a53d",
@@ -4611,6 +5663,54 @@
       "pngSha256": "8733c16297eb73302c50bb572e1ef82e1e8e7d780f04e6a4e954cff078a452ff",
       "decodedPixelSha256": "8f91353ec51beaf799d3ba32bb0fc877eeefe5aeaa8fd92b99e35846fd4514c1",
       "decision": "visually-unchanged"
+    },
+    {
+      "path": "docs/screenshots/controls/rich-text-editor-dark.png",
+      "kind": "capture",
+      "sha256": "ef3a4b1b4dc06f83dd57d11ecfd1300b809666431d5ce14e606cb34aedbcfbcd",
+      "provenance": "Reviewed the Light and Dark Gallery control renders for the authored guide against the live sample, including visibility, theme, content and framing.",
+      "theme": "dark",
+      "state": "default",
+      "mode": "WpfRender",
+      "inputs": [
+        "Fluence.Wpf.Demo/Pages/GalleryToolkitExtensionsPage.xaml",
+        "Fluence.Wpf.Demo/Pages/GalleryToolkitExtensionsPage.xaml.cs",
+        "Fluence.Wpf.Demo/Resources/DemoSharedStyles.xaml",
+        "Fluence.Wpf.Tests/Tools/GalleryScreenshotHarness.cs",
+        "Fluence.Wpf/Controls/RichTextEditor.cs",
+        "Fluence.Wpf/Themes/Colors/Theme.Dark.xaml",
+        "Fluence.Wpf/Themes/Controls/RichTextEditor.xaml",
+        "Fluence.Wpf/Themes/Generic.xaml",
+        "Fluence.Wpf/Themes/Typography/Typography.xaml"
+      ],
+      "checkedVisualInputSha256": "8b95e6f2c998f526bc40d31f545faa49a5346a85e47de3f9f03a8edc95c00c92",
+      "pngSha256": "ef3a4b1b4dc06f83dd57d11ecfd1300b809666431d5ce14e606cb34aedbcfbcd",
+      "decodedPixelSha256": "104db3fe93ba074d0a7b458de094bdb88c13b3b85015e0204833783b73305686",
+      "decision": "new-capture"
+    },
+    {
+      "path": "docs/screenshots/controls/rich-text-editor-light.png",
+      "kind": "capture",
+      "sha256": "2596c889de63cfe8cde6fc01f1ef937224a254e90e035f29cdbb4397ce405d33",
+      "provenance": "Reviewed the Light and Dark Gallery control renders for the authored guide against the live sample, including visibility, theme, content and framing.",
+      "theme": "light",
+      "state": "default",
+      "mode": "WpfRender",
+      "inputs": [
+        "Fluence.Wpf.Demo/Pages/GalleryToolkitExtensionsPage.xaml",
+        "Fluence.Wpf.Demo/Pages/GalleryToolkitExtensionsPage.xaml.cs",
+        "Fluence.Wpf.Demo/Resources/DemoSharedStyles.xaml",
+        "Fluence.Wpf.Tests/Tools/GalleryScreenshotHarness.cs",
+        "Fluence.Wpf/Controls/RichTextEditor.cs",
+        "Fluence.Wpf/Themes/Colors/Theme.Light.xaml",
+        "Fluence.Wpf/Themes/Controls/RichTextEditor.xaml",
+        "Fluence.Wpf/Themes/Generic.xaml",
+        "Fluence.Wpf/Themes/Typography/Typography.xaml"
+      ],
+      "checkedVisualInputSha256": "59e395daad6b36ef029315a06cd001d476c8eb696f22a3df8970595d17a89610",
+      "pngSha256": "2596c889de63cfe8cde6fc01f1ef937224a254e90e035f29cdbb4397ce405d33",
+      "decodedPixelSha256": "7b99c4308c0d39c8e24d09d0d1b71986022b353f7f2ac276b460a4e6c2e7a101",
+      "decision": "new-capture"
     },
     {
       "path": "docs/screenshots/controls/scroll-bar-extensions-dark-scrolled.png",
@@ -4833,6 +5933,152 @@
       "decision": "visually-unchanged"
     },
     {
+      "path": "docs/screenshots/controls/settings-card-dark.png",
+      "kind": "capture",
+      "sha256": "c2b16a31e0c26800b79b9ed663de47f5b5af0ac6ffea262c8041d38006df267e",
+      "provenance": "Reviewed the Light and Dark Gallery control renders for the authored guide against the live sample, including visibility, theme, content and framing.",
+      "theme": "dark",
+      "state": "default",
+      "mode": "WpfRender",
+      "inputs": [
+        "Fluence.Wpf.Demo/Pages/GalleryUpstreamPage.xaml",
+        "Fluence.Wpf.Demo/Pages/GalleryUpstreamPage.xaml.cs",
+        "Fluence.Wpf.Demo/Resources/DemoSharedStyles.xaml",
+        "Fluence.Wpf.Tests/Tools/GalleryScreenshotHarness.cs",
+        "Fluence.Wpf/Controls/SettingsCard.cs",
+        "Fluence.Wpf/Themes/Colors/Theme.Dark.xaml",
+        "Fluence.Wpf/Themes/Controls/SettingsCard.xaml",
+        "Fluence.Wpf/Themes/Generic.xaml",
+        "Fluence.Wpf/Themes/Typography/Typography.xaml"
+      ],
+      "checkedVisualInputSha256": "f50c0b0ad473bb0381cefc0316ca0e99cc522e3d5693c38aeb6683c1155fbd76",
+      "pngSha256": "c2b16a31e0c26800b79b9ed663de47f5b5af0ac6ffea262c8041d38006df267e",
+      "decodedPixelSha256": "51541d6df08a1a9a81daf7d61b3c86369a03df4d982f6c5d926010bcbb2b3a36",
+      "decision": "new-capture"
+    },
+    {
+      "path": "docs/screenshots/controls/settings-card-light.png",
+      "kind": "capture",
+      "sha256": "347428413269aef10dd8d1dd031c3cd89c10c87a51d2d1ef8ef885a5ea504b4c",
+      "provenance": "Reviewed the Light and Dark Gallery control renders for the authored guide against the live sample, including visibility, theme, content and framing.",
+      "theme": "light",
+      "state": "default",
+      "mode": "WpfRender",
+      "inputs": [
+        "Fluence.Wpf.Demo/Pages/GalleryUpstreamPage.xaml",
+        "Fluence.Wpf.Demo/Pages/GalleryUpstreamPage.xaml.cs",
+        "Fluence.Wpf.Demo/Resources/DemoSharedStyles.xaml",
+        "Fluence.Wpf.Tests/Tools/GalleryScreenshotHarness.cs",
+        "Fluence.Wpf/Controls/SettingsCard.cs",
+        "Fluence.Wpf/Themes/Colors/Theme.Light.xaml",
+        "Fluence.Wpf/Themes/Controls/SettingsCard.xaml",
+        "Fluence.Wpf/Themes/Generic.xaml",
+        "Fluence.Wpf/Themes/Typography/Typography.xaml"
+      ],
+      "checkedVisualInputSha256": "867d35b772e227c8fab9d282f8c5a128198643273b21b9b5abc9f427adf8b87a",
+      "pngSha256": "347428413269aef10dd8d1dd031c3cd89c10c87a51d2d1ef8ef885a5ea504b4c",
+      "decodedPixelSha256": "fd6a6f85a875fefa5b727f347bc645ab054f8a4c88fc50ddeef1e3517c369557",
+      "decision": "new-capture"
+    },
+    {
+      "path": "docs/screenshots/controls/settings-expander-dark.png",
+      "kind": "capture",
+      "sha256": "47d0dca7d3298c7bdb6bd07e06c854786df3a743a3067b9a584f6df1462d6cda",
+      "provenance": "Reviewed the Light and Dark Gallery control renders for the authored guide against the live sample, including visibility, theme, content and framing.",
+      "theme": "dark",
+      "state": "default",
+      "mode": "WpfRender",
+      "inputs": [
+        "Fluence.Wpf.Demo/Pages/GalleryUpstreamPage.xaml",
+        "Fluence.Wpf.Demo/Pages/GalleryUpstreamPage.xaml.cs",
+        "Fluence.Wpf.Demo/Resources/DemoSharedStyles.xaml",
+        "Fluence.Wpf.Tests/Tools/GalleryScreenshotHarness.cs",
+        "Fluence.Wpf/Controls/SettingsExpander.cs",
+        "Fluence.Wpf/Themes/Colors/Theme.Dark.xaml",
+        "Fluence.Wpf/Themes/Controls/SettingsCard.xaml",
+        "Fluence.Wpf/Themes/Controls/SettingsExpander.xaml",
+        "Fluence.Wpf/Themes/Generic.xaml",
+        "Fluence.Wpf/Themes/Typography/Typography.xaml"
+      ],
+      "checkedVisualInputSha256": "664e573129c9bf75b13cb9170e18ca1ebaafb9345e7b9349a6ebc04be6830bab",
+      "pngSha256": "47d0dca7d3298c7bdb6bd07e06c854786df3a743a3067b9a584f6df1462d6cda",
+      "decodedPixelSha256": "6444576c9c7f04b86fd01d2064faac59fa0852ce9f32a9edcb82205d945635bb",
+      "decision": "new-capture"
+    },
+    {
+      "path": "docs/screenshots/controls/settings-expander-light.png",
+      "kind": "capture",
+      "sha256": "2c01a2e8929fe4b1972289875f1bca3a504c7636bb94922948658968b441108a",
+      "provenance": "Reviewed the Light and Dark Gallery control renders for the authored guide against the live sample, including visibility, theme, content and framing.",
+      "theme": "light",
+      "state": "default",
+      "mode": "WpfRender",
+      "inputs": [
+        "Fluence.Wpf.Demo/Pages/GalleryUpstreamPage.xaml",
+        "Fluence.Wpf.Demo/Pages/GalleryUpstreamPage.xaml.cs",
+        "Fluence.Wpf.Demo/Resources/DemoSharedStyles.xaml",
+        "Fluence.Wpf.Tests/Tools/GalleryScreenshotHarness.cs",
+        "Fluence.Wpf/Controls/SettingsExpander.cs",
+        "Fluence.Wpf/Themes/Colors/Theme.Light.xaml",
+        "Fluence.Wpf/Themes/Controls/SettingsCard.xaml",
+        "Fluence.Wpf/Themes/Controls/SettingsExpander.xaml",
+        "Fluence.Wpf/Themes/Generic.xaml",
+        "Fluence.Wpf/Themes/Typography/Typography.xaml"
+      ],
+      "checkedVisualInputSha256": "e94ef06fb79bc30e30b39f02534462f20cb883b55005b2e0a1cbbd76514c8369",
+      "pngSha256": "2c01a2e8929fe4b1972289875f1bca3a504c7636bb94922948658968b441108a",
+      "decodedPixelSha256": "ebfbb7115a4d1326af2549af87fa44abfe57e13033b44232e4420c7adab1599c",
+      "decision": "new-capture"
+    },
+    {
+      "path": "docs/screenshots/controls/shimmer-dark.png",
+      "kind": "capture",
+      "sha256": "04ea3b94584b33a93f880507f6931b1bfc62ca224047d391601105f0c9c66f65",
+      "provenance": "Compared the matching rendered Gallery profile at 684x360. The Dark highlight is now clearly visible on the avatar and detail rows. The stationary layout and text match the published card.",
+      "theme": "dark",
+      "state": "default",
+      "mode": "WpfRender",
+      "inputs": [
+        "Fluence.Wpf.Demo/Pages/GalleryStatusPage.xaml",
+        "Fluence.Wpf.Demo/Pages/GalleryStatusPage.xaml.cs",
+        "Fluence.Wpf.Demo/Resources/DemoSharedStyles.xaml",
+        "Fluence.Wpf.Tests/Tools/GalleryScreenshotHarness.cs",
+        "Fluence.Wpf/Controls/Shimmer.cs",
+        "Fluence.Wpf/Themes/Colors/Theme.Dark.xaml",
+        "Fluence.Wpf/Themes/Controls/Shimmer.xaml",
+        "Fluence.Wpf/Themes/Generic.xaml",
+        "Fluence.Wpf/Themes/Typography/Typography.xaml"
+      ],
+      "checkedVisualInputSha256": "dec4db65fe41b249ebb634fd2eee0b51f91b7b33b556ec47e970066297b25ef5",
+      "pngSha256": "04ea3b94584b33a93f880507f6931b1bfc62ca224047d391601105f0c9c66f65",
+      "decodedPixelSha256": "a4c35c017790250d0ad7e1675419e2d7ead9d32ebcea8151048122ee3bd3edc2",
+      "decision": "material-change"
+    },
+    {
+      "path": "docs/screenshots/controls/shimmer-light.png",
+      "kind": "capture",
+      "sha256": "62826c281744fcee3a38094bc0a254d296c01c949ebc967fcd9d203473346b80",
+      "provenance": "Compared the matching rendered Gallery profile at 684x360. The pale highlight and card layout match the published Light capture; the band is at a different point in its sweep.",
+      "theme": "light",
+      "state": "default",
+      "mode": "WpfRender",
+      "inputs": [
+        "Fluence.Wpf.Demo/Pages/GalleryStatusPage.xaml",
+        "Fluence.Wpf.Demo/Pages/GalleryStatusPage.xaml.cs",
+        "Fluence.Wpf.Demo/Resources/DemoSharedStyles.xaml",
+        "Fluence.Wpf.Tests/Tools/GalleryScreenshotHarness.cs",
+        "Fluence.Wpf/Controls/Shimmer.cs",
+        "Fluence.Wpf/Themes/Colors/Theme.Light.xaml",
+        "Fluence.Wpf/Themes/Controls/Shimmer.xaml",
+        "Fluence.Wpf/Themes/Generic.xaml",
+        "Fluence.Wpf/Themes/Typography/Typography.xaml"
+      ],
+      "checkedVisualInputSha256": "cbaf2458b07a6678554d73b98ce135bca863f05229270eaef8e1eefacda2c38f",
+      "pngSha256": "62826c281744fcee3a38094bc0a254d296c01c949ebc967fcd9d203473346b80",
+      "decodedPixelSha256": "69a5a0a26687f9cc164302ed3a01cb5266b1342763f3aed0f3081544a9b1de69",
+      "decision": "visually-unchanged"
+    },
+    {
       "path": "docs/screenshots/controls/slide-navigation-presenter-dark.png",
       "kind": "capture",
       "sha256": "64a6aa1cb1bb3ed16aa445aa07e0a0a3bb93b69653dbbda0a79c17e92a692870",
@@ -5005,6 +6251,52 @@
       "decision": "visually-unchanged"
     },
     {
+      "path": "docs/screenshots/controls/spaced-wrap-panel-dark.png",
+      "kind": "capture",
+      "sha256": "8debe4860d23a8ba1a01f5a68ca44a3785a77564e174f97d4e27156f9a941af5",
+      "provenance": "Reviewed the Light and Dark Gallery control renders for the authored guide against the live sample, including visibility, theme, content and framing.",
+      "theme": "dark",
+      "state": "default",
+      "mode": "WpfRender",
+      "inputs": [
+        "Fluence.Wpf.Demo/Pages/GalleryLayoutPage.xaml",
+        "Fluence.Wpf.Demo/Pages/GalleryLayoutPage.xaml.cs",
+        "Fluence.Wpf.Demo/Resources/DemoSharedStyles.xaml",
+        "Fluence.Wpf.Tests/Tools/GalleryScreenshotHarness.cs",
+        "Fluence.Wpf/Controls/SpacedWrapPanel.cs",
+        "Fluence.Wpf/Themes/Colors/Theme.Dark.xaml",
+        "Fluence.Wpf/Themes/Generic.xaml",
+        "Fluence.Wpf/Themes/Typography/Typography.xaml"
+      ],
+      "checkedVisualInputSha256": "dec566a41e1377a4b7906512b48e1a2bf8aa9229f2cb5dd744dabcaaa0ab7bda",
+      "pngSha256": "8debe4860d23a8ba1a01f5a68ca44a3785a77564e174f97d4e27156f9a941af5",
+      "decodedPixelSha256": "e6c55c384ed87067551d559f01996a762b9c445a15662979da5779847b3a352c",
+      "decision": "new-capture"
+    },
+    {
+      "path": "docs/screenshots/controls/spaced-wrap-panel-light.png",
+      "kind": "capture",
+      "sha256": "015584494eb89eafed2006c5869617d902d1684745fee3cf4ac002aeeaf3a45b",
+      "provenance": "Reviewed the Light and Dark Gallery control renders for the authored guide against the live sample, including visibility, theme, content and framing.",
+      "theme": "light",
+      "state": "default",
+      "mode": "WpfRender",
+      "inputs": [
+        "Fluence.Wpf.Demo/Pages/GalleryLayoutPage.xaml",
+        "Fluence.Wpf.Demo/Pages/GalleryLayoutPage.xaml.cs",
+        "Fluence.Wpf.Demo/Resources/DemoSharedStyles.xaml",
+        "Fluence.Wpf.Tests/Tools/GalleryScreenshotHarness.cs",
+        "Fluence.Wpf/Controls/SpacedWrapPanel.cs",
+        "Fluence.Wpf/Themes/Colors/Theme.Light.xaml",
+        "Fluence.Wpf/Themes/Generic.xaml",
+        "Fluence.Wpf/Themes/Typography/Typography.xaml"
+      ],
+      "checkedVisualInputSha256": "85ed04106577c1eca070bf610ad0bf05db7de854585536f7691d0ac04f0568c5",
+      "pngSha256": "015584494eb89eafed2006c5869617d902d1684745fee3cf4ac002aeeaf3a45b",
+      "decodedPixelSha256": "82d19f00b4baa281dfe9973190203fbb3777085b58a72faa27d70d1cd911048f",
+      "decision": "new-capture"
+    },
+    {
       "path": "docs/screenshots/controls/split-button-dark-open.png",
       "kind": "capture",
       "sha256": "2a0d85d02034a82711b1774e37471ca05912b2bfa6a4453d8bee5bd88d07a4cb",
@@ -5093,6 +6385,54 @@
       "decision": "visually-unchanged"
     },
     {
+      "path": "docs/screenshots/controls/split-view-dark.png",
+      "kind": "capture",
+      "sha256": "917d2267c8a4028ec1dca5b98713c8d79f30940f4f775af34f5d70a61f54fdbc",
+      "provenance": "Reviewed the Light and Dark Gallery control renders for the authored guide against the live sample, including visibility, theme, content and framing.",
+      "theme": "dark",
+      "state": "default",
+      "mode": "WpfRender",
+      "inputs": [
+        "Fluence.Wpf.Demo/Pages/GalleryNavigationPage.xaml",
+        "Fluence.Wpf.Demo/Pages/GalleryNavigationPage.xaml.cs",
+        "Fluence.Wpf.Demo/Resources/DemoSharedStyles.xaml",
+        "Fluence.Wpf.Tests/Tools/GalleryScreenshotHarness.cs",
+        "Fluence.Wpf/Controls/SplitView.cs",
+        "Fluence.Wpf/Themes/Colors/Theme.Dark.xaml",
+        "Fluence.Wpf/Themes/Controls/SplitView.xaml",
+        "Fluence.Wpf/Themes/Generic.xaml",
+        "Fluence.Wpf/Themes/Typography/Typography.xaml"
+      ],
+      "checkedVisualInputSha256": "ec18d4339153c5100862fd84c304360e8c8831087559bfcbec6e018695ce6f03",
+      "pngSha256": "917d2267c8a4028ec1dca5b98713c8d79f30940f4f775af34f5d70a61f54fdbc",
+      "decodedPixelSha256": "67c2144b40131582f5ddaa3345441cb284e3b340b2d69e29c53ed395e0eceb63",
+      "decision": "new-capture"
+    },
+    {
+      "path": "docs/screenshots/controls/split-view-light.png",
+      "kind": "capture",
+      "sha256": "23f811c3ab156b313a2ed74ce751ac4e8ddd11c4eb36c04183fceed8e84861f5",
+      "provenance": "Reviewed the Light and Dark Gallery control renders for the authored guide against the live sample, including visibility, theme, content and framing.",
+      "theme": "light",
+      "state": "default",
+      "mode": "WpfRender",
+      "inputs": [
+        "Fluence.Wpf.Demo/Pages/GalleryNavigationPage.xaml",
+        "Fluence.Wpf.Demo/Pages/GalleryNavigationPage.xaml.cs",
+        "Fluence.Wpf.Demo/Resources/DemoSharedStyles.xaml",
+        "Fluence.Wpf.Tests/Tools/GalleryScreenshotHarness.cs",
+        "Fluence.Wpf/Controls/SplitView.cs",
+        "Fluence.Wpf/Themes/Colors/Theme.Light.xaml",
+        "Fluence.Wpf/Themes/Controls/SplitView.xaml",
+        "Fluence.Wpf/Themes/Generic.xaml",
+        "Fluence.Wpf/Themes/Typography/Typography.xaml"
+      ],
+      "checkedVisualInputSha256": "81941b4457e536c50c274544ac41ad310358df145967199c4e9c4ee4e21b8261",
+      "pngSha256": "23f811c3ab156b313a2ed74ce751ac4e8ddd11c4eb36c04183fceed8e84861f5",
+      "decodedPixelSha256": "aa1f59b786111820ed9492660f207759d1ebf154a6cefccf27868d04f7ef76e0",
+      "decision": "new-capture"
+    },
+    {
       "path": "docs/screenshots/controls/stack-panel-dark.png",
       "kind": "capture",
       "sha256": "440b572b2c75e92a344cd61ed369634409fe7deba7645b4d866fa430b6057ce9",
@@ -5133,6 +6473,100 @@
       "pngSha256": "5b88a110ab38bf30752c63e80d0ef2db18a7721d71ef28e76e958d00ea27c1dc",
       "decodedPixelSha256": "e612a739dcc474ef7dd30a63446e27d9461aa450d01fe1efe7ea10fa06afdda8",
       "decision": "visually-unchanged"
+    },
+    {
+      "path": "docs/screenshots/controls/staggered-panel-dark.png",
+      "kind": "capture",
+      "sha256": "708a0f9c72790616f7505ff6a5c352a49ff6853f0e3d533e299d931bba144ba5",
+      "provenance": "Reviewed the Light and Dark Gallery control renders for the authored guide against the live sample, including visibility, theme, content and framing.",
+      "theme": "dark",
+      "state": "default",
+      "mode": "WpfRender",
+      "inputs": [
+        "Fluence.Wpf.Demo/Pages/GalleryLayoutPage.xaml",
+        "Fluence.Wpf.Demo/Pages/GalleryLayoutPage.xaml.cs",
+        "Fluence.Wpf.Demo/Resources/DemoSharedStyles.xaml",
+        "Fluence.Wpf.Tests/Tools/GalleryScreenshotHarness.cs",
+        "Fluence.Wpf/Controls/StaggeredPanel.cs",
+        "Fluence.Wpf/Themes/Colors/Theme.Dark.xaml",
+        "Fluence.Wpf/Themes/Generic.xaml",
+        "Fluence.Wpf/Themes/Typography/Typography.xaml"
+      ],
+      "checkedVisualInputSha256": "225c45ec9d317601ff2bf588849f31e3f6ec6ddb049af75de873dc50db9dfcf9",
+      "pngSha256": "708a0f9c72790616f7505ff6a5c352a49ff6853f0e3d533e299d931bba144ba5",
+      "decodedPixelSha256": "0545239ae60cdeb3b0f46467e27e38d8d7d30122e4fb53cb38dd71d11a205b99",
+      "decision": "new-capture"
+    },
+    {
+      "path": "docs/screenshots/controls/staggered-panel-light.png",
+      "kind": "capture",
+      "sha256": "99336f3d8a2c67f8783c44b7cadc671e09d7c7b3a0f99bd18e3712946a7d3dd2",
+      "provenance": "Reviewed the Light and Dark Gallery control renders for the authored guide against the live sample, including visibility, theme, content and framing.",
+      "theme": "light",
+      "state": "default",
+      "mode": "WpfRender",
+      "inputs": [
+        "Fluence.Wpf.Demo/Pages/GalleryLayoutPage.xaml",
+        "Fluence.Wpf.Demo/Pages/GalleryLayoutPage.xaml.cs",
+        "Fluence.Wpf.Demo/Resources/DemoSharedStyles.xaml",
+        "Fluence.Wpf.Tests/Tools/GalleryScreenshotHarness.cs",
+        "Fluence.Wpf/Controls/StaggeredPanel.cs",
+        "Fluence.Wpf/Themes/Colors/Theme.Light.xaml",
+        "Fluence.Wpf/Themes/Generic.xaml",
+        "Fluence.Wpf/Themes/Typography/Typography.xaml"
+      ],
+      "checkedVisualInputSha256": "17937fae3fddd1196d2677d08f10d618efbc285d7aea1e13dfc835e9b2228b15",
+      "pngSha256": "99336f3d8a2c67f8783c44b7cadc671e09d7c7b3a0f99bd18e3712946a7d3dd2",
+      "decodedPixelSha256": "787ad1abe5ace95a4670096aee0ff74c6e64fbf05b7f60312d636f4a78440c3a",
+      "decision": "new-capture"
+    },
+    {
+      "path": "docs/screenshots/controls/switch-presenter-dark.png",
+      "kind": "capture",
+      "sha256": "8160fde0f325d55c7fd0452d2bff464ae153449381af2d69987c3001a5179580",
+      "provenance": "Reviewed the Light and Dark Gallery control renders for the authored guide against the live sample, including visibility, theme, content and framing.",
+      "theme": "dark",
+      "state": "default",
+      "mode": "WpfRender",
+      "inputs": [
+        "Fluence.Wpf.Demo/Pages/GalleryLayoutPage.xaml",
+        "Fluence.Wpf.Demo/Pages/GalleryLayoutPage.xaml.cs",
+        "Fluence.Wpf.Demo/Resources/DemoSharedStyles.xaml",
+        "Fluence.Wpf.Tests/Tools/GalleryScreenshotHarness.cs",
+        "Fluence.Wpf/Controls/SwitchPresenter.cs",
+        "Fluence.Wpf/Themes/Colors/Theme.Dark.xaml",
+        "Fluence.Wpf/Themes/Controls/SwitchPresenter.xaml",
+        "Fluence.Wpf/Themes/Generic.xaml",
+        "Fluence.Wpf/Themes/Typography/Typography.xaml"
+      ],
+      "checkedVisualInputSha256": "5c45b9881fb661c90cba61e87b50191b0b2e1f34537eb82936a19e41fe03c48f",
+      "pngSha256": "8160fde0f325d55c7fd0452d2bff464ae153449381af2d69987c3001a5179580",
+      "decodedPixelSha256": "4e4056ff87d7f3bcf7ba5124bab445eb7eea5544cf13c3fbbcb4045c86494326",
+      "decision": "new-capture"
+    },
+    {
+      "path": "docs/screenshots/controls/switch-presenter-light.png",
+      "kind": "capture",
+      "sha256": "90dd0fba672d87f4aa8537f58c250f8f01abf7e0897292f86d3faad445c65e7c",
+      "provenance": "Reviewed the Light and Dark Gallery control renders for the authored guide against the live sample, including visibility, theme, content and framing.",
+      "theme": "light",
+      "state": "default",
+      "mode": "WpfRender",
+      "inputs": [
+        "Fluence.Wpf.Demo/Pages/GalleryLayoutPage.xaml",
+        "Fluence.Wpf.Demo/Pages/GalleryLayoutPage.xaml.cs",
+        "Fluence.Wpf.Demo/Resources/DemoSharedStyles.xaml",
+        "Fluence.Wpf.Tests/Tools/GalleryScreenshotHarness.cs",
+        "Fluence.Wpf/Controls/SwitchPresenter.cs",
+        "Fluence.Wpf/Themes/Colors/Theme.Light.xaml",
+        "Fluence.Wpf/Themes/Controls/SwitchPresenter.xaml",
+        "Fluence.Wpf/Themes/Generic.xaml",
+        "Fluence.Wpf/Themes/Typography/Typography.xaml"
+      ],
+      "checkedVisualInputSha256": "77348a2e8e0b704262b716e383d9b8fbdf63e6a6e12730af78c9ef41629efa05",
+      "pngSha256": "90dd0fba672d87f4aa8537f58c250f8f01abf7e0897292f86d3faad445c65e7c",
+      "decodedPixelSha256": "cf0da77c6ad1b71d9ba8a4e6a369a193063ae0ca6eb5f69c212a80c04410d1ca",
+      "decision": "new-capture"
     },
     {
       "path": "docs/screenshots/controls/tab-view-dark.png",
@@ -5797,6 +7231,54 @@
       "decision": "visually-unchanged"
     },
     {
+      "path": "docs/screenshots/controls/tokenizing-text-box-dark.png",
+      "kind": "capture",
+      "sha256": "e50a91f4f29dabd03b1b93bc2046be2f4fdc97aa2741980ecd55112ed4ef61d5",
+      "provenance": "Reviewed the Light and Dark Gallery control renders for the authored guide against the live sample, including visibility, theme, content and framing.",
+      "theme": "dark",
+      "state": "default",
+      "mode": "WpfRender",
+      "inputs": [
+        "Fluence.Wpf.Demo/Pages/GalleryToolkitExtensionsPage.xaml",
+        "Fluence.Wpf.Demo/Pages/GalleryToolkitExtensionsPage.xaml.cs",
+        "Fluence.Wpf.Demo/Resources/DemoSharedStyles.xaml",
+        "Fluence.Wpf.Tests/Tools/GalleryScreenshotHarness.cs",
+        "Fluence.Wpf/Controls/TokenizingTextBox.cs",
+        "Fluence.Wpf/Themes/Colors/Theme.Dark.xaml",
+        "Fluence.Wpf/Themes/Controls/TokenizingTextBox.xaml",
+        "Fluence.Wpf/Themes/Generic.xaml",
+        "Fluence.Wpf/Themes/Typography/Typography.xaml"
+      ],
+      "checkedVisualInputSha256": "7c42e870cccf810d024322424448ec430e6ba17785b7b83cb69631895e075413",
+      "pngSha256": "e50a91f4f29dabd03b1b93bc2046be2f4fdc97aa2741980ecd55112ed4ef61d5",
+      "decodedPixelSha256": "09bbc84a79dcfaf357d207194a73ca51fe86eff8f247eed7c85e050744b2f557",
+      "decision": "new-capture"
+    },
+    {
+      "path": "docs/screenshots/controls/tokenizing-text-box-light.png",
+      "kind": "capture",
+      "sha256": "f6a959f9a30a407ab0935adb0bc4cb022eb4342e8b6a501b8489e29f38fca88d",
+      "provenance": "Reviewed the Light and Dark Gallery control renders for the authored guide against the live sample, including visibility, theme, content and framing.",
+      "theme": "light",
+      "state": "default",
+      "mode": "WpfRender",
+      "inputs": [
+        "Fluence.Wpf.Demo/Pages/GalleryToolkitExtensionsPage.xaml",
+        "Fluence.Wpf.Demo/Pages/GalleryToolkitExtensionsPage.xaml.cs",
+        "Fluence.Wpf.Demo/Resources/DemoSharedStyles.xaml",
+        "Fluence.Wpf.Tests/Tools/GalleryScreenshotHarness.cs",
+        "Fluence.Wpf/Controls/TokenizingTextBox.cs",
+        "Fluence.Wpf/Themes/Colors/Theme.Light.xaml",
+        "Fluence.Wpf/Themes/Controls/TokenizingTextBox.xaml",
+        "Fluence.Wpf/Themes/Generic.xaml",
+        "Fluence.Wpf/Themes/Typography/Typography.xaml"
+      ],
+      "checkedVisualInputSha256": "659eb4c5e4889a7480f0871db7f6950c5c3d30451aa9c7f5ec37223944fb5d85",
+      "pngSha256": "f6a959f9a30a407ab0935adb0bc4cb022eb4342e8b6a501b8489e29f38fca88d",
+      "decodedPixelSha256": "a5406ef784a76377480fa1daf16529e0e104fb1a7427779b1a037fc265bd9bc4",
+      "decision": "new-capture"
+    },
+    {
       "path": "docs/screenshots/controls/tool-tip-dark.png",
       "kind": "capture",
       "sha256": "8273a5a813c82edc278ae7693ca3f5ef3774873fb6aeaa9fe45cdf2bb1e9bd9e",
@@ -5971,6 +7453,52 @@
       "pngSha256": "c03f5ad2a62fa02cb35628f5e679c4548f32ee1c0f00a6bbe33f7c9e5e3b4609",
       "decodedPixelSha256": "5bb4c29bad36466b6dd1e7261d7d1b4a4cc24bbc97255c80ef9b9ac73b0e30b5",
       "decision": "visually-unchanged"
+    },
+    {
+      "path": "docs/screenshots/controls/virtualizing-uniform-grid-dark.png",
+      "kind": "capture",
+      "sha256": "0e78239a6f425cce30e3ecc76e7978d958b776de622ccb02ea03080cae1294a4",
+      "provenance": "Reviewed the Light and Dark Gallery control renders for the authored guide against the live sample, including visibility, theme, content and framing.",
+      "theme": "dark",
+      "state": "default",
+      "mode": "WpfRender",
+      "inputs": [
+        "Fluence.Wpf.Demo/Pages/GalleryLayoutPage.xaml",
+        "Fluence.Wpf.Demo/Pages/GalleryLayoutPage.xaml.cs",
+        "Fluence.Wpf.Demo/Resources/DemoSharedStyles.xaml",
+        "Fluence.Wpf.Tests/Tools/GalleryScreenshotHarness.cs",
+        "Fluence.Wpf/Controls/VirtualizingUniformGrid.cs",
+        "Fluence.Wpf/Themes/Colors/Theme.Dark.xaml",
+        "Fluence.Wpf/Themes/Generic.xaml",
+        "Fluence.Wpf/Themes/Typography/Typography.xaml"
+      ],
+      "checkedVisualInputSha256": "90d880529269db05c0b580285b20d95881fb212166a5dbbc2ba12a0948169a94",
+      "pngSha256": "0e78239a6f425cce30e3ecc76e7978d958b776de622ccb02ea03080cae1294a4",
+      "decodedPixelSha256": "17cea90eaa261c00a081c1511701d485e3295ba8d03b40797850d409fd49972d",
+      "decision": "new-capture"
+    },
+    {
+      "path": "docs/screenshots/controls/virtualizing-uniform-grid-light.png",
+      "kind": "capture",
+      "sha256": "5385024ae17b6358312c32aa65aa03e9228b89be9d0656f2eb06ed3f35d74b7f",
+      "provenance": "Reviewed the Light and Dark Gallery control renders for the authored guide against the live sample, including visibility, theme, content and framing.",
+      "theme": "light",
+      "state": "default",
+      "mode": "WpfRender",
+      "inputs": [
+        "Fluence.Wpf.Demo/Pages/GalleryLayoutPage.xaml",
+        "Fluence.Wpf.Demo/Pages/GalleryLayoutPage.xaml.cs",
+        "Fluence.Wpf.Demo/Resources/DemoSharedStyles.xaml",
+        "Fluence.Wpf.Tests/Tools/GalleryScreenshotHarness.cs",
+        "Fluence.Wpf/Controls/VirtualizingUniformGrid.cs",
+        "Fluence.Wpf/Themes/Colors/Theme.Light.xaml",
+        "Fluence.Wpf/Themes/Generic.xaml",
+        "Fluence.Wpf/Themes/Typography/Typography.xaml"
+      ],
+      "checkedVisualInputSha256": "a05275b681d5bc5d309da4cb608b632b5db1c06e1e6a1545d5efb33cd0e88d0b",
+      "pngSha256": "5385024ae17b6358312c32aa65aa03e9228b89be9d0656f2eb06ed3f35d74b7f",
+      "decodedPixelSha256": "ad191fe87a59c02574482f3dea71f84491f3e16f4e8f2fc67109dd1f54e56b21",
+      "decision": "new-capture"
     },
     {
       "path": "docs/screenshots/gallery-buttons-dark.png",
@@ -6167,258 +7695,6 @@
       "pngSha256": "625206b84cb6cac93ddf442e6a22ccaa50de232b73faabb1992e9962a7ee0ad9",
       "decodedPixelSha256": "8e54861adcf991b4c48cd74d8137b352f920f9e14f5d1bcf37d08c79afa4ae81",
       "decision": "material-change"
-    },
-    {
-      "path": "docs/screenshots/gallery/accessibility-sample-01-dark.png",
-      "kind": "capture",
-      "sha256": "3c084e8b92d8a9c96b010acd641f2c2657bcdfac5c8dfed112495d7c377adbac",
-      "provenance": "Side-by-side review retained the published state. Differences are attributable to capture accent, framing, shadows or animation timing.",
-      "theme": "dark",
-      "state": "default",
-      "mode": "WpfRender",
-      "inputs": [
-        "Fluence.Wpf.Demo/MainWindow.xaml",
-        "Fluence.Wpf.Demo/Pages/GalleryAccessibilityPage.xaml",
-        "Fluence.Wpf.Demo/Resources/DemoSharedStyles.xaml",
-        "Fluence.Wpf/Themes/Colors/Theme.Dark.xaml",
-        "Fluence.Wpf/Themes/Generic.xaml",
-        "Fluence.Wpf/Themes/Typography/Typography.xaml"
-      ],
-      "checkedVisualInputSha256": "21980bab9529da9abb672103732f6ea4d4f0b6c685f56b14f4c87d625c5de6d8",
-      "pngSha256": "3c084e8b92d8a9c96b010acd641f2c2657bcdfac5c8dfed112495d7c377adbac",
-      "decodedPixelSha256": "251e243f4f3d616967e7f0411269c2ee491d5eed8c3e0e9d1632c99983179851",
-      "decision": "visually-unchanged"
-    },
-    {
-      "path": "docs/screenshots/gallery/accessibility-sample-01-light.png",
-      "kind": "capture",
-      "sha256": "bb485e6a2763975c89388b7016fd5446b90c32a8cd75215cf482f0a99b61e14d",
-      "provenance": "Side-by-side review retained the published state. Differences are attributable to capture accent, framing, shadows or animation timing.",
-      "theme": "light",
-      "state": "default",
-      "mode": "WpfRender",
-      "inputs": [
-        "Fluence.Wpf.Demo/MainWindow.xaml",
-        "Fluence.Wpf.Demo/Pages/GalleryAccessibilityPage.xaml",
-        "Fluence.Wpf.Demo/Resources/DemoSharedStyles.xaml",
-        "Fluence.Wpf/Themes/Colors/Theme.Light.xaml",
-        "Fluence.Wpf/Themes/Generic.xaml",
-        "Fluence.Wpf/Themes/Typography/Typography.xaml"
-      ],
-      "checkedVisualInputSha256": "1717488eb47201a18663c6373b3d6f593fc509e1e48f3df2faeaa9309f355420",
-      "pngSha256": "bb485e6a2763975c89388b7016fd5446b90c32a8cd75215cf482f0a99b61e14d",
-      "decodedPixelSha256": "8ec8b7c3d78145d481a12cea814840f89e9e337bfc5bfbd9af23cdf43bde5a00",
-      "decision": "visually-unchanged"
-    },
-    {
-      "path": "docs/screenshots/gallery/accessibility-sample-02-dark.png",
-      "kind": "capture",
-      "sha256": "f9ec10bc49b6cad2b78181c8659073d0f8b288ca9d640a66c0d9e828bbcaa22f",
-      "provenance": "Side-by-side review retained the published state. Differences are attributable to capture accent, framing, shadows or animation timing.",
-      "theme": "dark",
-      "state": "default",
-      "mode": "WpfRender",
-      "inputs": [
-        "Fluence.Wpf.Demo/MainWindow.xaml",
-        "Fluence.Wpf.Demo/Pages/GalleryAccessibilityPage.xaml",
-        "Fluence.Wpf.Demo/Resources/DemoSharedStyles.xaml",
-        "Fluence.Wpf/Themes/Colors/Theme.Dark.xaml",
-        "Fluence.Wpf/Themes/Generic.xaml",
-        "Fluence.Wpf/Themes/Typography/Typography.xaml"
-      ],
-      "checkedVisualInputSha256": "21980bab9529da9abb672103732f6ea4d4f0b6c685f56b14f4c87d625c5de6d8",
-      "pngSha256": "f9ec10bc49b6cad2b78181c8659073d0f8b288ca9d640a66c0d9e828bbcaa22f",
-      "decodedPixelSha256": "1a049a595e6cf7e16195abb25cf4117a41f80a665073f0dfbab2b260a34facdb",
-      "decision": "visually-unchanged"
-    },
-    {
-      "path": "docs/screenshots/gallery/accessibility-sample-02-light.png",
-      "kind": "capture",
-      "sha256": "42842ec25520d7f0bf8e7dc4368cb6f9dada05960301cc8e898a36253c8be810",
-      "provenance": "Side-by-side review retained the published state. Differences are attributable to capture accent, framing, shadows or animation timing.",
-      "theme": "light",
-      "state": "default",
-      "mode": "WpfRender",
-      "inputs": [
-        "Fluence.Wpf.Demo/MainWindow.xaml",
-        "Fluence.Wpf.Demo/Pages/GalleryAccessibilityPage.xaml",
-        "Fluence.Wpf.Demo/Resources/DemoSharedStyles.xaml",
-        "Fluence.Wpf/Themes/Colors/Theme.Light.xaml",
-        "Fluence.Wpf/Themes/Generic.xaml",
-        "Fluence.Wpf/Themes/Typography/Typography.xaml"
-      ],
-      "checkedVisualInputSha256": "1717488eb47201a18663c6373b3d6f593fc509e1e48f3df2faeaa9309f355420",
-      "pngSha256": "42842ec25520d7f0bf8e7dc4368cb6f9dada05960301cc8e898a36253c8be810",
-      "decodedPixelSha256": "1a02174ac43a51a200d3ac70063f63ad174a7b51422a7d686b456da310182826",
-      "decision": "visually-unchanged"
-    },
-    {
-      "path": "docs/screenshots/gallery/accessibility-sample-03-dark.png",
-      "kind": "capture",
-      "sha256": "60ced6b16687a18fa9c6be79a125d58218a98cf9569e05262831248129747502",
-      "provenance": "decoded-pixel-identical",
-      "theme": "dark",
-      "state": "default",
-      "mode": "WpfRender",
-      "inputs": [
-        "Fluence.Wpf.Demo/MainWindow.xaml",
-        "Fluence.Wpf.Demo/Pages/GalleryAccessibilityPage.xaml",
-        "Fluence.Wpf.Demo/Resources/DemoSharedStyles.xaml",
-        "Fluence.Wpf/Themes/Colors/Theme.Dark.xaml",
-        "Fluence.Wpf/Themes/Generic.xaml",
-        "Fluence.Wpf/Themes/Typography/Typography.xaml"
-      ],
-      "checkedVisualInputSha256": "21980bab9529da9abb672103732f6ea4d4f0b6c685f56b14f4c87d625c5de6d8",
-      "pngSha256": "60ced6b16687a18fa9c6be79a125d58218a98cf9569e05262831248129747502",
-      "decodedPixelSha256": "51a9d6f02698b1c3362660946305015e437487972501938972d9f866d44bc802",
-      "decision": "visually-unchanged"
-    },
-    {
-      "path": "docs/screenshots/gallery/accessibility-sample-03-light.png",
-      "kind": "capture",
-      "sha256": "09c141a9439b014d4e89892a44530a9c177d204a5e5b2d625e95a13f5ef3e7ea",
-      "provenance": "decoded-pixel-identical",
-      "theme": "light",
-      "state": "default",
-      "mode": "WpfRender",
-      "inputs": [
-        "Fluence.Wpf.Demo/MainWindow.xaml",
-        "Fluence.Wpf.Demo/Pages/GalleryAccessibilityPage.xaml",
-        "Fluence.Wpf.Demo/Resources/DemoSharedStyles.xaml",
-        "Fluence.Wpf/Themes/Colors/Theme.Light.xaml",
-        "Fluence.Wpf/Themes/Generic.xaml",
-        "Fluence.Wpf/Themes/Typography/Typography.xaml"
-      ],
-      "checkedVisualInputSha256": "1717488eb47201a18663c6373b3d6f593fc509e1e48f3df2faeaa9309f355420",
-      "pngSha256": "09c141a9439b014d4e89892a44530a9c177d204a5e5b2d625e95a13f5ef3e7ea",
-      "decodedPixelSha256": "6615378403e6c5413db868007df3aeab521cf2db51c2d7ff12fb95f45c3f2b1d",
-      "decision": "visually-unchanged"
-    },
-    {
-      "path": "docs/screenshots/gallery/accessibility-sample-04-dark.png",
-      "kind": "capture",
-      "sha256": "705b11380609222fff49a26cc11b98df4e2c2ca5cd624d9f83a6d63eb136926f",
-      "provenance": "decoded-pixel-identical",
-      "theme": "dark",
-      "state": "default",
-      "mode": "WpfRender",
-      "inputs": [
-        "Fluence.Wpf.Demo/MainWindow.xaml",
-        "Fluence.Wpf.Demo/Pages/GalleryAccessibilityPage.xaml",
-        "Fluence.Wpf.Demo/Resources/DemoSharedStyles.xaml",
-        "Fluence.Wpf/Themes/Colors/Theme.Dark.xaml",
-        "Fluence.Wpf/Themes/Generic.xaml",
-        "Fluence.Wpf/Themes/Typography/Typography.xaml"
-      ],
-      "checkedVisualInputSha256": "21980bab9529da9abb672103732f6ea4d4f0b6c685f56b14f4c87d625c5de6d8",
-      "pngSha256": "705b11380609222fff49a26cc11b98df4e2c2ca5cd624d9f83a6d63eb136926f",
-      "decodedPixelSha256": "e5412eec10c374b6cf098e9acf0e50b9ca65a9fb333cf00dc4607ccb4ff514c3",
-      "decision": "visually-unchanged"
-    },
-    {
-      "path": "docs/screenshots/gallery/accessibility-sample-04-light.png",
-      "kind": "capture",
-      "sha256": "abf6657dad68069edcd3a085635606ef2e055fcf9cd719f1bfad797752a25430",
-      "provenance": "decoded-pixel-identical",
-      "theme": "light",
-      "state": "default",
-      "mode": "WpfRender",
-      "inputs": [
-        "Fluence.Wpf.Demo/MainWindow.xaml",
-        "Fluence.Wpf.Demo/Pages/GalleryAccessibilityPage.xaml",
-        "Fluence.Wpf.Demo/Resources/DemoSharedStyles.xaml",
-        "Fluence.Wpf/Themes/Colors/Theme.Light.xaml",
-        "Fluence.Wpf/Themes/Generic.xaml",
-        "Fluence.Wpf/Themes/Typography/Typography.xaml"
-      ],
-      "checkedVisualInputSha256": "1717488eb47201a18663c6373b3d6f593fc509e1e48f3df2faeaa9309f355420",
-      "pngSha256": "abf6657dad68069edcd3a085635606ef2e055fcf9cd719f1bfad797752a25430",
-      "decodedPixelSha256": "b9391df2855e9c41a461fb5a84eaa5f37fc179c7993a95178a68480fcd55e71f",
-      "decision": "visually-unchanged"
-    },
-    {
-      "path": "docs/screenshots/gallery/accessibility-sample-05-dark.png",
-      "kind": "capture",
-      "sha256": "0533c299588a4ef55de5363d9a2359b058bdada966d281efab32889f23981c89",
-      "provenance": "decoded-pixel-identical",
-      "theme": "dark",
-      "state": "default",
-      "mode": "WpfRender",
-      "inputs": [
-        "Fluence.Wpf.Demo/MainWindow.xaml",
-        "Fluence.Wpf.Demo/Pages/GalleryAccessibilityPage.xaml",
-        "Fluence.Wpf.Demo/Resources/DemoSharedStyles.xaml",
-        "Fluence.Wpf/Themes/Colors/Theme.Dark.xaml",
-        "Fluence.Wpf/Themes/Generic.xaml",
-        "Fluence.Wpf/Themes/Typography/Typography.xaml"
-      ],
-      "checkedVisualInputSha256": "21980bab9529da9abb672103732f6ea4d4f0b6c685f56b14f4c87d625c5de6d8",
-      "pngSha256": "0533c299588a4ef55de5363d9a2359b058bdada966d281efab32889f23981c89",
-      "decodedPixelSha256": "a26451b6ecc6b9832668d117f7fc84783e2ab13a5afcd7a75aaf29290488b64c",
-      "decision": "visually-unchanged"
-    },
-    {
-      "path": "docs/screenshots/gallery/accessibility-sample-05-light.png",
-      "kind": "capture",
-      "sha256": "b7cfd7eb45336d66151a5d5fe8e38ec6820cd2cb7a00955816e4fe77d2cdfd8e",
-      "provenance": "decoded-pixel-identical",
-      "theme": "light",
-      "state": "default",
-      "mode": "WpfRender",
-      "inputs": [
-        "Fluence.Wpf.Demo/MainWindow.xaml",
-        "Fluence.Wpf.Demo/Pages/GalleryAccessibilityPage.xaml",
-        "Fluence.Wpf.Demo/Resources/DemoSharedStyles.xaml",
-        "Fluence.Wpf/Themes/Colors/Theme.Light.xaml",
-        "Fluence.Wpf/Themes/Generic.xaml",
-        "Fluence.Wpf/Themes/Typography/Typography.xaml"
-      ],
-      "checkedVisualInputSha256": "1717488eb47201a18663c6373b3d6f593fc509e1e48f3df2faeaa9309f355420",
-      "pngSha256": "b7cfd7eb45336d66151a5d5fe8e38ec6820cd2cb7a00955816e4fe77d2cdfd8e",
-      "decodedPixelSha256": "964639b97e606dc469ba8c797739b2ec1b6db0934d7670d7fd7652eb34b6edf6",
-      "decision": "visually-unchanged"
-    },
-    {
-      "path": "docs/screenshots/gallery/accessibility-sample-06-dark.png",
-      "kind": "capture",
-      "sha256": "d420333d8ba619b63743a3307f8192cf1f7b7f10e86838262646d6dbb3bcaace",
-      "provenance": "decoded-pixel-identical",
-      "theme": "dark",
-      "state": "default",
-      "mode": "WpfRender",
-      "inputs": [
-        "Fluence.Wpf.Demo/MainWindow.xaml",
-        "Fluence.Wpf.Demo/Pages/GalleryAccessibilityPage.xaml",
-        "Fluence.Wpf.Demo/Resources/DemoSharedStyles.xaml",
-        "Fluence.Wpf/Themes/Colors/Theme.Dark.xaml",
-        "Fluence.Wpf/Themes/Generic.xaml",
-        "Fluence.Wpf/Themes/Typography/Typography.xaml"
-      ],
-      "checkedVisualInputSha256": "21980bab9529da9abb672103732f6ea4d4f0b6c685f56b14f4c87d625c5de6d8",
-      "pngSha256": "d420333d8ba619b63743a3307f8192cf1f7b7f10e86838262646d6dbb3bcaace",
-      "decodedPixelSha256": "bc057b707ac38e321a031bb6d202e1183c776858e0915460b2fa9515c3a23611",
-      "decision": "visually-unchanged"
-    },
-    {
-      "path": "docs/screenshots/gallery/accessibility-sample-06-light.png",
-      "kind": "capture",
-      "sha256": "ed0fd066eb310b030ee070ac26f66e97f1695eea18787610282d33b03ae43c29",
-      "provenance": "decoded-pixel-identical",
-      "theme": "light",
-      "state": "default",
-      "mode": "WpfRender",
-      "inputs": [
-        "Fluence.Wpf.Demo/MainWindow.xaml",
-        "Fluence.Wpf.Demo/Pages/GalleryAccessibilityPage.xaml",
-        "Fluence.Wpf.Demo/Resources/DemoSharedStyles.xaml",
-        "Fluence.Wpf/Themes/Colors/Theme.Light.xaml",
-        "Fluence.Wpf/Themes/Generic.xaml",
-        "Fluence.Wpf/Themes/Typography/Typography.xaml"
-      ],
-      "checkedVisualInputSha256": "1717488eb47201a18663c6373b3d6f593fc509e1e48f3df2faeaa9309f355420",
-      "pngSha256": "ed0fd066eb310b030ee070ac26f66e97f1695eea18787610282d33b03ae43c29",
-      "decodedPixelSha256": "a647b1c08753af8ff393ea4ba10587a97ab924e779c4da1aa67f3f0787fff01f",
-      "decision": "visually-unchanged"
     },
     {
       "path": "docs/screenshots/gallery/acrylic-dark.png",
@@ -7455,174 +8731,6 @@
       "decision": "material-change"
     },
     {
-      "path": "docs/screenshots/gallery/data-binding-dark.png",
-      "kind": "capture",
-      "sha256": "3ed00ca3abc8240f9e888683033c1b8e958bd852b00a710386aeef8c301d5d54",
-      "provenance": "Side-by-side review verifies the current Gallery shell, documented control state, or PowerShell Tour layout.",
-      "theme": "dark",
-      "state": "default",
-      "mode": "WpfRender",
-      "inputs": [
-        "Fluence.Wpf.Demo/MainWindow.xaml",
-        "Fluence.Wpf.Demo/Pages/GalleryDataBindingPage.xaml",
-        "Fluence.Wpf.Demo/Resources/DemoSharedStyles.xaml",
-        "Fluence.Wpf/Themes/Colors/Theme.Dark.xaml",
-        "Fluence.Wpf/Themes/Generic.xaml",
-        "Fluence.Wpf/Themes/Typography/Typography.xaml"
-      ],
-      "checkedVisualInputSha256": "641c325e08cf24a3deb62713d5d2fb11ade1aa0c203b06aefe2c13bc8ad358c9",
-      "pngSha256": "3ed00ca3abc8240f9e888683033c1b8e958bd852b00a710386aeef8c301d5d54",
-      "decodedPixelSha256": "8c089efdc42bb8d5db69674a0eab28cc61568686d4026f4c8ca9b912cd7b84f8",
-      "decision": "material-change"
-    },
-    {
-      "path": "docs/screenshots/gallery/data-binding-light.png",
-      "kind": "capture",
-      "sha256": "4523b98d540cd10e5bacbd767d42aa1c981f857dfadef1f71982f965335a4316",
-      "provenance": "Side-by-side review verifies the current Gallery shell, documented control state, or PowerShell Tour layout.",
-      "theme": "light",
-      "state": "default",
-      "mode": "WpfRender",
-      "inputs": [
-        "Fluence.Wpf.Demo/MainWindow.xaml",
-        "Fluence.Wpf.Demo/Pages/GalleryDataBindingPage.xaml",
-        "Fluence.Wpf.Demo/Resources/DemoSharedStyles.xaml",
-        "Fluence.Wpf/Themes/Colors/Theme.Light.xaml",
-        "Fluence.Wpf/Themes/Generic.xaml",
-        "Fluence.Wpf/Themes/Typography/Typography.xaml"
-      ],
-      "checkedVisualInputSha256": "6785cb9ad80ed971cab1441b65b8acabdc84f43ac00e6523a791aaea55a74c1e",
-      "pngSha256": "4523b98d540cd10e5bacbd767d42aa1c981f857dfadef1f71982f965335a4316",
-      "decodedPixelSha256": "6c30fa32c562b8fbac545d667afdb153ea49580d4aff0d4e35a8317716dd85c8",
-      "decision": "material-change"
-    },
-    {
-      "path": "docs/screenshots/gallery/data-binding-sample-01-dark.png",
-      "kind": "capture",
-      "sha256": "3acb723ac24dac4b1daf027aca9ac204bbc1111a4c2e7e381d23d58ce712f75b",
-      "provenance": "Side-by-side review retained the published state. Differences are attributable to capture accent, framing, shadows or animation timing.",
-      "theme": "dark",
-      "state": "default",
-      "mode": "WpfRender",
-      "inputs": [
-        "Fluence.Wpf.Demo/MainWindow.xaml",
-        "Fluence.Wpf.Demo/Pages/GalleryDataBindingPage.xaml",
-        "Fluence.Wpf.Demo/Resources/DemoSharedStyles.xaml",
-        "Fluence.Wpf/Themes/Colors/Theme.Dark.xaml",
-        "Fluence.Wpf/Themes/Generic.xaml",
-        "Fluence.Wpf/Themes/Typography/Typography.xaml"
-      ],
-      "checkedVisualInputSha256": "641c325e08cf24a3deb62713d5d2fb11ade1aa0c203b06aefe2c13bc8ad358c9",
-      "pngSha256": "3acb723ac24dac4b1daf027aca9ac204bbc1111a4c2e7e381d23d58ce712f75b",
-      "decodedPixelSha256": "3011893d4fdb88eafbaf1386adee2bfc875097017b7a48d08cc59d99cff10b10",
-      "decision": "visually-unchanged"
-    },
-    {
-      "path": "docs/screenshots/gallery/data-binding-sample-01-light.png",
-      "kind": "capture",
-      "sha256": "8f29b050e8a469b22a49fdcec5400e2cbdda1803bbae1047f4aed6ea52d6f500",
-      "provenance": "Side-by-side review retained the published state. Differences are attributable to capture accent, framing, shadows or animation timing.",
-      "theme": "light",
-      "state": "default",
-      "mode": "WpfRender",
-      "inputs": [
-        "Fluence.Wpf.Demo/MainWindow.xaml",
-        "Fluence.Wpf.Demo/Pages/GalleryDataBindingPage.xaml",
-        "Fluence.Wpf.Demo/Resources/DemoSharedStyles.xaml",
-        "Fluence.Wpf/Themes/Colors/Theme.Light.xaml",
-        "Fluence.Wpf/Themes/Generic.xaml",
-        "Fluence.Wpf/Themes/Typography/Typography.xaml"
-      ],
-      "checkedVisualInputSha256": "6785cb9ad80ed971cab1441b65b8acabdc84f43ac00e6523a791aaea55a74c1e",
-      "pngSha256": "8f29b050e8a469b22a49fdcec5400e2cbdda1803bbae1047f4aed6ea52d6f500",
-      "decodedPixelSha256": "e7515f023f36c62f596724b39b6b61651a9566450562749d0d6e1429acd6b6e5",
-      "decision": "visually-unchanged"
-    },
-    {
-      "path": "docs/screenshots/gallery/data-binding-sample-02-dark.png",
-      "kind": "capture",
-      "sha256": "478070133d8562bfb3db7ffb3c2225ef4e45c738503c36e6636feec8687ba583",
-      "provenance": "Side-by-side review retained the published state. Differences are attributable to capture accent, framing, shadows or animation timing.",
-      "theme": "dark",
-      "state": "default",
-      "mode": "WpfRender",
-      "inputs": [
-        "Fluence.Wpf.Demo/MainWindow.xaml",
-        "Fluence.Wpf.Demo/Pages/GalleryDataBindingPage.xaml",
-        "Fluence.Wpf.Demo/Resources/DemoSharedStyles.xaml",
-        "Fluence.Wpf/Themes/Colors/Theme.Dark.xaml",
-        "Fluence.Wpf/Themes/Generic.xaml",
-        "Fluence.Wpf/Themes/Typography/Typography.xaml"
-      ],
-      "checkedVisualInputSha256": "641c325e08cf24a3deb62713d5d2fb11ade1aa0c203b06aefe2c13bc8ad358c9",
-      "pngSha256": "478070133d8562bfb3db7ffb3c2225ef4e45c738503c36e6636feec8687ba583",
-      "decodedPixelSha256": "a142660c4f7bb97cd8f9b8db34edec26f8f46c44929f17c6c4176b4526ed157c",
-      "decision": "visually-unchanged"
-    },
-    {
-      "path": "docs/screenshots/gallery/data-binding-sample-02-light.png",
-      "kind": "capture",
-      "sha256": "d030e4ab6802e7d8f87024e94a4cdf202a7a9f5ba4120cd999c85edfcff51605",
-      "provenance": "Side-by-side review retained the published state. Differences are attributable to capture accent, framing, shadows or animation timing.",
-      "theme": "light",
-      "state": "default",
-      "mode": "WpfRender",
-      "inputs": [
-        "Fluence.Wpf.Demo/MainWindow.xaml",
-        "Fluence.Wpf.Demo/Pages/GalleryDataBindingPage.xaml",
-        "Fluence.Wpf.Demo/Resources/DemoSharedStyles.xaml",
-        "Fluence.Wpf/Themes/Colors/Theme.Light.xaml",
-        "Fluence.Wpf/Themes/Generic.xaml",
-        "Fluence.Wpf/Themes/Typography/Typography.xaml"
-      ],
-      "checkedVisualInputSha256": "6785cb9ad80ed971cab1441b65b8acabdc84f43ac00e6523a791aaea55a74c1e",
-      "pngSha256": "d030e4ab6802e7d8f87024e94a4cdf202a7a9f5ba4120cd999c85edfcff51605",
-      "decodedPixelSha256": "37c97df3fb302164b48b5177d13d0dd2104d5ec3d823f744ba73aeea9f9f9ebe",
-      "decision": "visually-unchanged"
-    },
-    {
-      "path": "docs/screenshots/gallery/data-binding-sample-03-dark.png",
-      "kind": "capture",
-      "sha256": "24d7dce9a318bb4814e87ddcae3c3bc822d7b76a2ade13ed794265526e21c2db",
-      "provenance": "Side-by-side review retained the published state. Differences are attributable to capture accent, framing, shadows or animation timing.",
-      "theme": "dark",
-      "state": "default",
-      "mode": "WpfRender",
-      "inputs": [
-        "Fluence.Wpf.Demo/MainWindow.xaml",
-        "Fluence.Wpf.Demo/Pages/GalleryDataBindingPage.xaml",
-        "Fluence.Wpf.Demo/Resources/DemoSharedStyles.xaml",
-        "Fluence.Wpf/Themes/Colors/Theme.Dark.xaml",
-        "Fluence.Wpf/Themes/Generic.xaml",
-        "Fluence.Wpf/Themes/Typography/Typography.xaml"
-      ],
-      "checkedVisualInputSha256": "641c325e08cf24a3deb62713d5d2fb11ade1aa0c203b06aefe2c13bc8ad358c9",
-      "pngSha256": "24d7dce9a318bb4814e87ddcae3c3bc822d7b76a2ade13ed794265526e21c2db",
-      "decodedPixelSha256": "7ef5e428576218e8e64dd5f8aa0934d9a4791d83aa051acf94bd7d61945ab3b2",
-      "decision": "visually-unchanged"
-    },
-    {
-      "path": "docs/screenshots/gallery/data-binding-sample-03-light.png",
-      "kind": "capture",
-      "sha256": "3de83fa89eb149a11eb5e21c9a034073a4bc7d442932712406802b7d58ed78b4",
-      "provenance": "Side-by-side review retained the published state. Differences are attributable to capture accent, framing, shadows or animation timing.",
-      "theme": "light",
-      "state": "default",
-      "mode": "WpfRender",
-      "inputs": [
-        "Fluence.Wpf.Demo/MainWindow.xaml",
-        "Fluence.Wpf.Demo/Pages/GalleryDataBindingPage.xaml",
-        "Fluence.Wpf.Demo/Resources/DemoSharedStyles.xaml",
-        "Fluence.Wpf/Themes/Colors/Theme.Light.xaml",
-        "Fluence.Wpf/Themes/Generic.xaml",
-        "Fluence.Wpf/Themes/Typography/Typography.xaml"
-      ],
-      "checkedVisualInputSha256": "6785cb9ad80ed971cab1441b65b8acabdc84f43ac00e6523a791aaea55a74c1e",
-      "pngSha256": "3de83fa89eb149a11eb5e21c9a034073a4bc7d442932712406802b7d58ed78b4",
-      "decodedPixelSha256": "c338093fd73fb5d2b6af540401f1ce15cab4b731c40ea64b51704da64317bb44",
-      "decision": "visually-unchanged"
-    },
-    {
       "path": "docs/screenshots/gallery/data-dark.png",
       "kind": "capture",
       "sha256": "0939992cc75e9a7e8463913507487aff7178436812d58bb62f40b348d519482c",
@@ -8427,54 +9535,6 @@
       "pngSha256": "6e0b012c8083559627ed89a440e6911cce79c7da85bb71858db2f78d8ce2809c",
       "decodedPixelSha256": "e1d027a52f5aae7542e7f62297a5f9e5680dd0fc51ac2c4aaaa6d8b414994592",
       "decision": "material-change"
-    },
-    {
-      "path": "docs/screenshots/gallery/forms-sample-06-dark.png",
-      "kind": "capture",
-      "sha256": "32ab2013d0bb27da6596715bdbd6adb9bb396991cca18fea38893e1895d9fcd4",
-      "provenance": "decoded-pixel-identical",
-      "theme": "dark",
-      "state": "default",
-      "mode": "WpfRender",
-      "inputs": [
-        "Fluence.Wpf.Demo/MainWindow.xaml",
-        "Fluence.Wpf.Demo/Pages/GalleryFormsPage.xaml",
-        "Fluence.Wpf.Demo/Resources/DemoSharedStyles.xaml",
-        "Fluence.Wpf/Themes/Colors/Theme.Dark.xaml",
-        "Fluence.Wpf/Themes/Controls/ColorPicker.xaml",
-        "Fluence.Wpf/Themes/Controls/DatePicker.xaml",
-        "Fluence.Wpf/Themes/Controls/TimePicker.xaml",
-        "Fluence.Wpf/Themes/Generic.xaml",
-        "Fluence.Wpf/Themes/Typography/Typography.xaml"
-      ],
-      "checkedVisualInputSha256": "5d8fc9cc6bea68ccb62c55b7ed009d85e2de717b9fde623181060a82e770fd83",
-      "pngSha256": "32ab2013d0bb27da6596715bdbd6adb9bb396991cca18fea38893e1895d9fcd4",
-      "decodedPixelSha256": "3bfd5ec07138a2ed1e657ee5f58361911d8fe9c5541d71b8ce3f4d8236f3c517",
-      "decision": "visually-unchanged"
-    },
-    {
-      "path": "docs/screenshots/gallery/forms-sample-06-light.png",
-      "kind": "capture",
-      "sha256": "8a447481774e12f3ce9ca54f9bcf0afa36b6bf4003c63e86d1ca6ab66376d9b1",
-      "provenance": "decoded-pixel-identical",
-      "theme": "light",
-      "state": "default",
-      "mode": "WpfRender",
-      "inputs": [
-        "Fluence.Wpf.Demo/MainWindow.xaml",
-        "Fluence.Wpf.Demo/Pages/GalleryFormsPage.xaml",
-        "Fluence.Wpf.Demo/Resources/DemoSharedStyles.xaml",
-        "Fluence.Wpf/Themes/Colors/Theme.Light.xaml",
-        "Fluence.Wpf/Themes/Controls/ColorPicker.xaml",
-        "Fluence.Wpf/Themes/Controls/DatePicker.xaml",
-        "Fluence.Wpf/Themes/Controls/TimePicker.xaml",
-        "Fluence.Wpf/Themes/Generic.xaml",
-        "Fluence.Wpf/Themes/Typography/Typography.xaml"
-      ],
-      "checkedVisualInputSha256": "8bf0515d6d4b77fc2f00be1d3eb1a60a27bede035dec77811121814788e6e4c1",
-      "pngSha256": "8a447481774e12f3ce9ca54f9bcf0afa36b6bf4003c63e86d1ca6ab66376d9b1",
-      "decodedPixelSha256": "261b83a2af6b6d00bab37388b6a5cc817ac24e72baa109e35ec6d8b775defaa5",
-      "decision": "visually-unchanged"
     },
     {
       "path": "docs/screenshots/gallery/home-dark.png",
@@ -11149,48 +12209,6 @@
       "decision": "visually-unchanged"
     },
     {
-      "path": "docs/screenshots/gallery/tabs-sample-03-dark.png",
-      "kind": "capture",
-      "sha256": "2c786689de0bcca52bd35792ce2de6438b31ff0de4df3cdc83267a685b039ac6",
-      "provenance": "Side-by-side review retained the published state. Differences are attributable to capture accent, framing, shadows or animation timing.",
-      "theme": "dark",
-      "state": "default",
-      "mode": "WpfRender",
-      "inputs": [
-        "Fluence.Wpf.Demo/Pages/GalleryTabsPage.xaml",
-        "Fluence.Wpf.Demo/Resources/DemoSharedStyles.xaml",
-        "Fluence.Wpf/Themes/Colors/Theme.Dark.xaml",
-        "Fluence.Wpf/Themes/Controls/TabView.xaml",
-        "Fluence.Wpf/Themes/Generic.xaml",
-        "Fluence.Wpf/Themes/Typography/Typography.xaml"
-      ],
-      "checkedVisualInputSha256": "3b84434a20d6cb8acf7e18e0c25068dea48d52df067330a721f49fcc9db484d7",
-      "pngSha256": "2c786689de0bcca52bd35792ce2de6438b31ff0de4df3cdc83267a685b039ac6",
-      "decodedPixelSha256": "c8a045a15970bc515185ea933697c248dd04b58a6b3ec32df9c5809a4c838658",
-      "decision": "visually-unchanged"
-    },
-    {
-      "path": "docs/screenshots/gallery/tabs-sample-03-light.png",
-      "kind": "capture",
-      "sha256": "618a37be3e6b0f0fa20c4281e2244d7a571d0d45430f7ac5dd8216adfd6d10c2",
-      "provenance": "Side-by-side review retained the published state. Differences are attributable to capture accent, framing, shadows or animation timing.",
-      "theme": "light",
-      "state": "default",
-      "mode": "WpfRender",
-      "inputs": [
-        "Fluence.Wpf.Demo/Pages/GalleryTabsPage.xaml",
-        "Fluence.Wpf.Demo/Resources/DemoSharedStyles.xaml",
-        "Fluence.Wpf/Themes/Colors/Theme.Light.xaml",
-        "Fluence.Wpf/Themes/Controls/TabView.xaml",
-        "Fluence.Wpf/Themes/Generic.xaml",
-        "Fluence.Wpf/Themes/Typography/Typography.xaml"
-      ],
-      "checkedVisualInputSha256": "dc65157de7875d729f1ae225dc48437c955593e3e599c2170737891a0bfe79a6",
-      "pngSha256": "618a37be3e6b0f0fa20c4281e2244d7a571d0d45430f7ac5dd8216adfd6d10c2",
-      "decodedPixelSha256": "5eedac067453bafc532ac9fe5779f941110ebeebbf28c496cec6558c557a2040",
-      "decision": "visually-unchanged"
-    },
-    {
       "path": "docs/screenshots/gallery/trees-dark.png",
       "kind": "capture",
       "sha256": "30fab8cbc9adc3310c1a5cacbb4857b57805e0f92862b5bc5eb046878cf2a89f",
@@ -11535,8 +12553,8 @@
     {
       "path": "docs/screenshots/powershell-acrylic-dark.png",
       "kind": "capture",
-      "sha256": "6f6cf1d8dd1c3ec1f742e22f1780c0385fcd5881cbba038473e7eb0578dbb6c3",
-      "provenance": "Reviewed release candidate capture alongside its paired theme and verified that it shows the requested scene and state.",
+      "sha256": "675b6dca74b5ae58d70964660c703549f07c1abff9ae2e8059b0c2ec7d6f98c5",
+      "provenance": "Reviewed the running 13-category Controls Tour in both themes, including the category rail, active page and footer, rendered from the staged Release library.",
       "theme": "dark",
       "state": "acrylic",
       "mode": "WpfRenderFallback",
@@ -11548,6 +12566,7 @@
         "Fluence.Wpf/AcrylicMaterialRecipe.cs",
         "Fluence.Wpf/ApplicationThemeManager.cs",
         "Fluence.Wpf/Controls/AcrylicElement.cs",
+        "Fluence.Wpf/Controls/ButtonBorderBrushConverter.cs",
         "Fluence.Wpf/Controls/StackPanel.cs",
         "Fluence.Wpf/Helpers/AcrylicBlendEffect.cs",
         "Fluence.Wpf/Helpers/AcrylicEnvironmentMonitor.cs",
@@ -11593,16 +12612,16 @@
         "Fluence.Wpf/Theming/SpecialBrushes.cs",
         "Fluence.Wpf/Theming/ThemeResolver.cs"
       ],
-      "checkedVisualInputSha256": "55ade26264468c868e9ea38d121bb64ddca8d2f55e287b7c164af2aa100846f8",
-      "pngSha256": "6f6cf1d8dd1c3ec1f742e22f1780c0385fcd5881cbba038473e7eb0578dbb6c3",
-      "decodedPixelSha256": "1064449903fa9cfeea53d9784a1028c4a9789a4489214af85c57718fb44fefed",
-      "decision": "new-capture"
+      "checkedVisualInputSha256": "87b04a30196c8673f1cd7ba61383a25b7e49268f92a2e5f43bbe41e68d58c672",
+      "pngSha256": "675b6dca74b5ae58d70964660c703549f07c1abff9ae2e8059b0c2ec7d6f98c5",
+      "decodedPixelSha256": "ef64bcb07e0c6b872bbfa93958b379d0014545ed6ec59ee3684f562c9327f8aa",
+      "decision": "material-change"
     },
     {
       "path": "docs/screenshots/powershell-acrylic-light.png",
       "kind": "capture",
-      "sha256": "02e45e4c9c9b6d5180c02fa7775b532ccc35348b28eea05bdd27ba3b3f04b19f",
-      "provenance": "Reviewed release candidate capture alongside its paired theme and verified that it shows the requested scene and state.",
+      "sha256": "26f5d004f29c039582a43dba61e21e16fbfe3d28143618a84b0a4522796e4b3e",
+      "provenance": "Reviewed the running 13-category Controls Tour in both themes, including the category rail, active page and footer, rendered from the staged Release library.",
       "theme": "light",
       "state": "acrylic",
       "mode": "WpfRenderFallback",
@@ -11614,6 +12633,7 @@
         "Fluence.Wpf/AcrylicMaterialRecipe.cs",
         "Fluence.Wpf/ApplicationThemeManager.cs",
         "Fluence.Wpf/Controls/AcrylicElement.cs",
+        "Fluence.Wpf/Controls/ButtonBorderBrushConverter.cs",
         "Fluence.Wpf/Controls/StackPanel.cs",
         "Fluence.Wpf/Helpers/AcrylicBlendEffect.cs",
         "Fluence.Wpf/Helpers/AcrylicEnvironmentMonitor.cs",
@@ -11659,16 +12679,16 @@
         "Fluence.Wpf/Theming/SpecialBrushes.cs",
         "Fluence.Wpf/Theming/ThemeResolver.cs"
       ],
-      "checkedVisualInputSha256": "56b36d4bdc419ee2727eec497617680c501a0bff605866399881509bab8acee7",
-      "pngSha256": "02e45e4c9c9b6d5180c02fa7775b532ccc35348b28eea05bdd27ba3b3f04b19f",
-      "decodedPixelSha256": "1bb3790aa43d326b40420c90f20f5a35feab03fb9b0a4695b0bcd8fa376ca293",
-      "decision": "new-capture"
+      "checkedVisualInputSha256": "cec8809172406ecbb99aff9b1b72898d4c0037d9b79c0b73863615fef5fdd598",
+      "pngSha256": "26f5d004f29c039582a43dba61e21e16fbfe3d28143618a84b0a4522796e4b3e",
+      "decodedPixelSha256": "0f7fd8d0eb43410f7443f9e7a10c761e0b308d2e1b9bdeb72fa5d9b41fa5e51e",
+      "decision": "material-change"
     },
     {
       "path": "docs/screenshots/powershell-color-dark.png",
       "kind": "capture",
-      "sha256": "6fbfe7e7a3d62f522326bb6048a899b667446cdb6c6cc5e70d3f1f0c1eab7acd",
-      "provenance": "Reviewed release candidate capture alongside its paired theme and verified that it shows the requested scene and state.",
+      "sha256": "c130815d5b053f9ab5739fd8a73a3b0a30ff096c6dc69cc5eaa43f3a979f3860",
+      "provenance": "Reviewed the running 13-category Controls Tour in both themes, including the category rail, active page and footer, rendered from the staged Release library.",
       "theme": "dark",
       "state": "color",
       "mode": "WpfRender",
@@ -11676,6 +12696,7 @@
         "Fluence.Wpf.PowerShell.Module/build/Capture-ControlsTour.ps1",
         "Fluence.Wpf.PowerShell.Module/examples/06-ControlsTour.ps1",
         "Fluence.Wpf.PowerShell.Module/src/Fluence.Wpf.PowerShell/Public/Show-FluenceWindow.ps1",
+        "Fluence.Wpf/Controls/ButtonBorderBrushConverter.cs",
         "Fluence.Wpf/Themes/Colors/Theme.Dark.xaml",
         "Fluence.Wpf/Themes/Controls/Button.xaml",
         "Fluence.Wpf/Themes/Controls/Card.xaml",
@@ -11686,16 +12707,16 @@
         "Fluence.Wpf/Themes/Generic.xaml",
         "Fluence.Wpf/Themes/Typography/Typography.xaml"
       ],
-      "checkedVisualInputSha256": "b0c90ae04c4bc07a2d330cfd2f7d14d9dcb673acc5ccacac5a1d0f2dadf6798e",
-      "pngSha256": "6fbfe7e7a3d62f522326bb6048a899b667446cdb6c6cc5e70d3f1f0c1eab7acd",
-      "decodedPixelSha256": "ea2995e409bf98ffcaf165b3ca05d8944e90ea7ec8ad72b0d9eb4f377e311452",
-      "decision": "new-capture"
+      "checkedVisualInputSha256": "54d37cb8ed170c97ab9d50bcc91c925a2a2297368f5dc2f6b77f51c53bdf0128",
+      "pngSha256": "c130815d5b053f9ab5739fd8a73a3b0a30ff096c6dc69cc5eaa43f3a979f3860",
+      "decodedPixelSha256": "4f121bc73593f84152ba54ed511080ec26d6485e957626b8d6b66f753e0680ad",
+      "decision": "material-change"
     },
     {
       "path": "docs/screenshots/powershell-color-light.png",
       "kind": "capture",
-      "sha256": "c64bc895599203ef5cc16a4aadfd2eb09d5e889c1aaac4713a383148964560d3",
-      "provenance": "Reviewed release candidate capture alongside its paired theme and verified that it shows the requested scene and state.",
+      "sha256": "90d718d9844f15d277b859ca3a5275de0cb80047cc9ac7e15b12a2f27e2c621a",
+      "provenance": "Reviewed the running 13-category Controls Tour in both themes, including the category rail, active page and footer, rendered from the staged Release library.",
       "theme": "light",
       "state": "color",
       "mode": "WpfRender",
@@ -11703,6 +12724,7 @@
         "Fluence.Wpf.PowerShell.Module/build/Capture-ControlsTour.ps1",
         "Fluence.Wpf.PowerShell.Module/examples/06-ControlsTour.ps1",
         "Fluence.Wpf.PowerShell.Module/src/Fluence.Wpf.PowerShell/Public/Show-FluenceWindow.ps1",
+        "Fluence.Wpf/Controls/ButtonBorderBrushConverter.cs",
         "Fluence.Wpf/Themes/Colors/Theme.Light.xaml",
         "Fluence.Wpf/Themes/Controls/Button.xaml",
         "Fluence.Wpf/Themes/Controls/Card.xaml",
@@ -11713,16 +12735,16 @@
         "Fluence.Wpf/Themes/Generic.xaml",
         "Fluence.Wpf/Themes/Typography/Typography.xaml"
       ],
-      "checkedVisualInputSha256": "6d05b8fbe1443d315308059bef70ead57ee0de87c188336c210b5bbc02f68325",
-      "pngSha256": "c64bc895599203ef5cc16a4aadfd2eb09d5e889c1aaac4713a383148964560d3",
-      "decodedPixelSha256": "d8bae4abdf3abc16f62a959e7eef06aa8c18e87f015234220aec6a914660d211",
-      "decision": "new-capture"
+      "checkedVisualInputSha256": "107a19193f73b144a4788476ce47b14b30a4598269de7417d0e4fc8e8362b9e2",
+      "pngSha256": "90d718d9844f15d277b859ca3a5275de0cb80047cc9ac7e15b12a2f27e2c621a",
+      "decodedPixelSha256": "edc608d8b1e426f66fc630451708691d81478e6dc1ab8c1542c287feacf7d892",
+      "decision": "material-change"
     },
     {
       "path": "docs/screenshots/powershell-commands-dark.png",
       "kind": "capture",
-      "sha256": "08b3d26fb022c1c4cb19b3846dbd0b54e2888d1f8ed5d63ebb52be4cb6c65c57",
-      "provenance": "Reviewed release candidate capture alongside its paired theme and verified that it shows the requested scene and state.",
+      "sha256": "a50d48b464afa999a714d45b2fc8bea03efa3136cfd623678e580dce95b910e8",
+      "provenance": "Reviewed the running 13-category Controls Tour in both themes, including the category rail, active page and footer, rendered from the staged Release library.",
       "theme": "dark",
       "state": "commands",
       "mode": "WpfRender",
@@ -11730,6 +12752,7 @@
         "Fluence.Wpf.PowerShell.Module/build/Capture-ControlsTour.ps1",
         "Fluence.Wpf.PowerShell.Module/examples/06-ControlsTour.ps1",
         "Fluence.Wpf.PowerShell.Module/src/Fluence.Wpf.PowerShell/Public/Show-FluenceWindow.ps1",
+        "Fluence.Wpf/Controls/ButtonBorderBrushConverter.cs",
         "Fluence.Wpf/Themes/Colors/Theme.Dark.xaml",
         "Fluence.Wpf/Themes/Controls/Button.xaml",
         "Fluence.Wpf/Themes/Controls/Card.xaml",
@@ -11751,16 +12774,16 @@
         "Fluence.Wpf/Themes/Generic.xaml",
         "Fluence.Wpf/Themes/Typography/Typography.xaml"
       ],
-      "checkedVisualInputSha256": "7b4771c22ec83ed52a9b053c8cc5b953c1500716ccf1f1bb919448a7408f78b6",
-      "pngSha256": "08b3d26fb022c1c4cb19b3846dbd0b54e2888d1f8ed5d63ebb52be4cb6c65c57",
-      "decodedPixelSha256": "dd91b207be184f6d4c4b5c95c20abbd6342380fcd7b739f6c037d479477b40e5",
-      "decision": "new-capture"
+      "checkedVisualInputSha256": "aac601cf902ee3ce1f087b9b0f70b8465351a48caee118bc3127ec726f1c495c",
+      "pngSha256": "a50d48b464afa999a714d45b2fc8bea03efa3136cfd623678e580dce95b910e8",
+      "decodedPixelSha256": "5c1ecab85f164cf25b6de6a50d9d202fe7fc0820de6d7cc6bec5f5200b07ce10",
+      "decision": "material-change"
     },
     {
       "path": "docs/screenshots/powershell-commands-light.png",
       "kind": "capture",
-      "sha256": "076e9e67b5816f384a8a3e6366afc3acc0399d6327537ae18409cd6072f2e605",
-      "provenance": "Reviewed release candidate capture alongside its paired theme and verified that it shows the requested scene and state.",
+      "sha256": "e267209afe5594c249eba1fefc1c563f075b7554dfa1eb9d1e1229ad9fafefb8",
+      "provenance": "Reviewed the running 13-category Controls Tour in both themes, including the category rail, active page and footer, rendered from the staged Release library.",
       "theme": "light",
       "state": "commands",
       "mode": "WpfRender",
@@ -11768,6 +12791,7 @@
         "Fluence.Wpf.PowerShell.Module/build/Capture-ControlsTour.ps1",
         "Fluence.Wpf.PowerShell.Module/examples/06-ControlsTour.ps1",
         "Fluence.Wpf.PowerShell.Module/src/Fluence.Wpf.PowerShell/Public/Show-FluenceWindow.ps1",
+        "Fluence.Wpf/Controls/ButtonBorderBrushConverter.cs",
         "Fluence.Wpf/Themes/Colors/Theme.Light.xaml",
         "Fluence.Wpf/Themes/Controls/Button.xaml",
         "Fluence.Wpf/Themes/Controls/Card.xaml",
@@ -11789,16 +12813,16 @@
         "Fluence.Wpf/Themes/Generic.xaml",
         "Fluence.Wpf/Themes/Typography/Typography.xaml"
       ],
-      "checkedVisualInputSha256": "ec20df6fe7fbf70d507cfb387b340dcbb9e8ecebe7e33f5be63f121170081fd2",
-      "pngSha256": "076e9e67b5816f384a8a3e6366afc3acc0399d6327537ae18409cd6072f2e605",
-      "decodedPixelSha256": "a87c80c66231372b32b8eba28d0b02189e966daf79a606583686aa0ae8a68574",
-      "decision": "new-capture"
+      "checkedVisualInputSha256": "e23f9abbc0031c4c6de1c1c0869a1e3fc1b5a33637433c6f57d8e8f7a6eaaeda",
+      "pngSha256": "e267209afe5594c249eba1fefc1c563f075b7554dfa1eb9d1e1229ad9fafefb8",
+      "decodedPixelSha256": "05b1ac3eed98b27a37561a28ba80659fddd8edaa707442ff5cc1ee2d64d8f12c",
+      "decision": "material-change"
     },
     {
       "path": "docs/screenshots/powershell-dark.png",
       "kind": "capture",
-      "sha256": "98cc0be0f2c04b06b7629bc0cadb048910bd589434e318fbdf98b031089e91aa",
-      "provenance": "Side-by-side review verifies the current Gallery shell, documented control state, or PowerShell Tour layout.",
+      "sha256": "8f75ccc6b5a12e9021771b2584824548d10a9d58048265bf791a72ed351b59dc",
+      "provenance": "Reviewed the running 13-category Controls Tour in both themes, including the category rail, active page and footer, rendered from the staged Release library.",
       "theme": "dark",
       "state": "default",
       "mode": "WpfRender",
@@ -11806,6 +12830,7 @@
         "Fluence.Wpf.PowerShell.Module/build/Capture-ControlsTour.ps1",
         "Fluence.Wpf.PowerShell.Module/examples/06-ControlsTour.ps1",
         "Fluence.Wpf.PowerShell.Module/src/Fluence.Wpf.PowerShell/Public/Show-FluenceWindow.ps1",
+        "Fluence.Wpf/Controls/ButtonBorderBrushConverter.cs",
         "Fluence.Wpf/Themes/Colors/Theme.Dark.xaml",
         "Fluence.Wpf/Themes/Controls/AutoSuggestBox.xaml",
         "Fluence.Wpf/Themes/Controls/Button.xaml",
@@ -11822,16 +12847,16 @@
         "Fluence.Wpf/Themes/Generic.xaml",
         "Fluence.Wpf/Themes/Typography/Typography.xaml"
       ],
-      "checkedVisualInputSha256": "212c98381a560b5ae914486f6da448019ccfcc640f3bef60d2b191bb2ab9e875",
-      "pngSha256": "98cc0be0f2c04b06b7629bc0cadb048910bd589434e318fbdf98b031089e91aa",
-      "decodedPixelSha256": "35521599a0d7f428b72487e08f5e1a4d1dfe1329b8a6674860f96bee7a89262c",
+      "checkedVisualInputSha256": "d7c58ab56a5fb9fa2643d9c1c8b73ec0bacaabdc2d53bdfec652ce47209b122f",
+      "pngSha256": "8f75ccc6b5a12e9021771b2584824548d10a9d58048265bf791a72ed351b59dc",
+      "decodedPixelSha256": "f038569e4cca784683f6b14199c7605a2ffdea568a3e593c1ce8649f2e332096",
       "decision": "material-change"
     },
     {
       "path": "docs/screenshots/powershell-data-dark.png",
       "kind": "capture",
-      "sha256": "0231b73ebc3cbdde5b79a4471a018eee791541ce633a871dfa12ef819a9cdea1",
-      "provenance": "Reviewed release candidate capture alongside its paired theme and verified that it shows the requested scene and state.",
+      "sha256": "a472d9937097395a3d18fa1f6cbcd9411d29156911be5f90960832d7bc59e9e3",
+      "provenance": "Reviewed the running 13-category Controls Tour in both themes, including the category rail, active page and footer, rendered from the staged Release library.",
       "theme": "dark",
       "state": "data",
       "mode": "WpfRender",
@@ -11839,6 +12864,7 @@
         "Fluence.Wpf.PowerShell.Module/build/Capture-ControlsTour.ps1",
         "Fluence.Wpf.PowerShell.Module/examples/06-ControlsTour.ps1",
         "Fluence.Wpf.PowerShell.Module/src/Fluence.Wpf.PowerShell/Public/Show-FluenceWindow.ps1",
+        "Fluence.Wpf/Controls/ButtonBorderBrushConverter.cs",
         "Fluence.Wpf/Themes/Colors/Theme.Dark.xaml",
         "Fluence.Wpf/Themes/Controls/BreadcrumbBar.xaml",
         "Fluence.Wpf/Themes/Controls/Button.xaml",
@@ -11854,16 +12880,16 @@
         "Fluence.Wpf/Themes/Generic.xaml",
         "Fluence.Wpf/Themes/Typography/Typography.xaml"
       ],
-      "checkedVisualInputSha256": "1dd9ff84b03f4e1953801dd7cb81b06f9af2c389d0104ace471dd3e7dd3ac795",
-      "pngSha256": "0231b73ebc3cbdde5b79a4471a018eee791541ce633a871dfa12ef819a9cdea1",
-      "decodedPixelSha256": "91f4be7b901f49c69598c557ffef690ceeae57cbf162c03a47dd636cb537dd10",
-      "decision": "new-capture"
+      "checkedVisualInputSha256": "a1d5e1dfd97e2832d86e97afcba20cf22e17ad04fd8a0849eae617cc159d38b7",
+      "pngSha256": "a472d9937097395a3d18fa1f6cbcd9411d29156911be5f90960832d7bc59e9e3",
+      "decodedPixelSha256": "9bde3ff327b077f5c92668ac8d2d34cbade4e17a60a75c3b79554a9a4a075d9c",
+      "decision": "material-change"
     },
     {
       "path": "docs/screenshots/powershell-data-light.png",
       "kind": "capture",
-      "sha256": "cf500d03eb0b36828c0fab18a4afee798c8b288b1a2d511bcf810d39fa7ce31a",
-      "provenance": "Reviewed release candidate capture alongside its paired theme and verified that it shows the requested scene and state.",
+      "sha256": "7a01e1be9f2e897250a2f8e64f29379961936f5e66ff95448df8b71b50fb132d",
+      "provenance": "Reviewed the running 13-category Controls Tour in both themes, including the category rail, active page and footer, rendered from the staged Release library.",
       "theme": "light",
       "state": "data",
       "mode": "WpfRender",
@@ -11871,6 +12897,7 @@
         "Fluence.Wpf.PowerShell.Module/build/Capture-ControlsTour.ps1",
         "Fluence.Wpf.PowerShell.Module/examples/06-ControlsTour.ps1",
         "Fluence.Wpf.PowerShell.Module/src/Fluence.Wpf.PowerShell/Public/Show-FluenceWindow.ps1",
+        "Fluence.Wpf/Controls/ButtonBorderBrushConverter.cs",
         "Fluence.Wpf/Themes/Colors/Theme.Light.xaml",
         "Fluence.Wpf/Themes/Controls/BreadcrumbBar.xaml",
         "Fluence.Wpf/Themes/Controls/Button.xaml",
@@ -11886,16 +12913,122 @@
         "Fluence.Wpf/Themes/Generic.xaml",
         "Fluence.Wpf/Themes/Typography/Typography.xaml"
       ],
-      "checkedVisualInputSha256": "9974c1a6efc65fdceef2870416ff32e8ee80a27faa6f2fd1b5eb257625bfec97",
-      "pngSha256": "cf500d03eb0b36828c0fab18a4afee798c8b288b1a2d511bcf810d39fa7ce31a",
-      "decodedPixelSha256": "555b4c6772ca746231a9c279c4a2437dc49e44092e1291f11467c6d88bb32ce9",
+      "checkedVisualInputSha256": "d5ece5fdf600ed0fab1cc9a3c16c04f43c33b19a4e8a6f58c44775e7cde27e2b",
+      "pngSha256": "7a01e1be9f2e897250a2f8e64f29379961936f5e66ff95448df8b71b50fb132d",
+      "decodedPixelSha256": "213665cdf03e38c69e4a09e7777c08c5d7b112d90b7b1c9d2176bd852fa6dfa5",
+      "decision": "material-change"
+    },
+    {
+      "path": "docs/screenshots/powershell-editing-dark.png",
+      "kind": "capture",
+      "sha256": "ad5f082550696071f190fbd83302cbc2f46306a3dfd731a2ce5127fc093823d4",
+      "provenance": "Reviewed the running 13-category Controls Tour in both themes, including the category rail, active page and footer, rendered from the staged Release library.",
+      "theme": "dark",
+      "state": "editing",
+      "mode": "WpfRender",
+      "inputs": [
+        "Fluence.Wpf.PowerShell.Module/build/Capture-ControlsTour.ps1",
+        "Fluence.Wpf.PowerShell.Module/examples/06-ControlsTour.ps1",
+        "Fluence.Wpf.PowerShell.Module/src/Fluence.Wpf.PowerShell/Public/Show-FluenceWindow.ps1",
+        "Fluence.Wpf.Tests/Tools/GalleryScreenshotHarness.cs",
+        "Fluence.Wpf/Controls/AnimatedIcon.cs",
+        "Fluence.Wpf/Controls/AutoSuggestBox.cs",
+        "Fluence.Wpf/Controls/IconSourceElement.cs",
+        "Fluence.Wpf/Controls/ImageCropper.cs",
+        "Fluence.Wpf/Controls/ListViewExtensions.cs",
+        "Fluence.Wpf/Controls/MetadataControl.cs",
+        "Fluence.Wpf/Controls/MetadataItem.cs",
+        "Fluence.Wpf/Controls/RichTextEditor.cs",
+        "Fluence.Wpf/Controls/TabView.Reorder.cs",
+        "Fluence.Wpf/Controls/TabView.cs",
+        "Fluence.Wpf/Controls/TextBoxExtensions.cs",
+        "Fluence.Wpf/Controls/TokenizingTextBox.cs",
+        "Fluence.Wpf/Converters/BooleanToVisibilityConverter.cs",
+        "Fluence.Wpf/Converters/ThresholdToVisibilityConverter.cs",
+        "Fluence.Wpf/Helpers/ColorContrast.cs",
+        "Fluence.Wpf/Helpers/DispatcherDebouncer.cs",
+        "Fluence.Wpf/Icons/AnimatedIconSource.cs",
+        "Fluence.Wpf/Icons/AnimatedIconTransition.cs",
+        "Fluence.Wpf/Icons/BitmapIconSource.cs",
+        "Fluence.Wpf/Icons/IconSource.cs",
+        "Fluence.Wpf/Icons/ImageIconSource.cs",
+        "Fluence.Wpf/Icons/PathIconSource.cs",
+        "Fluence.Wpf/Markup/EnumValuesExtension.cs",
+        "Fluence.Wpf/Themes/Colors/Theme.Dark.xaml",
+        "Fluence.Wpf/Themes/Controls/AnimatedIcon.xaml",
+        "Fluence.Wpf/Themes/Controls/FluenceWindow.xaml",
+        "Fluence.Wpf/Themes/Controls/IconSourceElement.xaml",
+        "Fluence.Wpf/Themes/Controls/ImageCropper.xaml",
+        "Fluence.Wpf/Themes/Controls/MetadataControl.xaml",
+        "Fluence.Wpf/Themes/Controls/PropertySizer.xaml",
+        "Fluence.Wpf/Themes/Controls/RichTextEditor.xaml",
+        "Fluence.Wpf/Themes/Controls/TokenizingTextBox.xaml",
+        "Fluence.Wpf/Themes/Generic.xaml",
+        "Fluence.Wpf/Themes/Typography/Typography.xaml"
+      ],
+      "checkedVisualInputSha256": "2e5fce4ec5a7b5d9d233b22716aa6c364fdaa3b6ecd9b22ee06c472588b76187",
+      "pngSha256": "ad5f082550696071f190fbd83302cbc2f46306a3dfd731a2ce5127fc093823d4",
+      "decodedPixelSha256": "4e33b37560293126315c531c8d7947622bccd7b88bf4cb6e9fff32b567915e6d",
+      "decision": "new-capture"
+    },
+    {
+      "path": "docs/screenshots/powershell-editing-light.png",
+      "kind": "capture",
+      "sha256": "29ab6cc2d55dddfc9103cc867d32cbb0143f093a41fdd09e15677c525f349048",
+      "provenance": "Reviewed the running 13-category Controls Tour in both themes, including the category rail, active page and footer, rendered from the staged Release library.",
+      "theme": "light",
+      "state": "editing",
+      "mode": "WpfRender",
+      "inputs": [
+        "Fluence.Wpf.PowerShell.Module/build/Capture-ControlsTour.ps1",
+        "Fluence.Wpf.PowerShell.Module/examples/06-ControlsTour.ps1",
+        "Fluence.Wpf.PowerShell.Module/src/Fluence.Wpf.PowerShell/Public/Show-FluenceWindow.ps1",
+        "Fluence.Wpf.Tests/Tools/GalleryScreenshotHarness.cs",
+        "Fluence.Wpf/Controls/AnimatedIcon.cs",
+        "Fluence.Wpf/Controls/AutoSuggestBox.cs",
+        "Fluence.Wpf/Controls/IconSourceElement.cs",
+        "Fluence.Wpf/Controls/ImageCropper.cs",
+        "Fluence.Wpf/Controls/ListViewExtensions.cs",
+        "Fluence.Wpf/Controls/MetadataControl.cs",
+        "Fluence.Wpf/Controls/MetadataItem.cs",
+        "Fluence.Wpf/Controls/RichTextEditor.cs",
+        "Fluence.Wpf/Controls/TabView.Reorder.cs",
+        "Fluence.Wpf/Controls/TabView.cs",
+        "Fluence.Wpf/Controls/TextBoxExtensions.cs",
+        "Fluence.Wpf/Controls/TokenizingTextBox.cs",
+        "Fluence.Wpf/Converters/BooleanToVisibilityConverter.cs",
+        "Fluence.Wpf/Converters/ThresholdToVisibilityConverter.cs",
+        "Fluence.Wpf/Helpers/ColorContrast.cs",
+        "Fluence.Wpf/Helpers/DispatcherDebouncer.cs",
+        "Fluence.Wpf/Icons/AnimatedIconSource.cs",
+        "Fluence.Wpf/Icons/AnimatedIconTransition.cs",
+        "Fluence.Wpf/Icons/BitmapIconSource.cs",
+        "Fluence.Wpf/Icons/IconSource.cs",
+        "Fluence.Wpf/Icons/ImageIconSource.cs",
+        "Fluence.Wpf/Icons/PathIconSource.cs",
+        "Fluence.Wpf/Markup/EnumValuesExtension.cs",
+        "Fluence.Wpf/Themes/Colors/Theme.Light.xaml",
+        "Fluence.Wpf/Themes/Controls/AnimatedIcon.xaml",
+        "Fluence.Wpf/Themes/Controls/FluenceWindow.xaml",
+        "Fluence.Wpf/Themes/Controls/IconSourceElement.xaml",
+        "Fluence.Wpf/Themes/Controls/ImageCropper.xaml",
+        "Fluence.Wpf/Themes/Controls/MetadataControl.xaml",
+        "Fluence.Wpf/Themes/Controls/PropertySizer.xaml",
+        "Fluence.Wpf/Themes/Controls/RichTextEditor.xaml",
+        "Fluence.Wpf/Themes/Controls/TokenizingTextBox.xaml",
+        "Fluence.Wpf/Themes/Generic.xaml",
+        "Fluence.Wpf/Themes/Typography/Typography.xaml"
+      ],
+      "checkedVisualInputSha256": "0280f450be523c86350f760f73165ef862b7e7970824aa4ab2a15f40ff89a137",
+      "pngSha256": "29ab6cc2d55dddfc9103cc867d32cbb0143f093a41fdd09e15677c525f349048",
+      "decodedPixelSha256": "41c43f349edcb4711c499c4927308d755660466cb1a86c4c1645768892dab042",
       "decision": "new-capture"
     },
     {
       "path": "docs/screenshots/powershell-layout-dark.png",
       "kind": "capture",
-      "sha256": "176bc68d152b2518386d09dbfcb84afd8a9a9bffe99bf915cdfa3460f7af1d43",
-      "provenance": "Reviewed release candidate capture alongside its paired theme and verified that it shows the requested scene and state.",
+      "sha256": "36494de8266eeefb238cf730db7a5a11f058051233d856a9234ded4533d1a494",
+      "provenance": "Reviewed the running 13-category Controls Tour in both themes, including the category rail, active page and footer, rendered from the staged Release library.",
       "theme": "dark",
       "state": "layout",
       "mode": "WpfRender",
@@ -11903,6 +13036,7 @@
         "Fluence.Wpf.PowerShell.Module/build/Capture-ControlsTour.ps1",
         "Fluence.Wpf.PowerShell.Module/examples/06-ControlsTour.ps1",
         "Fluence.Wpf.PowerShell.Module/src/Fluence.Wpf.PowerShell/Public/Show-FluenceWindow.ps1",
+        "Fluence.Wpf/Controls/ButtonBorderBrushConverter.cs",
         "Fluence.Wpf/Themes/Colors/Theme.Dark.xaml",
         "Fluence.Wpf/Themes/Controls/Button.xaml",
         "Fluence.Wpf/Themes/Controls/Card.xaml",
@@ -11916,16 +13050,16 @@
         "Fluence.Wpf/Themes/Generic.xaml",
         "Fluence.Wpf/Themes/Typography/Typography.xaml"
       ],
-      "checkedVisualInputSha256": "0cba386e172f4b6eb858cec59d897925d66c6d1134e53fd982c7086b6a20eff6",
-      "pngSha256": "176bc68d152b2518386d09dbfcb84afd8a9a9bffe99bf915cdfa3460f7af1d43",
-      "decodedPixelSha256": "a13f44dd52db7ccb108615500ca37e16d10f134a9bc2a8c2628f8d48a85f4577",
-      "decision": "new-capture"
+      "checkedVisualInputSha256": "c0761bf06b9c5a5baff739e4d5fe24f84001c7b65ce93b30c54b88293f1ae0ed",
+      "pngSha256": "36494de8266eeefb238cf730db7a5a11f058051233d856a9234ded4533d1a494",
+      "decodedPixelSha256": "a6042ab1ccf6b4224b5b2bc0a9ed4c6d0ad79b34dda0e720996168c2ce64682d",
+      "decision": "material-change"
     },
     {
       "path": "docs/screenshots/powershell-layout-light.png",
       "kind": "capture",
-      "sha256": "f4cebb8a58e3b8f9a4b1831cf302803edac95d5b1bdca35fac5600f3a3bbe310",
-      "provenance": "Reviewed release candidate capture alongside its paired theme and verified that it shows the requested scene and state.",
+      "sha256": "1d40a1dae004a5f3f7c77927706a36438373af94c9e388ded7630ee92692e473",
+      "provenance": "Reviewed the running 13-category Controls Tour in both themes, including the category rail, active page and footer, rendered from the staged Release library.",
       "theme": "light",
       "state": "layout",
       "mode": "WpfRender",
@@ -11933,6 +13067,7 @@
         "Fluence.Wpf.PowerShell.Module/build/Capture-ControlsTour.ps1",
         "Fluence.Wpf.PowerShell.Module/examples/06-ControlsTour.ps1",
         "Fluence.Wpf.PowerShell.Module/src/Fluence.Wpf.PowerShell/Public/Show-FluenceWindow.ps1",
+        "Fluence.Wpf/Controls/ButtonBorderBrushConverter.cs",
         "Fluence.Wpf/Themes/Colors/Theme.Light.xaml",
         "Fluence.Wpf/Themes/Controls/Button.xaml",
         "Fluence.Wpf/Themes/Controls/Card.xaml",
@@ -11946,16 +13081,16 @@
         "Fluence.Wpf/Themes/Generic.xaml",
         "Fluence.Wpf/Themes/Typography/Typography.xaml"
       ],
-      "checkedVisualInputSha256": "3891c856bfa110c163571d164ef39ca91a82e88d8f30fbf333d8bf4f2d25ec8d",
-      "pngSha256": "f4cebb8a58e3b8f9a4b1831cf302803edac95d5b1bdca35fac5600f3a3bbe310",
-      "decodedPixelSha256": "4558aaf44c1cf8ddf89069e58391bb67bdca606007b39d01fe7ab288d9629756",
-      "decision": "new-capture"
+      "checkedVisualInputSha256": "04b4ca79d95f1e161b33161980723c00504df506d480fd99d00581aaf005eb93",
+      "pngSha256": "1d40a1dae004a5f3f7c77927706a36438373af94c9e388ded7630ee92692e473",
+      "decodedPixelSha256": "e3e643d4834f1aa6d7539a630311fdfac6ebfee3288545016320ce40001cf04a",
+      "decision": "material-change"
     },
     {
       "path": "docs/screenshots/powershell-light.png",
       "kind": "capture",
-      "sha256": "517482a62bf395798d33a52b15a3b43ee6be23f65d8575a81f55cb0267d11bc9",
-      "provenance": "Side-by-side review verifies the current Gallery shell, documented control state, or PowerShell Tour layout.",
+      "sha256": "f10856630ef8c0e0551bd3c01426f786fd4743fb7b4ca71c4ec328460b5e2fe4",
+      "provenance": "Reviewed the running 13-category Controls Tour in both themes, including the category rail, active page and footer, rendered from the staged Release library.",
       "theme": "light",
       "state": "default",
       "mode": "WpfRender",
@@ -11963,6 +13098,7 @@
         "Fluence.Wpf.PowerShell.Module/build/Capture-ControlsTour.ps1",
         "Fluence.Wpf.PowerShell.Module/examples/06-ControlsTour.ps1",
         "Fluence.Wpf.PowerShell.Module/src/Fluence.Wpf.PowerShell/Public/Show-FluenceWindow.ps1",
+        "Fluence.Wpf/Controls/ButtonBorderBrushConverter.cs",
         "Fluence.Wpf/Themes/Colors/Theme.Light.xaml",
         "Fluence.Wpf/Themes/Controls/AutoSuggestBox.xaml",
         "Fluence.Wpf/Themes/Controls/Button.xaml",
@@ -11979,16 +13115,16 @@
         "Fluence.Wpf/Themes/Generic.xaml",
         "Fluence.Wpf/Themes/Typography/Typography.xaml"
       ],
-      "checkedVisualInputSha256": "1b3836aab5fee4a0d2e048bdfc7851204fd1542e68da1e217308f9d13d439918",
-      "pngSha256": "517482a62bf395798d33a52b15a3b43ee6be23f65d8575a81f55cb0267d11bc9",
-      "decodedPixelSha256": "c72d7842caa9c37f287647e32e1511ac9bbe5cf46d7d9db6e1a8190f5ed5d890",
+      "checkedVisualInputSha256": "1cfcaaac7a7622636e7b4e56025743bb8131856f1f0c2ce61bed481772c91034",
+      "pngSha256": "f10856630ef8c0e0551bd3c01426f786fd4743fb7b4ca71c4ec328460b5e2fe4",
+      "decodedPixelSha256": "e5e3523cffc05f1981bd8f2e9f58b85e58c3c19011650458c4f58c9abdde44bf",
       "decision": "material-change"
     },
     {
       "path": "docs/screenshots/powershell-navigation-dark.png",
       "kind": "capture",
-      "sha256": "8726573bafc08b4849e31fededdae0ee76c517c0420e583f342d1df63da44593",
-      "provenance": "Reviewed release candidate capture alongside its paired theme and verified that it shows the requested scene and state.",
+      "sha256": "5eae72ff1a40baacce6a8ac11782aab0c3366e3a9f107e31e66c02825096eeb4",
+      "provenance": "Reviewed the running 13-category Controls Tour in both themes, including the category rail, active page and footer, rendered from the staged Release library.",
       "theme": "dark",
       "state": "navigation",
       "mode": "WpfRender",
@@ -11996,6 +13132,7 @@
         "Fluence.Wpf.PowerShell.Module/build/Capture-ControlsTour.ps1",
         "Fluence.Wpf.PowerShell.Module/examples/06-ControlsTour.ps1",
         "Fluence.Wpf.PowerShell.Module/src/Fluence.Wpf.PowerShell/Public/Show-FluenceWindow.ps1",
+        "Fluence.Wpf/Controls/ButtonBorderBrushConverter.cs",
         "Fluence.Wpf/Themes/Colors/Theme.Dark.xaml",
         "Fluence.Wpf/Themes/Controls/Button.xaml",
         "Fluence.Wpf/Themes/Controls/Card.xaml",
@@ -12008,16 +13145,16 @@
         "Fluence.Wpf/Themes/Generic.xaml",
         "Fluence.Wpf/Themes/Typography/Typography.xaml"
       ],
-      "checkedVisualInputSha256": "1b04ea76ad4d2fade0ff2a8180c96944fe8c146aed713e9923482d2049cedf9d",
-      "pngSha256": "8726573bafc08b4849e31fededdae0ee76c517c0420e583f342d1df63da44593",
-      "decodedPixelSha256": "c0dd4878b6803d8fb44a4643edbcd86e7284cd8c2fc67d24aa3c036498bc5f23",
-      "decision": "new-capture"
+      "checkedVisualInputSha256": "1802e57b7e96b1245978ae9d32aeb49d86501532d6fc5002106b081a58bebcec",
+      "pngSha256": "5eae72ff1a40baacce6a8ac11782aab0c3366e3a9f107e31e66c02825096eeb4",
+      "decodedPixelSha256": "c80c258ee3add88c26c935597f906b2ddd8a2c2c80cfd5c609c4591af0fc2c99",
+      "decision": "material-change"
     },
     {
       "path": "docs/screenshots/powershell-navigation-light.png",
       "kind": "capture",
-      "sha256": "c53995dd1eb0cc5062b109d67bbaf89d615d867fa8e5946836a5d98acf007522",
-      "provenance": "Reviewed release candidate capture alongside its paired theme and verified that it shows the requested scene and state.",
+      "sha256": "4277061f799aff78dedf67f577c9d92458a495cbd61858d8e4217e4324a6da5c",
+      "provenance": "Reviewed the running 13-category Controls Tour in both themes, including the category rail, active page and footer, rendered from the staged Release library.",
       "theme": "light",
       "state": "navigation",
       "mode": "WpfRender",
@@ -12025,6 +13162,7 @@
         "Fluence.Wpf.PowerShell.Module/build/Capture-ControlsTour.ps1",
         "Fluence.Wpf.PowerShell.Module/examples/06-ControlsTour.ps1",
         "Fluence.Wpf.PowerShell.Module/src/Fluence.Wpf.PowerShell/Public/Show-FluenceWindow.ps1",
+        "Fluence.Wpf/Controls/ButtonBorderBrushConverter.cs",
         "Fluence.Wpf/Themes/Colors/Theme.Light.xaml",
         "Fluence.Wpf/Themes/Controls/Button.xaml",
         "Fluence.Wpf/Themes/Controls/Card.xaml",
@@ -12037,16 +13175,88 @@
         "Fluence.Wpf/Themes/Generic.xaml",
         "Fluence.Wpf/Themes/Typography/Typography.xaml"
       ],
-      "checkedVisualInputSha256": "cae484440a16b5b0b7ed527d7c48237ce7ca6417ec799b208b1da58894a5d86f",
-      "pngSha256": "c53995dd1eb0cc5062b109d67bbaf89d615d867fa8e5946836a5d98acf007522",
-      "decodedPixelSha256": "86d447e436b631dc348274c04210cffc9246411fb57960fa416257da85907393",
+      "checkedVisualInputSha256": "51d6f5ddc5933d498599f7b94d6081942c9e774e722e33c48a469b81e979c938",
+      "pngSha256": "4277061f799aff78dedf67f577c9d92458a495cbd61858d8e4217e4324a6da5c",
+      "decodedPixelSha256": "1c068bb410a31ee3007822bb8d93e14e0372586629e2021ea1e8ab36f3e92ee7",
+      "decision": "material-change"
+    },
+    {
+      "path": "docs/screenshots/powershell-panels-dark.png",
+      "kind": "capture",
+      "sha256": "c56ae95becacb37d726994e8303b7b564c507c5cb551a71de905c88966ae2702",
+      "provenance": "Reviewed the running 13-category Controls Tour in both themes, including the category rail, active page and footer, rendered from the staged Release library.",
+      "theme": "dark",
+      "state": "panels",
+      "mode": "WpfRender",
+      "inputs": [
+        "Fluence.Wpf.PowerShell.Module/build/Capture-ControlsTour.ps1",
+        "Fluence.Wpf.PowerShell.Module/examples/06-ControlsTour.ps1",
+        "Fluence.Wpf.PowerShell.Module/src/Fluence.Wpf.PowerShell/Public/Show-FluenceWindow.ps1",
+        "Fluence.Wpf.Tests/Tools/GalleryScreenshotHarness.cs",
+        "Fluence.Wpf/Controls/ControlSizeTrigger.cs",
+        "Fluence.Wpf/Controls/ListViewExtensions.cs",
+        "Fluence.Wpf/Controls/PropertySizer.cs",
+        "Fluence.Wpf/Controls/RelativePanel.cs",
+        "Fluence.Wpf/Controls/SpacedWrapPanel.cs",
+        "Fluence.Wpf/Controls/StaggeredPanel.cs",
+        "Fluence.Wpf/Controls/TabView.cs",
+        "Fluence.Wpf/Controls/VirtualizingUniformGrid.cs",
+        "Fluence.Wpf/Converters/BooleanToVisibilityConverter.cs",
+        "Fluence.Wpf/Converters/ThresholdToVisibilityConverter.cs",
+        "Fluence.Wpf/Helpers/DispatcherDebouncer.cs",
+        "Fluence.Wpf/Markup/EnumValuesExtension.cs",
+        "Fluence.Wpf/Themes/Colors/Theme.Dark.xaml",
+        "Fluence.Wpf/Themes/Controls/FluenceWindow.xaml",
+        "Fluence.Wpf/Themes/Controls/PropertySizer.xaml",
+        "Fluence.Wpf/Themes/Generic.xaml",
+        "Fluence.Wpf/Themes/Typography/Typography.xaml"
+      ],
+      "checkedVisualInputSha256": "b5ae99f193aa7d4b662241db3fb424f419c4ddc921c35fc853cdfcdf1e504948",
+      "pngSha256": "c56ae95becacb37d726994e8303b7b564c507c5cb551a71de905c88966ae2702",
+      "decodedPixelSha256": "0e1c050ae548cf805fefc42636978d736b9587de639d870d6be282ed5cca1a39",
+      "decision": "new-capture"
+    },
+    {
+      "path": "docs/screenshots/powershell-panels-light.png",
+      "kind": "capture",
+      "sha256": "fb03cdff066ece642f2c6155011b360d500761aeefe1cac74fa4a9730cd17384",
+      "provenance": "Reviewed the running 13-category Controls Tour in both themes, including the category rail, active page and footer, rendered from the staged Release library.",
+      "theme": "light",
+      "state": "panels",
+      "mode": "WpfRender",
+      "inputs": [
+        "Fluence.Wpf.PowerShell.Module/build/Capture-ControlsTour.ps1",
+        "Fluence.Wpf.PowerShell.Module/examples/06-ControlsTour.ps1",
+        "Fluence.Wpf.PowerShell.Module/src/Fluence.Wpf.PowerShell/Public/Show-FluenceWindow.ps1",
+        "Fluence.Wpf.Tests/Tools/GalleryScreenshotHarness.cs",
+        "Fluence.Wpf/Controls/ControlSizeTrigger.cs",
+        "Fluence.Wpf/Controls/ListViewExtensions.cs",
+        "Fluence.Wpf/Controls/PropertySizer.cs",
+        "Fluence.Wpf/Controls/RelativePanel.cs",
+        "Fluence.Wpf/Controls/SpacedWrapPanel.cs",
+        "Fluence.Wpf/Controls/StaggeredPanel.cs",
+        "Fluence.Wpf/Controls/TabView.cs",
+        "Fluence.Wpf/Controls/VirtualizingUniformGrid.cs",
+        "Fluence.Wpf/Converters/BooleanToVisibilityConverter.cs",
+        "Fluence.Wpf/Converters/ThresholdToVisibilityConverter.cs",
+        "Fluence.Wpf/Helpers/DispatcherDebouncer.cs",
+        "Fluence.Wpf/Markup/EnumValuesExtension.cs",
+        "Fluence.Wpf/Themes/Colors/Theme.Light.xaml",
+        "Fluence.Wpf/Themes/Controls/FluenceWindow.xaml",
+        "Fluence.Wpf/Themes/Controls/PropertySizer.xaml",
+        "Fluence.Wpf/Themes/Generic.xaml",
+        "Fluence.Wpf/Themes/Typography/Typography.xaml"
+      ],
+      "checkedVisualInputSha256": "e9c2e505198e1ba5622651de1873fbe52774012963b0fc0434f14204ab4ac8d7",
+      "pngSha256": "fb03cdff066ece642f2c6155011b360d500761aeefe1cac74fa4a9730cd17384",
+      "decodedPixelSha256": "d759c978eae1ccb15a4e36ab77c4e7f73ab4c34d3718e1b5018f305566a131fa",
       "decision": "new-capture"
     },
     {
       "path": "docs/screenshots/powershell-selection-dark.png",
       "kind": "capture",
-      "sha256": "d1e8c6821a04d181e1d5a5b993b768f0f194e70829112f8bd64544ffc4a58fa0",
-      "provenance": "Reviewed release candidate capture alongside its paired theme and verified that it shows the requested scene and state.",
+      "sha256": "aca3b3bd46235674f75f589b2e1b74c746182190ed427dcee99224cd9c724b9c",
+      "provenance": "Reviewed the running 13-category Controls Tour in both themes, including the category rail, active page and footer, rendered from the staged Release library.",
       "theme": "dark",
       "state": "selection",
       "mode": "WpfRender",
@@ -12054,6 +13264,8 @@
         "Fluence.Wpf.PowerShell.Module/build/Capture-ControlsTour.ps1",
         "Fluence.Wpf.PowerShell.Module/examples/06-ControlsTour.ps1",
         "Fluence.Wpf.PowerShell.Module/src/Fluence.Wpf.PowerShell/Public/Show-FluenceWindow.ps1",
+        "Fluence.Wpf/Controls/ButtonBorderBrushConverter.cs",
+        "Fluence.Wpf/Controls/RatingControl.cs",
         "Fluence.Wpf/Themes/Colors/Theme.Dark.xaml",
         "Fluence.Wpf/Themes/Controls/Button.xaml",
         "Fluence.Wpf/Themes/Controls/Card.xaml",
@@ -12072,16 +13284,16 @@
         "Fluence.Wpf/Themes/Generic.xaml",
         "Fluence.Wpf/Themes/Typography/Typography.xaml"
       ],
-      "checkedVisualInputSha256": "5dc28bebcbd0f2c51a439ae1479fc63a66d1b5eec601cdf63604c305aa2e5ef8",
-      "pngSha256": "d1e8c6821a04d181e1d5a5b993b768f0f194e70829112f8bd64544ffc4a58fa0",
-      "decodedPixelSha256": "d2c75b7b06a9d596227877200ac58c6ada088ecd81bda3b5e9ccc2c41d3d9e61",
-      "decision": "new-capture"
+      "checkedVisualInputSha256": "b9eaf8b63d693d7afa47b1d0da52331082dcc049eddca92964be32134a19a534",
+      "pngSha256": "aca3b3bd46235674f75f589b2e1b74c746182190ed427dcee99224cd9c724b9c",
+      "decodedPixelSha256": "968040bdca44d0e24ce1f42e0db5dfdfcec856490db22029f9ccf76167abdcb1",
+      "decision": "material-change"
     },
     {
       "path": "docs/screenshots/powershell-selection-light.png",
       "kind": "capture",
-      "sha256": "ae80152180e8843ac8c99636fb409d1e8c7cfb633a0a1daf4d9634f1d4ea02f8",
-      "provenance": "Reviewed release candidate capture alongside its paired theme and verified that it shows the requested scene and state.",
+      "sha256": "b4f2d27333eee0e590f9d53cdbc4e6f769639bbe206a61c752bf6ec326b9fa14",
+      "provenance": "Reviewed the running 13-category Controls Tour in both themes, including the category rail, active page and footer, rendered from the staged Release library.",
       "theme": "light",
       "state": "selection",
       "mode": "WpfRender",
@@ -12089,6 +13301,8 @@
         "Fluence.Wpf.PowerShell.Module/build/Capture-ControlsTour.ps1",
         "Fluence.Wpf.PowerShell.Module/examples/06-ControlsTour.ps1",
         "Fluence.Wpf.PowerShell.Module/src/Fluence.Wpf.PowerShell/Public/Show-FluenceWindow.ps1",
+        "Fluence.Wpf/Controls/ButtonBorderBrushConverter.cs",
+        "Fluence.Wpf/Controls/RatingControl.cs",
         "Fluence.Wpf/Themes/Colors/Theme.Light.xaml",
         "Fluence.Wpf/Themes/Controls/Button.xaml",
         "Fluence.Wpf/Themes/Controls/Card.xaml",
@@ -12107,16 +13321,16 @@
         "Fluence.Wpf/Themes/Generic.xaml",
         "Fluence.Wpf/Themes/Typography/Typography.xaml"
       ],
-      "checkedVisualInputSha256": "1cd417e0bdaa4f2a3cf95735f3a5b23faefe4269725f44d4b949786a30e28305",
-      "pngSha256": "ae80152180e8843ac8c99636fb409d1e8c7cfb633a0a1daf4d9634f1d4ea02f8",
-      "decodedPixelSha256": "084667e5976cb44632495fe73ebfdc7aa61b81b89943d94912f9cff13f30015d",
-      "decision": "new-capture"
+      "checkedVisualInputSha256": "cb72ca1dd4f08004197601f26d68e7d8ef37af951a47fac7def350a590cd49c5",
+      "pngSha256": "b4f2d27333eee0e590f9d53cdbc4e6f769639bbe206a61c752bf6ec326b9fa14",
+      "decodedPixelSha256": "f4ce58f80c47962a8f81e7378e733f1bdfbef926535bc26ec9efc74904ac00c1",
+      "decision": "material-change"
     },
     {
       "path": "docs/screenshots/powershell-status-dark.png",
       "kind": "capture",
-      "sha256": "8ee7e1df5781a6cba7f32d0412aea969e74e891c41a8f4af6dfc037e90676660",
-      "provenance": "Reviewed release candidate capture alongside its paired theme and verified that it shows the requested scene and state.",
+      "sha256": "2a929afbfef92ca8618d96725baa975ac605a740bde672ab24a1f1c34aafab79",
+      "provenance": "Reviewed the running 13-category Controls Tour in both themes, including the category rail, active page and footer, rendered from the staged Release library.",
       "theme": "dark",
       "state": "status",
       "mode": "WpfRender",
@@ -12124,6 +13338,7 @@
         "Fluence.Wpf.PowerShell.Module/build/Capture-ControlsTour.ps1",
         "Fluence.Wpf.PowerShell.Module/examples/06-ControlsTour.ps1",
         "Fluence.Wpf.PowerShell.Module/src/Fluence.Wpf.PowerShell/Public/Show-FluenceWindow.ps1",
+        "Fluence.Wpf/Controls/ButtonBorderBrushConverter.cs",
         "Fluence.Wpf/Themes/Colors/Theme.Dark.xaml",
         "Fluence.Wpf/Themes/Controls/Button.xaml",
         "Fluence.Wpf/Themes/Controls/Card.xaml",
@@ -12138,16 +13353,16 @@
         "Fluence.Wpf/Themes/Generic.xaml",
         "Fluence.Wpf/Themes/Typography/Typography.xaml"
       ],
-      "checkedVisualInputSha256": "00b0687c885748c074c1ec81e26471379833e5bc46a08ff3ca776cc798417595",
-      "pngSha256": "8ee7e1df5781a6cba7f32d0412aea969e74e891c41a8f4af6dfc037e90676660",
-      "decodedPixelSha256": "082c66eac0d3c786f80fbbd0ce7afbf6a3375cac155495a5b83eaad855c6a5ff",
-      "decision": "new-capture"
+      "checkedVisualInputSha256": "63e71058894db69c53f55c6bbd08ff68e109d0975fa44ee5bc97645aee328209",
+      "pngSha256": "2a929afbfef92ca8618d96725baa975ac605a740bde672ab24a1f1c34aafab79",
+      "decodedPixelSha256": "bee064421e139adff40c5f4afd519ea69b47c2f5e83e707d52c233db0f338be6",
+      "decision": "material-change"
     },
     {
       "path": "docs/screenshots/powershell-status-light.png",
       "kind": "capture",
-      "sha256": "384136a651ad148e0b23af12df0369418fea1ac2cf34f2b232feaefb778c97a4",
-      "provenance": "Reviewed release candidate capture alongside its paired theme and verified that it shows the requested scene and state.",
+      "sha256": "5be32f0fe9bbaf8c5062b8853823af3957a42b1c6577f21fd8b3891ffdc92fdd",
+      "provenance": "Reviewed the running 13-category Controls Tour in both themes, including the category rail, active page and footer, rendered from the staged Release library.",
       "theme": "light",
       "state": "status",
       "mode": "WpfRender",
@@ -12155,6 +13370,7 @@
         "Fluence.Wpf.PowerShell.Module/build/Capture-ControlsTour.ps1",
         "Fluence.Wpf.PowerShell.Module/examples/06-ControlsTour.ps1",
         "Fluence.Wpf.PowerShell.Module/src/Fluence.Wpf.PowerShell/Public/Show-FluenceWindow.ps1",
+        "Fluence.Wpf/Controls/ButtonBorderBrushConverter.cs",
         "Fluence.Wpf/Themes/Colors/Theme.Light.xaml",
         "Fluence.Wpf/Themes/Controls/Button.xaml",
         "Fluence.Wpf/Themes/Controls/Card.xaml",
@@ -12169,16 +13385,16 @@
         "Fluence.Wpf/Themes/Generic.xaml",
         "Fluence.Wpf/Themes/Typography/Typography.xaml"
       ],
-      "checkedVisualInputSha256": "de2736335f0df817b36de1d44bded9675d7a01884edf9b6be2d3a0a183d5aa55",
-      "pngSha256": "384136a651ad148e0b23af12df0369418fea1ac2cf34f2b232feaefb778c97a4",
-      "decodedPixelSha256": "09150c8435ad226f64221c5a8ebaa3bb7511e5f247a74366d3cc91eb90b246ed",
-      "decision": "new-capture"
+      "checkedVisualInputSha256": "cd1b71226158fada3913b5086dcbaec9559e9b0d1050904f8cfc788b5d545cca",
+      "pngSha256": "5be32f0fe9bbaf8c5062b8853823af3957a42b1c6577f21fd8b3891ffdc92fdd",
+      "decodedPixelSha256": "32e031af27faa0c0ec13c42c5c9e1fb7b4f2b029b2032a65556fd0870a07763c",
+      "decision": "material-change"
     },
     {
       "path": "docs/screenshots/powershell-surfaces-dark.png",
       "kind": "capture",
-      "sha256": "65809bc2995bb95ca8b1b0d25674dadcde5749033f70c73c17eb9b7549b8bcc2",
-      "provenance": "Reviewed release candidate capture alongside its paired theme and verified that it shows the requested scene and state.",
+      "sha256": "62e516b9788c47a557e1567fdcf3c381c9b089259186ddbc9fa1f14b739a452a",
+      "provenance": "Reviewed the running 13-category Controls Tour in both themes, including the category rail, active page and footer, rendered from the staged Release library.",
       "theme": "dark",
       "state": "surfaces",
       "mode": "WpfRender",
@@ -12186,6 +13402,7 @@
         "Fluence.Wpf.PowerShell.Module/build/Capture-ControlsTour.ps1",
         "Fluence.Wpf.PowerShell.Module/examples/06-ControlsTour.ps1",
         "Fluence.Wpf.PowerShell.Module/src/Fluence.Wpf.PowerShell/Public/Show-FluenceWindow.ps1",
+        "Fluence.Wpf/Controls/ButtonBorderBrushConverter.cs",
         "Fluence.Wpf/Themes/Colors/Theme.Dark.xaml",
         "Fluence.Wpf/Themes/Controls/Button.xaml",
         "Fluence.Wpf/Themes/Controls/Card.xaml",
@@ -12200,16 +13417,16 @@
         "Fluence.Wpf/Themes/Generic.xaml",
         "Fluence.Wpf/Themes/Typography/Typography.xaml"
       ],
-      "checkedVisualInputSha256": "a86bebdf7be717b4daa36379350d890bb68fd9ef09b2ae8cb51c5605c37d4d86",
-      "pngSha256": "65809bc2995bb95ca8b1b0d25674dadcde5749033f70c73c17eb9b7549b8bcc2",
-      "decodedPixelSha256": "a4360e6bb5a9077d1344558ec706b55fb1f6ba2d070429b56632d6e5766b0ecc",
-      "decision": "new-capture"
+      "checkedVisualInputSha256": "58f52e5625f0c4bdf633b5f0041d7afff6ef52137a6858f6d143d3f9623bf2dd",
+      "pngSha256": "62e516b9788c47a557e1567fdcf3c381c9b089259186ddbc9fa1f14b739a452a",
+      "decodedPixelSha256": "fdce6f0147aed92fa5c8894e53f1e7333b2ce1505d464aa07d30517b72307bc5",
+      "decision": "material-change"
     },
     {
       "path": "docs/screenshots/powershell-surfaces-light.png",
       "kind": "capture",
-      "sha256": "60d04ca77ad1ed78007a1f39e3bef018f0920ca176451e579ce6cfaf95759a7b",
-      "provenance": "Reviewed release candidate capture alongside its paired theme and verified that it shows the requested scene and state.",
+      "sha256": "29f79832fbbafb65eb691063a94ee50d25c38c86837341dcf4b53521aacf5c77",
+      "provenance": "Reviewed the running 13-category Controls Tour in both themes, including the category rail, active page and footer, rendered from the staged Release library.",
       "theme": "light",
       "state": "surfaces",
       "mode": "WpfRender",
@@ -12217,6 +13434,7 @@
         "Fluence.Wpf.PowerShell.Module/build/Capture-ControlsTour.ps1",
         "Fluence.Wpf.PowerShell.Module/examples/06-ControlsTour.ps1",
         "Fluence.Wpf.PowerShell.Module/src/Fluence.Wpf.PowerShell/Public/Show-FluenceWindow.ps1",
+        "Fluence.Wpf/Controls/ButtonBorderBrushConverter.cs",
         "Fluence.Wpf/Themes/Colors/Theme.Light.xaml",
         "Fluence.Wpf/Themes/Controls/Button.xaml",
         "Fluence.Wpf/Themes/Controls/Card.xaml",
@@ -12231,21 +13449,165 @@
         "Fluence.Wpf/Themes/Generic.xaml",
         "Fluence.Wpf/Themes/Typography/Typography.xaml"
       ],
-      "checkedVisualInputSha256": "49e7b8dcbfe7b7f2447c535990616350bfc58a75670e13ec621402dd8e8b63f5",
-      "pngSha256": "60d04ca77ad1ed78007a1f39e3bef018f0920ca176451e579ce6cfaf95759a7b",
-      "decodedPixelSha256": "5285f21b93f74e945128afa01e5b73761430e046c19b16a65c38e1ad59b66c63",
+      "checkedVisualInputSha256": "b45a1f56183152f9b1195c8e3ead0bd033f4842735e1131733f1130390d13331",
+      "pngSha256": "29f79832fbbafb65eb691063a94ee50d25c38c86837341dcf4b53521aacf5c77",
+      "decodedPixelSha256": "0aeb6ca0504f18338013419a18062152c278f372fd470efc172c664a80014059",
+      "decision": "material-change"
+    },
+    {
+      "path": "docs/screenshots/powershell-workflows-dark.png",
+      "kind": "capture",
+      "sha256": "6988ca6eb4cb6cab6bf660d54c33e61174988a80dc909a4b603bc50631cd704f",
+      "provenance": "Reviewed the running 13-category Controls Tour in both themes, including the category rail, active page and footer, rendered from the staged Release library.",
+      "theme": "dark",
+      "state": "workflows",
+      "mode": "WpfRender",
+      "inputs": [
+        "Fluence.Wpf.PowerShell.Module/build/Capture-ControlsTour.ps1",
+        "Fluence.Wpf.PowerShell.Module/examples/06-ControlsTour.ps1",
+        "Fluence.Wpf.PowerShell.Module/src/Fluence.Wpf.PowerShell/Public/Show-FluenceWindow.ps1",
+        "Fluence.Wpf/Commands/KeyboardAccelerator.cs",
+        "Fluence.Wpf/Commands/KeyboardAccelerators.cs",
+        "Fluence.Wpf/Controls/AppBarToggleButton.cs",
+        "Fluence.Wpf/Controls/ButtonBorderBrushConverter.cs",
+        "Fluence.Wpf/Controls/ColorPickerButton.cs",
+        "Fluence.Wpf/Controls/ColorPickerButtonBrushConverter.cs",
+        "Fluence.Wpf/Controls/CommandBar.cs",
+        "Fluence.Wpf/Controls/CommandBarItem.cs",
+        "Fluence.Wpf/Controls/FlipView.cs",
+        "Fluence.Wpf/Controls/GridSplitterGripDirectionConverter.cs",
+        "Fluence.Wpf/Controls/ItemContainer.cs",
+        "Fluence.Wpf/Controls/NumberBox.cs",
+        "Fluence.Wpf/Controls/RadioButtons.cs",
+        "Fluence.Wpf/Controls/RadioMenuFlyoutItem.cs",
+        "Fluence.Wpf/Controls/RangeSelector.cs",
+        "Fluence.Wpf/Controls/SegmentedSelectorPanel.cs",
+        "Fluence.Wpf/Controls/SelectorBar.cs",
+        "Fluence.Wpf/Controls/SelectorBarItem.cs",
+        "Fluence.Wpf/Controls/SettingsCard.cs",
+        "Fluence.Wpf/Controls/SettingsExpander.cs",
+        "Fluence.Wpf/Controls/Shimmer.cs",
+        "Fluence.Wpf/Controls/SplitView.cs",
+        "Fluence.Wpf/Controls/SwitchCase.cs",
+        "Fluence.Wpf/Controls/SwitchPresenter.cs",
+        "Fluence.Wpf/Helpers/CommandBarOverflowLayout.cs",
+        "Fluence.Wpf/Helpers/NumberBoxExpressionParser.cs",
+        "Fluence.Wpf/Themes/Colors/Theme.Dark.xaml",
+        "Fluence.Wpf/Themes/Controls/AppBarToggleButton.xaml",
+        "Fluence.Wpf/Themes/Controls/Button.xaml",
+        "Fluence.Wpf/Themes/Controls/Calendar.xaml",
+        "Fluence.Wpf/Themes/Controls/CalendarDatePicker.xaml",
+        "Fluence.Wpf/Themes/Controls/Card.xaml",
+        "Fluence.Wpf/Themes/Controls/ColorPickerButton.xaml",
+        "Fluence.Wpf/Themes/Controls/CommandBar.xaml",
+        "Fluence.Wpf/Themes/Controls/CommandBarFlyout.xaml",
+        "Fluence.Wpf/Themes/Controls/ContextMenu.xaml",
+        "Fluence.Wpf/Themes/Controls/FlipView.xaml",
+        "Fluence.Wpf/Themes/Controls/FluenceWindow.xaml",
+        "Fluence.Wpf/Themes/Controls/GridSplitter.xaml",
+        "Fluence.Wpf/Themes/Controls/InfoBar.xaml",
+        "Fluence.Wpf/Themes/Controls/ItemContainer.xaml",
+        "Fluence.Wpf/Themes/Controls/Menu.xaml",
+        "Fluence.Wpf/Themes/Controls/NumberBox.xaml",
+        "Fluence.Wpf/Themes/Controls/RadioButtons.xaml",
+        "Fluence.Wpf/Themes/Controls/RangeSelector.xaml",
+        "Fluence.Wpf/Themes/Controls/SelectorBar.xaml",
+        "Fluence.Wpf/Themes/Controls/Separator.xaml",
+        "Fluence.Wpf/Themes/Controls/SettingsCard.xaml",
+        "Fluence.Wpf/Themes/Controls/SettingsExpander.xaml",
+        "Fluence.Wpf/Themes/Controls/Shimmer.xaml",
+        "Fluence.Wpf/Themes/Controls/SplitView.xaml",
+        "Fluence.Wpf/Themes/Controls/TextBlock.xaml",
+        "Fluence.Wpf/Themes/Generic.xaml",
+        "Fluence.Wpf/Themes/Typography/Typography.xaml"
+      ],
+      "checkedVisualInputSha256": "af1041689f667b2db26659e41a21568dd9541007f4c4d54118ea90ba4805ec2c",
+      "pngSha256": "6988ca6eb4cb6cab6bf660d54c33e61174988a80dc909a4b603bc50631cd704f",
+      "decodedPixelSha256": "9bd5b46a5e6b761decf0f19df6f2e3dbb151626d1ea27ee98565f7ac682f2280",
+      "decision": "new-capture"
+    },
+    {
+      "path": "docs/screenshots/powershell-workflows-light.png",
+      "kind": "capture",
+      "sha256": "661a4537995bd4ce47a9124f23c7e00a089fcd7f4a2e36d1ce4124aed7472a9c",
+      "provenance": "Reviewed the running 13-category Controls Tour in both themes, including the category rail, active page and footer, rendered from the staged Release library.",
+      "theme": "light",
+      "state": "workflows",
+      "mode": "WpfRender",
+      "inputs": [
+        "Fluence.Wpf.PowerShell.Module/build/Capture-ControlsTour.ps1",
+        "Fluence.Wpf.PowerShell.Module/examples/06-ControlsTour.ps1",
+        "Fluence.Wpf.PowerShell.Module/src/Fluence.Wpf.PowerShell/Public/Show-FluenceWindow.ps1",
+        "Fluence.Wpf/Commands/KeyboardAccelerator.cs",
+        "Fluence.Wpf/Commands/KeyboardAccelerators.cs",
+        "Fluence.Wpf/Controls/AppBarToggleButton.cs",
+        "Fluence.Wpf/Controls/ButtonBorderBrushConverter.cs",
+        "Fluence.Wpf/Controls/ColorPickerButton.cs",
+        "Fluence.Wpf/Controls/ColorPickerButtonBrushConverter.cs",
+        "Fluence.Wpf/Controls/CommandBar.cs",
+        "Fluence.Wpf/Controls/CommandBarItem.cs",
+        "Fluence.Wpf/Controls/FlipView.cs",
+        "Fluence.Wpf/Controls/GridSplitterGripDirectionConverter.cs",
+        "Fluence.Wpf/Controls/ItemContainer.cs",
+        "Fluence.Wpf/Controls/NumberBox.cs",
+        "Fluence.Wpf/Controls/RadioButtons.cs",
+        "Fluence.Wpf/Controls/RadioMenuFlyoutItem.cs",
+        "Fluence.Wpf/Controls/RangeSelector.cs",
+        "Fluence.Wpf/Controls/SegmentedSelectorPanel.cs",
+        "Fluence.Wpf/Controls/SelectorBar.cs",
+        "Fluence.Wpf/Controls/SelectorBarItem.cs",
+        "Fluence.Wpf/Controls/SettingsCard.cs",
+        "Fluence.Wpf/Controls/SettingsExpander.cs",
+        "Fluence.Wpf/Controls/Shimmer.cs",
+        "Fluence.Wpf/Controls/SplitView.cs",
+        "Fluence.Wpf/Controls/SwitchCase.cs",
+        "Fluence.Wpf/Controls/SwitchPresenter.cs",
+        "Fluence.Wpf/Helpers/CommandBarOverflowLayout.cs",
+        "Fluence.Wpf/Helpers/NumberBoxExpressionParser.cs",
+        "Fluence.Wpf/Themes/Colors/Theme.Light.xaml",
+        "Fluence.Wpf/Themes/Controls/AppBarToggleButton.xaml",
+        "Fluence.Wpf/Themes/Controls/Button.xaml",
+        "Fluence.Wpf/Themes/Controls/Calendar.xaml",
+        "Fluence.Wpf/Themes/Controls/CalendarDatePicker.xaml",
+        "Fluence.Wpf/Themes/Controls/Card.xaml",
+        "Fluence.Wpf/Themes/Controls/ColorPickerButton.xaml",
+        "Fluence.Wpf/Themes/Controls/CommandBar.xaml",
+        "Fluence.Wpf/Themes/Controls/CommandBarFlyout.xaml",
+        "Fluence.Wpf/Themes/Controls/ContextMenu.xaml",
+        "Fluence.Wpf/Themes/Controls/FlipView.xaml",
+        "Fluence.Wpf/Themes/Controls/FluenceWindow.xaml",
+        "Fluence.Wpf/Themes/Controls/GridSplitter.xaml",
+        "Fluence.Wpf/Themes/Controls/InfoBar.xaml",
+        "Fluence.Wpf/Themes/Controls/ItemContainer.xaml",
+        "Fluence.Wpf/Themes/Controls/Menu.xaml",
+        "Fluence.Wpf/Themes/Controls/NumberBox.xaml",
+        "Fluence.Wpf/Themes/Controls/RadioButtons.xaml",
+        "Fluence.Wpf/Themes/Controls/RangeSelector.xaml",
+        "Fluence.Wpf/Themes/Controls/SelectorBar.xaml",
+        "Fluence.Wpf/Themes/Controls/Separator.xaml",
+        "Fluence.Wpf/Themes/Controls/SettingsCard.xaml",
+        "Fluence.Wpf/Themes/Controls/SettingsExpander.xaml",
+        "Fluence.Wpf/Themes/Controls/Shimmer.xaml",
+        "Fluence.Wpf/Themes/Controls/SplitView.xaml",
+        "Fluence.Wpf/Themes/Controls/TextBlock.xaml",
+        "Fluence.Wpf/Themes/Generic.xaml",
+        "Fluence.Wpf/Themes/Typography/Typography.xaml"
+      ],
+      "checkedVisualInputSha256": "cf7761a7bca05a011a95da5725d92db140299282acc44618a63f16e9f71c3ecf",
+      "pngSha256": "661a4537995bd4ce47a9124f23c7e00a089fcd7f4a2e36d1ce4124aed7472a9c",
+      "decodedPixelSha256": "b34ce630185182d916dd2bcfc426dcecf87eff19d4d8e57cf2f5354e7bf0b502",
       "decision": "new-capture"
     },
     {
       "path": "docs/theming.md",
       "kind": "reference",
-      "sha256": "675d10ce72acb4416ea20780034f1e043f4376f14379a8308d22c0211b4d7b81",
+      "sha256": "0d0620f88fe164eb8649033d98e4b0934c08951fb41812fe7f1dfbeba8c7085f",
       "provenance": "source-generated"
     },
     {
       "path": "docs/winui-parity.md",
       "kind": "reference",
-      "sha256": "5c08234f99b3a379f7722f825ee95b68231d96f5ffb9cf5bdeb08f8ffbdf4246",
+      "sha256": "7617839ef648d4a30497eb1b0080ca609b28169d56206da9e5c71a695f59f31e",
       "provenance": "source-generated"
     }
   ]

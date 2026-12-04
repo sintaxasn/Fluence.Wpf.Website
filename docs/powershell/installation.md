@@ -1,6 +1,6 @@
 ﻿# Install the PowerShell module
 
-The module is published on [PowerShell Gallery](https://www.powershellgallery.com/packages/Fluence.Wpf.PowerShell) as `Fluence.Wpf.PowerShell`. Each release also attaches a module ZIP to the project's [GitHub Releases](https://github.com/sintaxasn/Fluence.Wpf/releases). Install from PowerShell Gallery unless you need an offline copy or unreleased changes.
+Install `Fluence.Wpf.PowerShell` from [PowerShell Gallery](https://www.powershellgallery.com/packages/Fluence.Wpf.PowerShell). For an offline install, use the module ZIP on [GitHub Releases](https://github.com/sintaxasn/Fluence.Wpf/releases). Use a source checkout to try unreleased changes.
 
 ## PowerShell Gallery
 

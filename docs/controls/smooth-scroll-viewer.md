@@ -2,9 +2,7 @@
 
 ## Description
 
-SmoothScrollViewer hosts content with Fluent scrolling behavior and themed scrollbars.
-
-Use it for scrollable content that should use Fluence scrolling visuals.
+Put content inside `SmoothScrollViewer` to scroll it with the Fluent scrollbar styling.
 
 | Light | Dark |
 | --- | --- |
@@ -44,7 +42,7 @@ var viewer = new Fluence.Wpf.Controls.SmoothScrollViewer { ScrollDuration = new 
 
 ## State and behavior
 
-Scrolling changes the viewport while retaining Fluent scrollbar presentation.
+Give the viewer a limited height so there is a viewport to scroll within. The example sets `Height="220"` and puts a 500-DIP panel inside it.
 
 ## Parts
 
@@ -52,15 +50,11 @@ Scrolling changes the viewport while retaining Fluent scrollbar presentation.
 
 #### Description {#scroll-bar-extensions-description}
 
-ScrollBarExtensions adds indicator behavior to native WPF ScrollBar. The screenshots show `ScrollBarExtensions` inside `SmoothScrollViewer`.
-
-The gallery scroll viewer enables the indicator behavior through its internal scrollbar template. The parent captures above show its vertical scrollbar before and after scrolling, with the indicator visible.
-
-See the parent control captures above for this part in context.
+The Gallery uses `ScrollBarExtensions` on the WPF scrollbar in the `SmoothScrollViewer` template. The first capture shows the indicator near the top of the scroll track.
 
 ##### After scrolling {#scroll-bar-extensions-after-scrolling}
 
-See the parent control captures above for this part in context.
+The vertical scrollbar indicator moves lower as the end of the list comes into view.
 
 #### Example usage {#scroll-bar-extensions-example-usage}
 
@@ -77,7 +71,7 @@ The Fluence scroll viewer template applies `ScrollBarExtensions.IsIndicatorEnabl
 
 #### State and behavior {#scroll-bar-extensions-state-and-behavior}
 
-Attached indicator settings alter the native ScrollBar's indicator presentation during interaction.
+The attached indicator settings control how the WPF scrollbar looks during interaction.
 
 #### Reference {#scroll-bar-extensions-reference}
 

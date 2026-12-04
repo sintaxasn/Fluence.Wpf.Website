@@ -23,7 +23,7 @@ Placement of the [NumberBox](../Fluence.Wpf.Controls/NumberBox.md) spin buttons.
 Compact = 1
 ```
 
-Spin buttons appear when the control is hovered or keyboard-focused.
+Stacked chevrons appear in the field. Focusing the field opens the spin buttons.
 
 <a id="api-140c530cfa21"></a>
 

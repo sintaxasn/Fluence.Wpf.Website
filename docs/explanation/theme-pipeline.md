@@ -1,8 +1,6 @@
 ﻿# Theme pipeline internals {#how-theme-publication-works}
 
-This page traces how the theme engine resolves, builds, and publishes resources, including the resolver and fingerprint stages. For the supported resource keys and how to use them, see [Theme resources](../theming.md).
-
-The theme engine in `Fluence.Wpf/Theming/FluenceThemeEngine.cs` is the single path for theme and accent updates. `ApplicationThemeManager` and `ApplicationAccentColorManager` are public entry points that delegate to it.
+A theme or accent change starts with `ApplicationThemeManager` or `ApplicationAccentColorManager`. Both call the engine in `Fluence.Wpf/Theming/FluenceThemeEngine.cs`. It resolves the request, checks whether the resource values have changed, and publishes the new brushes when needed. For keys you can use in XAML, see [Theme resources](../theming.md).
 
 ## From request to resources
 
@@ -21,13 +19,13 @@ For a changed publish after initialization, the engine raises an internal prepar
 
 ## Why duplicate applies are skipped
 
-Windows can broadcast several related settings messages for one user action. Rebuilding every brush and notifying every dynamic resource consumer for an unchanged result would create unnecessary work. The fingerprint gate skips that publish. If `Application.Current` is unavailable, no successful fingerprint is recorded, so a later apply can retry.
+Windows can broadcast several settings messages for a single change. If the resolved values still match the last published fingerprint, the engine keeps the current dictionary and skips notifying its `DynamicResource` consumers. If `Application.Current` is unavailable, no successful fingerprint is recorded, so a later apply can retry.
 
 `ApplicationThemeManager.CurrentTheme` and `CurrentBackdrop` record the caller's request even when the resolved resource values stay the same. Its `Changed` event still fires for a changed request, including a backdrop-only change. Accent apply methods bypass that facade and raise `AccentColorChanged` only when the theme engine publishes. A theme apply that publishes also raises `AccentColorChanged`, because the accent manager listens to every engine publish.
 
 ## High contrast and design time
 
-High contrast is a concrete theme with live `SystemColors` brush roles. A settings change triggers another apply and publishes the new snapshot. Design-time Light and Dark dictionaries are generated snapshots so XAML tooling can show a preview without executing the runtime pipeline. They do not replace runtime application resources.
+High Contrast uses live `SystemColors` brush roles. When Windows changes those settings, the engine applies and publishes the new colors. XAML tools preview Light and Dark from generated snapshots. The running app gets its resources from the theme engine.
 
 ## Accent resolution
 

@@ -2,7 +2,7 @@
 
 ## Description
 
-Use Image to present pictures with a theme-aware stroke; CornerRadius drives the rounded clip from square to circular.
+`Image` draws a theme-aware outline around a picture. Use `CornerRadius` to round the clip, up to a circle for a square image.
 
 | Light | Dark |
 | --- | --- |

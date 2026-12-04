@@ -1,10 +1,10 @@
 ﻿# Add navigation and tabs
 
-This standalone window uses `NavigationView` for two destinations and `TabView` for work inside the selected destination. Start with the [Basic walkthrough](../csharp/usage.md), then replace the window content and code-behind with the examples below. Replace `MyApp` with your project namespace.
+Give the window from the [Basic walkthrough](../csharp/usage.md) two destinations in `NavigationView`. Use a `TabView` for work inside the selected destination. Replace `MyApp` with your project namespace.
 
 ## Declare the window
 
-Replace the content inside the tutorial window with this layout. The standalone [NavigationAndTabsWindow.xaml](https://github.com/sintaxasn/Fluence.Wpf.Website/blob/main/samples/Fluence.Wpf.Docs.Walkthroughs/NavigationAndTabsWindow.xaml) contains the complete sample.
+Replace the window contents with the navigation items and tab panel. For the complete layout, see [NavigationAndTabsWindow.xaml](https://github.com/sintaxasn/Fluence.Wpf.Website/blob/main/samples/Fluence.Wpf.Docs.Walkthroughs/NavigationAndTabsWindow.xaml).
 
 ~~~xml
 <Grid Margin="32">
@@ -31,7 +31,7 @@ Replace the content inside the tutorial window with this layout. The standalone 
 
 ## Wire the interaction
 
-[NavigationAndTabsWindow.xaml.cs](https://github.com/sintaxasn/Fluence.Wpf.Website/blob/main/samples/Fluence.Wpf.Docs.Walkthroughs/NavigationAndTabsWindow.xaml.cs) contains the code-behind. Replace `MainWindow.xaml.cs` with the following code and use the same namespace as your XAML.
+Replace `MainWindow.xaml.cs` and use the same namespace as your XAML. The handlers also appear in [NavigationAndTabsWindow.xaml.cs](https://github.com/sintaxasn/Fluence.Wpf.Website/blob/main/samples/Fluence.Wpf.Docs.Walkthroughs/NavigationAndTabsWindow.xaml.cs).
 
 ~~~csharp
 using System.Globalization;
@@ -79,11 +79,11 @@ namespace MyApp
 }
 ~~~
 
-`NavigationView.Items` holds the destinations. The content panel is assigned through `NavigationView.Content`; placing it as a bare child would put it among the selectable items. `fluence:StackPanel` spaces the destination label and tabs. `Navigation_SelectionChanged` copies the selected destination into `DestinationText`. The add button creates a new `TabViewItem`, adds it to `Tabs.Items`, and selects it. `TabCloseRequested` removes a tab when its close button is selected. This example changes the displayed destination label; it does not create a navigation history.
+Put destinations in `NavigationView.Items` and put the content panel in `NavigationView.Content`. A bare child becomes another selectable item. The `fluence:StackPanel` spaces the destination label and tabs.
+
+`Navigation_SelectionChanged` updates `DestinationText` when you switch destinations. The add button creates and selects a `TabViewItem` in `Tabs.Items`. `TabCloseRequested` removes the tab when you select its close button. The destination label changes in place. Add a navigation history in your app if you need one.
 
 ## See the result
-
-The screenshots show the standalone sample, which uses the same controls with its own window shell.
 
 ![Add navigation and tabs in light mode](../screenshots/tutorials/navigation-and-tabs-light.png)
 

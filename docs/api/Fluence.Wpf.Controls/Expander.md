@@ -11,7 +11,7 @@ public class Expander : System.Windows.Controls.Expander
 
 A Fluent Design styled Expander with animated expand/collapse.
 
-**Remarks:** The content reveal mirrors the WinUI 3 Expander: the content presenter slides behind the already-clipped content border by the border's measured height, sliding in over 333 ms on expand and out over 167 ms on collapse. The discrete row swap remains the layout mechanism: the content row takes its space at expand start and releases it at collapse completion, so the slide itself is cosmetic-only inside the clip.
+**Remarks:** The content border and its contents slide together behind a stationary clip, as in WinUI 3. The content row takes its space at expand start and releases it after the border has slid out.
 
 **Base type:** [`System.Windows.Controls.Expander`](https://learn.microsoft.com/dotnet/api/system.windows.controls.expander) (including inherited WPF and .NET members)
 

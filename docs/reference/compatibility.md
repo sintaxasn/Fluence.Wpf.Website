@@ -4,4 +4,4 @@ unlisted: true
 
 # Compatibility reference
 
-The framework matrix, Windows baseline, and backdrop behavior are maintained in [C# requirements and compatibility](../csharp/requirements.md). Use that page when choosing an application target. The PowerShell module has a separate [requirements page](../powershell/requirements.md).
+Choose a target framework and check the Windows baseline and backdrop support in [C# requirements and compatibility](../csharp/requirements.md). For scripts, see the PowerShell module's [requirements](../powershell/requirements.md).

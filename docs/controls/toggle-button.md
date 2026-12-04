@@ -30,7 +30,7 @@ var toggle = new Fluence.Wpf.Controls.ToggleButton { Content = "Pin", IsChecked 
 
 ## State and behavior
 
-IsChecked controls the persistent pressed presentation; the gallery also demonstrates unchecked and disabled states.
+A checked button keeps its pressed appearance. The Gallery also shows the unchecked and disabled states.
 
 ## Events
 

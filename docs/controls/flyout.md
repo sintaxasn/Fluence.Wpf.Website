@@ -2,9 +2,7 @@
 
 ## Description
 
-Use Flyout for lightweight, light-dismiss popups (details, quick forms, confirmations) anchored to a control.
-
-The images show the open popup. A closed flyout has no visible surface.
+Anchor a `Flyout` to a control to show details, a short form, or a confirmation. It uses light dismissal so the user can close it without an explicit choice.
 
 | Light | Dark |
 | --- | --- |
@@ -97,11 +95,7 @@ FlyoutBase is abstract; attach a concrete Flyout or CommandBarFlyout and use Sho
 
 #### Description {#flyout-presenter-description}
 
-FlyoutPresenter draws the popup surface for Flyout content. The screenshots show `FlyoutPresenter` inside `Flyout`.
-
-Use it through Flyout when popup content needs the standard presentation surface.
-
-The images show the presenter while its flyout is open.
+`FlyoutPresenter` draws the popup around the content of an open `Flyout`. Use it through `Flyout` for the standard popup styling.
 
 The parent control capture above shows this part in context.
 
