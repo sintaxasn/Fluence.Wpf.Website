@@ -32,8 +32,6 @@ The call blocks until the window closes. Use `DynamicResource` for theme colors 
 
 ## Move layout into a file
 
-The module can host XAML in a Fluence window in either theme.
-
 ![XAML-hosted Fluence window in light mode](../images/xaml-window-light.png)
 
 ![XAML-hosted Fluence window in dark mode](../images/xaml-window-dark.png)
@@ -68,7 +66,7 @@ On an MTA caller, `-Initialize`, `-Content`, and event handlers run in a module-
 
 ## Bind PowerShell objects to a DataGrid
 
-A Fluence [DataGrid](../../controls/data-grid.md) displays ordinary PowerShell objects. Declare one column per property, with each `Binding` naming a property of the row objects. In `-Initialize`, set `ItemsSource` to an array of `[pscustomobject]` rows. A header click sorts by that column. `EmptyContent` shows until rows are set.
+To put PowerShell objects in a [DataGrid](../../controls/data-grid.md), bind each column to a property on the row objects. Set `ItemsSource` to an array of `[pscustomobject]` rows inside `-Initialize`. The grid shows `EmptyContent` until it gets rows. Click a header to sort by that column.
 
 ```powershell
 $xaml = @'

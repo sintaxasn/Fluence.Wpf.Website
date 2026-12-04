@@ -2,9 +2,7 @@
 
 ## Description
 
-DataGrid extends the WPF `DataGrid` to display bound data in rows and columns. It covers the WinUI 3 `TableView` scenarios with WPF names.
-
-Use it for tables that people sort, group, filter, or edit.
+Use `DataGrid` for bound rows and columns that users can sort, group, filter, or edit. It extends WPF's `DataGrid` and covers the WinUI 3 `TableView` scenarios using WPF names.
 
 | Light | Dark |
 | --- | --- |

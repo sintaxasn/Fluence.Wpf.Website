@@ -1,6 +1,6 @@
 ﻿# ItemContainer
 
-Use `ItemContainer` around one item that needs a selectable outer surface. Embedded buttons and toggles can still handle their own input.
+Wrap an item in `ItemContainer` to make the item itself selectable. Buttons and toggles inside it still handle their own input.
 
 ## Appearance
 
@@ -20,7 +20,7 @@ Use `ItemContainer` around one item that needs a selectable outer surface. Embed
 </fluence:ItemContainer>
 ```
 
-`IsSelected` is independent of the embedded toggle. Handle `Invoked` for an action on the item surface, such as opening its details. The control reports its pressed and selected states visually and through automation. Give the inner control a clear label for its own action.
+`IsSelected` is independent of the embedded toggle. Handle `Invoked` to open the item or run another action when the user activates it. The control reports its pressed and selected states visually and through automation. Give the inner control a clear label for its own action.
 
 - [Control catalog](../controls.md#upstream-components)
 - [Gallery example](../../Fluence.Wpf.Demo/Pages/GalleryDataPage.xaml)

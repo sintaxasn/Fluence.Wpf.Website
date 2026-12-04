@@ -2,7 +2,7 @@
 
 Read the repository [contribution guide](../../CONTRIBUTING.md) and [developer handbook](../../AGENTS.md) before changing code. They define supported targets, analyzer rules, source formatting, build commands, and verification expectations.
 
-From the repository root, restore and build with `dotnet restore Fluence.Wpf.sln` and `dotnet build Fluence.Wpf.sln -c Debug`. Run the affected test targets using the commands in the contribution guide; UI tests require an interactive Windows desktop.
+From the repository root, run `dotnet restore Fluence.Wpf.sln` and `dotnet build Fluence.Wpf.sln -c Debug`. Use the contribution guide to choose the commands for the targets you changed. Run UI tests on an interactive Windows desktop.
 
 Useful starting points:
 

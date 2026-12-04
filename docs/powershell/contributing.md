@@ -1,8 +1,8 @@
 ﻿# Contributing to the PowerShell module
 
-The module has its own source conventions, staging scripts, reference generator, examples, and test gate. Begin with the [module setup and build guide](../../Fluence.Wpf.PowerShell.Module/README.md), then read the root [contribution guide](../../CONTRIBUTING.md) for repository-wide requirements.
+Start with the [module setup and build guide](../../Fluence.Wpf.PowerShell.Module/README.md) to stage the assemblies and run the examples. Read the root [contribution guide](../../CONTRIBUTING.md) for rules that apply to the whole repository.
 
-The script module is not a project in `Fluence.Wpf.sln`. Its build stages the library separately, and its module gate runs PSScriptAnalyzer and Pester. From the module directory, run `build/Test-Module.ps1` for that gate.
+Build the module separately from `Fluence.Wpf.sln`. The module build stages the library. Then run `build/Test-Module.ps1` from the module directory to run PSScriptAnalyzer and Pester.
 
 Key references:
 

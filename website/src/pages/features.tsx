@@ -25,8 +25,8 @@ type FeatureGroup = {
 
 const featureGroups: FeatureGroup[] = [
   {
-    title: 'Controls that belong together',
-    description: 'Give forms, navigation, and feedback a consistent Fluent appearance without changing how you build WPF interfaces.',
+    title: 'WPF controls',
+    description: 'Use the same controls in a new WPF app or add them to the XAML you already maintain.',
     points: ['Buttons, pickers, tabs, navigation, flyouts, and dialogs', 'States for pointer, keyboard focus, selection, and disabled controls', 'Automation peers for supported custom controls'],
     light: '/images/features/controls-light.png',
     dark: '/images/features/controls-dark.png',
@@ -37,7 +37,7 @@ const featureGroups: FeatureGroup[] = [
   },
   {
     title: 'Themes',
-    description: 'Change appearance while a window is open. Theme resources update the controls together.',
+    description: 'Switch the theme while the window is open. Controls that use the theme resources update in place.',
     points: ['Light, dark, and Windows high contrast appearances', 'Theme-aware brushes update at runtime', 'DynamicResource and ThemeResource support app-authored styles'],
     light: '/images/features/themes-light.png',
     dark: '/images/features/themes-dark.png',
@@ -48,7 +48,7 @@ const featureGroups: FeatureGroup[] = [
   },
   {
     title: 'Accent colors',
-    description: 'Use the Windows accent or choose a color that fits your application. Accent-aware controls update together.',
+    description: 'See the same window with a different accent. Buttons, checkboxes, and switches all pick up the change.',
     points: ['Use the system accent by default', 'Choose one custom color or separate light and dark colors', 'Return to the system accent at runtime'],
     light: '/images/features/accents-light.png',
     dark: '/images/features/accents-dark.png',
@@ -59,7 +59,7 @@ const featureGroups: FeatureGroup[] = [
   },
   {
     title: 'Windows and backdrops',
-    description: 'Make the window frame part of the experience with a Fluent title bar and system backdrop options.',
+    description: 'The clip starts with Mica, switches to Acrylic, and then changes theme with Acrylic still active.',
     points: ['Place application content in the title area', 'Request Mica or Acrylic on supported Windows builds', 'Use a solid surface when an effect is unavailable'],
     light: '/images/features/backdrops-light.png',
     dark: '/images/features/backdrops-dark.png',
@@ -71,8 +71,8 @@ const featureGroups: FeatureGroup[] = [
   },
   {
     title: 'Dialogs for PowerShell',
-    description: 'Give an interactive script a clear desktop interface with a small set of PowerShell commands.',
-    points: ['Messages, validated input, progress, and custom windows', 'Windows PowerShell 5.1 and PowerShell 7.4 or later', 'Runnable examples and a command reference'],
+    description: 'Ask an operator for input, show deployment progress, or open a window from XAML.',
+    points: ['Messages, validated input, progress, and custom windows', 'Windows PowerShell 5.1 and PowerShell 7.6 or later', 'Runnable examples and a command reference'],
     light: powershellLight,
     dark: powershellDark,
     alt: 'PowerShell hosted window with Fluence controls',
@@ -231,7 +231,7 @@ export default function FeaturesPage() {
         <header className={styles.header}>
           <div className={styles.contentWidth}>
             <Heading as="h1">Features</Heading>
-            <p>Build a Fluent WPF interface with familiar XAML and C#. Give PowerShell scripts the same visual language through dialogs and windows.</p>
+            <p>See the controls in a running WPF window, then watch what changes when you switch themes, accents, or backdrops. The PowerShell example loads a window from XAML.</p>
           </div>
         </header>
         <div className={styles.groupList}>

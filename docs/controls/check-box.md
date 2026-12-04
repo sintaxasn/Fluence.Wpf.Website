@@ -2,7 +2,7 @@
 
 ## Description
 
-Use check boxes for independent options. Add three-state only when an indeterminate value has meaning.
+Use check boxes for options that can be selected independently. Turn on `IsThreeState` for a parent check box that needs to show a mixed selection, such as **Select all** when only some items are checked.
 
 | Light | Dark |
 | --- | --- |
@@ -29,13 +29,15 @@ var option = new Fluence.Wpf.Controls.CheckBox { Content = "Enable", IsChecked =
 
 ## State and behavior
 
-IsChecked shows unchecked and checked states, with indeterminate available when IsThreeState is enabled.
+`IsChecked` is `true` for checked and `false` for unchecked. With `IsThreeState` enabled, it can also be `null` for indeterminate.
 
 In High Contrast, the indeterminate plate and dash use their own normal, hover, pressed, and disabled resources, distinct from the checked mark. The [theme resource guide](../theming.md#high-contrast-roles) lists the published keys and their Windows color roles.
 
 ## Additional behavior
 
-The `CheckBox` keeps native WPF selection, input, and automation behavior. Its indicator is a 20-DIP box with a 1-DIP outline. The animated check path uses a source-derived 1.225-DIP stroke; checking draws it over 316.7 ms in normal and hover states, while pressing from unchecked draws it over 150 ms. Unchecking erases the path over 66.7 ms. The indeterminate dash remains static. State changes use a bounded FIFO route queue and coalesce changes received before layout. Initial load and retemplating snap to the current glyph; unloading cancels active motion and clears queued routes. Disabled motion also snaps to the resolved state. The animation uses path trim only, without fade or scale effects. The check geometry and route data are adapted from Microsoft WinUI's [`AnimatedAcceptVisualSource`](https://github.com/microsoft/microsoft-ui-xaml/blob/7b12709347527238494ca28cb9fed326d513e779/controls/dev/AnimatedIcon/AnimatedVisuals/AnimatedAcceptVisualSource.cpp) and [`CheckBox` theme resources](https://github.com/microsoft/microsoft-ui-xaml/blob/7b12709347527238494ca28cb9fed326d513e779/controls/dev/CommonStyles/CheckBox_themeresources.xaml), under the upstream repository's [MIT license](https://github.com/microsoft/microsoft-ui-xaml/blob/7b12709347527238494ca28cb9fed326d513e779/LICENSE).
+The `CheckBox` keeps native WPF selection, input, and automation behavior. The box is 20 DIPs across with a 1-DIP outline. The check draws along its 1.225-DIP stroke in 316.7 ms in normal and hover states, or in 150 ms when pressed from unchecked. Unchecking erases it in 66.7 ms. Only the visible length of the path changes. The indeterminate dash stays still.
+
+The control combines changes received before layout and plays pending transitions in a bounded queue, in arrival order. On load, after a template change, or when motion is disabled, the control displays the current glyph immediately. Unloading cancels the animation and clears the queue. The check geometry and route data are adapted from Microsoft WinUI's [`AnimatedAcceptVisualSource`](https://github.com/microsoft/microsoft-ui-xaml/blob/7b12709347527238494ca28cb9fed326d513e779/controls/dev/AnimatedIcon/AnimatedVisuals/AnimatedAcceptVisualSource.cpp) and [`CheckBox` theme resources](https://github.com/microsoft/microsoft-ui-xaml/blob/7b12709347527238494ca28cb9fed326d513e779/controls/dev/CommonStyles/CheckBox_themeresources.xaml), under the upstream repository's [MIT license](https://github.com/microsoft/microsoft-ui-xaml/blob/7b12709347527238494ca28cb9fed326d513e779/LICENSE).
 
 ### Theme resource roles
 

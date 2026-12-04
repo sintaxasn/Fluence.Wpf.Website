@@ -1,6 +1,6 @@
 ﻿# MetadataControl
 
-Use `MetadataControl` to present a short line of facts about an item, such as its name, format, and reading time. Add a `MetadataItem` for each fact.
+Add a `MetadataItem` for each detail you want in a `MetadataControl`, such as a file's name, format, or reading time. The control displays them together on one line.
 
 ## Appearance
 

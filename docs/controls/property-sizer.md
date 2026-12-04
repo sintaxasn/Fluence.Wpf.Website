@@ -1,6 +1,6 @@
 ﻿# PropertySizer
 
-Use `PropertySizer` to let a person resize a numeric layout property without changing the surrounding Grid definitions. Bind the target dimension to its `Value`.
+Bind a dimension such as a preview card's width to `PropertySizer.Value`. The user can resize the card while the surrounding `Grid` definitions stay the same.
 
 ## Appearance
 
@@ -25,7 +25,7 @@ Use `PropertySizer` to let a person resize a numeric layout property without cha
 </Grid>
 ```
 
-Dragging or using arrow keys changes `Value` within `Minimum` and `Maximum`; the bound card width follows. `Orientation` chooses the movement axis, and `IsDirectionReversed` changes which direction increases the value. Use native WPF `GridSplitter` when the user should resize Grid rows or columns directly.
+Drag the sizer or use the arrow keys to change `Value` between `Minimum` and `Maximum`. The bound card follows. `Orientation` chooses the movement axis, and `IsDirectionReversed` changes which direction increases the value. Use native WPF `GridSplitter` when the user should resize Grid rows or columns directly.
 
 - [Control catalog](../controls.md#layout-and-editing-controls)
 - [Gallery example](../../Fluence.Wpf.Demo/Pages/GalleryLayoutPage.xaml)

@@ -2,7 +2,7 @@
 
 ## Description
 
-Use Button for actions. Choose its Accent appearance for the primary action and Subtle for a less prominent command.
+Set `Appearance="Accent"` on the button for the primary action. Choose `Subtle` for commands that need less emphasis.
 
 | Light | Dark |
 | --- | --- |
@@ -50,11 +50,11 @@ var button = new Fluence.Wpf.Controls.Button
 
 When string content is truncated, Button can show the full text in an automatic tooltip. A tooltip supplied by the application takes precedence.
 
-Appearance changes emphasis. Pointer-over, pressed, keyboard focus, and disabled states change the surface.
+The button also changes appearance on hover, while pressed, when it has keyboard focus, and when disabled.
 
 ## Additional behavior
 
-`ControlAppearance` selects the visual emphasis for supported controls. The gallery's Buttons and Selection pages show the variants. For a primary command, `Appearance="Accent"` is the common choice.
+To compare `ControlAppearance` variants, open the Buttons or Selection page in the Gallery.
 
 ## Events
 

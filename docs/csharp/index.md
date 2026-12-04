@@ -1,26 +1,26 @@
 ﻿# Introduction to the C# library
 
-Fluence.Wpf is a WPF control library for applications that want Fluent interaction patterns without replacing WPF’s binding, command, templating, or dispatcher model. You can add one control to an existing window or use the full Fluent window and theme pipeline.
+Add a Fluent control to a WPF window you already have, or start with `FluenceWindow` and apply a theme across the app. Bindings, commands, templates, and dispatcher work follow the WPF model you already use.
 
 ## The shortest path to a working window
 
 1. Check [requirements](requirements.md) for supported Windows and target frameworks.
 2. [Install the package or add a project reference](installation.md).
 3. Follow the [basic walkthrough](usage.md) to apply a theme, create a `FluenceWindow`, and add a control.
-4. Run the [gallery](gallery.md) when you want to compare complete examples or inspect the interaction patterns together.
+4. Run the [Gallery](gallery.md) to try complete examples and see how the controls behave together.
 
 The consuming application does not need the Windows App SDK or WinUI runtime. See [requirements](requirements.md) for framework and Windows support.
 
 ## Choose the next reference
 
-- Use the [control catalog](../controls.md) to choose a control by task, such as navigation, input, dialogs, status, or layout.
-- Use the [walkthroughs](../how-to/window-and-title-bar.md) for focused implementations of window chrome, themes and accents, inputs, navigation, and dialogs.
-- Use the [C# API reference](../api/index.md) for exact properties, methods, events, enums, and namespaces.
-- Read the [theme guide](../theming.md) for DynamicResource keys, accent roles, high contrast behavior, or theme-aware markup.
-- Read the [accessibility reference](../reference/accessibility.md) before shipping keyboard, automation, high contrast, or right-to-left experiences.
+- Find controls for navigation, input, dialogs, status, or layout in the [control catalog](../controls.md).
+- Copy a working example from the [walkthroughs](../how-to/window-and-title-bar.md) for window chrome, themes and accents, inputs, navigation, or dialogs.
+- Look up properties, methods, events, enums, and namespaces in the [C# API reference](../api/index.md).
+- Find `DynamicResource` keys, accent roles, High Contrast behavior, and theme-aware markup in the [theme guide](../theming.md).
+- Check keyboard access, automation, High Contrast, and right-to-left layout before you ship. [Accessibility reference](../reference/accessibility.md)
 
 ## What belongs in the application
 
-Fluence supplies controls, templates, theme resources, window chrome, automation peers, and markup extensions. Your application still owns view models, navigation history, command behavior, persistence, and application startup. A control’s API follows WPF conventions unless its documentation calls out a Fluent-specific behavior.
+Fluence supplies controls, templates, theme resources, window chrome, automation peers, and markup extensions. Your app supplies view models, navigation history, commands, persistence, and startup. Control APIs follow WPF conventions unless a guide calls out a Fluent-specific behavior.
 
 The library is available under the [BSD 3-Clause license](license.md).

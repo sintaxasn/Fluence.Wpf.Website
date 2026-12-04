@@ -1,6 +1,6 @@
 ﻿# StaggeredPanel
 
-Use `StaggeredPanel` for cards of different heights that should flow into the shortest available column. It is useful for a small gallery of tiles with uneven content.
+Use `StaggeredPanel` for a small gallery of uneven cards. The panel puts each card into the shortest available column.
 
 ## Appearance
 

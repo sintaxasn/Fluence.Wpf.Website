@@ -1,6 +1,6 @@
 ﻿# Shimmer
 
-Use `Shimmer` as a loading placeholder shaped like the content it will reveal. Wrap each meaningful piece of content separately so the loading layout resembles the finished view.
+Wrap each piece of content that loads in its own `Shimmer`. Size the placeholder to match what will appear there, like the name field in this example.
 
 ## Appearance
 

@@ -2,9 +2,7 @@
 
 ## Description
 
-AppBarButton supplies a compact icon-and-label command inside CommandBarFlyout.
-
-Use it for a compact action in a command bar flyout.
+Add an `AppBarButton` to a `CommandBarFlyout` when a command needs both an icon and a label.
 
 | Light | Dark |
 | --- | --- |

@@ -33,7 +33,7 @@ var progress = new Fluence.Wpf.Controls.ProgressBar { Value = 40 };
 
 ## State and behavior
 
-Value fills a determinate bar; IsIndeterminate presents ongoing work without a percentage.
+Set `Value` when you know how much work is complete. Set `IsIndeterminate` while work is running and the percentage is unknown.
 
 ## Additional behavior
 

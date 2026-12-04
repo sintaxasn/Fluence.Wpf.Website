@@ -4,4 +4,4 @@ unlisted: true
 
 # C# controls
 
-Browse the [control catalog](../controls.md) for examples, states, screenshots, and source links. Start with the [Basic walkthrough](usage.md) to build a window and handle its button click, or [run the Gallery](gallery.md) to inspect more controls live.
+Find examples, states, screenshots, and source links in the [control catalog](../controls.md). Build a window and handle a click in the [Basic walkthrough](usage.md), or [run the Gallery](gallery.md) to try the controls yourself.

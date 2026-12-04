@@ -1,6 +1,6 @@
 ﻿# Change theme, accent, and backdrop
 
-Appearance settings belong to the WPF application in the current process. Set them before opening a window or change them while one is open.
+Set the theme before you open a window, or change it while the window is open. The WPF application in the current process keeps those settings for the next window.
 
 ## Set appearance when opening a window
 
@@ -30,7 +30,7 @@ Set-FluenceAccent -System
 
 Themes are `Auto`, `Light`, `Dark`, and `HighContrast`. `Auto` follows Windows when a window is watching system changes. `-Color` pins a custom accent ramp until another accent request; `-System` restores the Windows accent. `Set-FluenceTheme -Theme Dark -Backdrop Acrylic` changes the requested theme and backdrop together. Omitting the backdrop retains its current value.
 
-Open controls using dynamic resources reflect published theme and accent changes. `-UpdateAccent` on `Set-FluenceTheme` is accepted for compatibility and ignored because the theme engine retains its accent intent. These images show separate accent examples, not one dialog changing while open. They are rendered offscreen, so they omit the native window shadow and backdrop.
+Controls using dynamic resources pick up theme and accent changes while the window is open. The theme engine remembers your current accent choice, so `Set-FluenceTheme` accepts `-UpdateAccent` for compatibility and ignores it. The screenshots are separate, offscreen captures of two accent settings. They omit the native shadow and backdrop.
 
 See [theme pipeline internals](../../explanation/theme-pipeline.md#from-request-to-resources) for how theme transitions and resource publication work.
 

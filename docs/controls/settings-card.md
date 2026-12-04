@@ -1,6 +1,6 @@
 ﻿# SettingsCard
 
-Use `SettingsCard` for one setting with a heading, description, and an optional control. The heading can run a command while the control inside the card keeps its own interaction.
+Give a setting its own heading and description with `SettingsCard`. Add an input control if the user needs to change a value. The heading and the input can respond to separate actions.
 
 ## Appearance
 
@@ -19,7 +19,7 @@ Use `SettingsCard` for one setting with a heading, description, and an optional 
 </fluence:SettingsCard>
 ```
 
-Bind `Command` to the header action, not to the toggle's state change. Use `CommandParameter` when the action needs a setting identifier. The embedded control remains independently focusable and clickable. Give it an accessible name that describes the value it changes.
+Bind `Command` to the action you want the header to run. Bind the toggle's state separately. Use `CommandParameter` when the action needs a setting identifier. The embedded control remains independently focusable and clickable. Give it an accessible name that describes the value it changes.
 
 For several related settings that can expand together, use [SettingsExpander](settings-expander.md).
 

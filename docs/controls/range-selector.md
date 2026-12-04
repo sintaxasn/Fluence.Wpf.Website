@@ -1,6 +1,6 @@
 ﻿# RangeSelector
 
-Use `RangeSelector` when a person chooses an interval rather than one value. Its two thumbs edit `LowerValue` and `UpperValue` independently within `Minimum` and `Maximum`.
+Use `RangeSelector` to choose both ends of an interval. The two thumbs move `LowerValue` and `UpperValue` independently within `Minimum` and `Maximum`.
 
 ## Appearance
 

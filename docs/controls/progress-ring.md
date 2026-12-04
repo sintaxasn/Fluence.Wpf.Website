@@ -30,9 +30,7 @@ var ring = new Fluence.Wpf.Controls.ProgressRing { IsActive = true };
 
 ## State and behavior
 
-IsActive starts or stops the ring; Value can represent determinate progress.
-
-An active indeterminate ring keeps its essential animation when Windows animations are disabled. Error state takes precedence over pause; inactive, paused without an error, hidden, unloaded, and determinate rings do not run the indeterminate animation.
+Set `IsActive` to start or stop the ring. Set `Value` to report measurable progress.
 
 ## Related
 
@@ -40,7 +38,7 @@ An active indeterminate ring keeps its essential animation when Windows animatio
 
 ## Additional behavior
 
-An active indeterminate `ProgressRing` keeps its essential progress animation when Windows animations are disabled or software rendering is in use. It stops while paused, inactive, hidden, unloaded, or determinate. Error state takes precedence over paused state.
+An active indeterminate ring keeps its progress animation when Windows animations are disabled or when software rendering is in use. Inactive, hidden, unloaded, and determinate rings stop that animation, as does a paused ring without an error. Error state takes precedence over pause.
 
 ## Reference
 

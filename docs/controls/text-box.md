@@ -2,7 +2,7 @@
 
 ## Description
 
-TextBox extends the WPF `TextBox` with Fluent placeholder, helper, clear-button, and validation presentation.
+The Fluence `TextBox` adds a placeholder, helper text, a clear button, and validation feedback to WPF's text field.
 
 | Light | Dark |
 | --- | --- |
@@ -35,7 +35,7 @@ var field = new Fluence.Wpf.Controls.TextBox { PlaceholderText = "With helper te
 
 ## State and behavior
 
-Focus, text entry, helper text, and validation states change the field presentation. See the [accessibility guidance](../reference/accessibility.md).
+The field changes appearance as it gains focus, receives text, shows helper text, or displays validation feedback. See the [accessibility guidance](../reference/accessibility.md).
 
 Use `AutomationProperties.LabeledBy` to connect the field to its visible label, and `AutomationProperties.HelpText` for app guidance. App-supplied help text, bindings, and styles take precedence over the validation HelpText fallback; loading or clearing validation preserves them. Visible validation text and the helper live region continue to represent validation status.
 

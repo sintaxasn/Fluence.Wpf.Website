@@ -1,6 +1,6 @@
 ﻿# AppBarToggleButton
 
-Use `AppBarToggleButton` for an action whose on/off state should remain visible in a compact command surface. It extends WPF toggle behavior with an icon and label.
+`AppBarToggleButton` adds an icon and label to WPF toggle behavior. Use it when someone needs to see whether a command is on or off while the command bar is open.
 
 ## Appearance
 

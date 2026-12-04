@@ -1,10 +1,10 @@
 ﻿# Show a dialog and feedback
 
-This standalone window asks the user to confirm a sample save, then shows the outcome inline with `InfoBar` and `ProgressBar`. Start with the [Basic walkthrough](../csharp/usage.md), then replace the window content and code-behind with the examples below. Replace `MyApp` with your project namespace.
+Add a confirmation dialog to the window from the [Basic walkthrough](../csharp/usage.md). Selecting **Save changes** opens the dialog. The window then reports the outcome through `InfoBar` and `ProgressBar`. Use your project namespace wherever the examples say `MyApp`.
 
 ## Declare the window
 
-Replace the content inside the tutorial window with this layout. The standalone [DialogsAndFeedbackWindow.xaml](https://github.com/sintaxasn/Fluence.Wpf.Website/blob/main/samples/Fluence.Wpf.Docs.Walkthroughs/DialogsAndFeedbackWindow.xaml) contains the complete sample.
+Replace the window contents with the save button, `InfoBar`, and progress indicator. For the whole window, see [DialogsAndFeedbackWindow.xaml](https://github.com/sintaxasn/Fluence.Wpf.Website/blob/main/samples/Fluence.Wpf.Docs.Walkthroughs/DialogsAndFeedbackWindow.xaml).
 
 ~~~xml
 <fluence:StackPanel Width="460" HorizontalAlignment="Center" VerticalAlignment="Center" Spacing="16">
@@ -19,7 +19,7 @@ Replace the content inside the tutorial window with this layout. The standalone 
 
 ## Wire the interaction
 
-[DialogsAndFeedbackWindow.xaml.cs](https://github.com/sintaxasn/Fluence.Wpf.Website/blob/main/samples/Fluence.Wpf.Docs.Walkthroughs/DialogsAndFeedbackWindow.xaml.cs) contains the code-behind. Replace `MainWindow.xaml.cs` with the following code and use the same namespace as your XAML.
+Replace `MainWindow.xaml.cs` and match the namespace in your XAML. The standalone sample uses the same handlers in [DialogsAndFeedbackWindow.xaml.cs](https://github.com/sintaxasn/Fluence.Wpf.Website/blob/main/samples/Fluence.Wpf.Docs.Walkthroughs/DialogsAndFeedbackWindow.xaml.cs).
 
 ~~~csharp
 using System;
@@ -93,14 +93,12 @@ namespace MyApp
 }
 ~~~
 
-`fluence:StackPanel` spaces the button, `InfoBar`, and progress indicator. `Save_Click` starts `SaveAsync`, which awaits `ContentDialog.ShowAsync()` and uses the result to update feedback. Confirming sets progress to 100 and reports success; canceling reports that nothing was saved. `InvalidOperationException` and `OperationCanceledException` are caught and shown in `InfoBar`. The example changes UI state only and does not write a file.
+`fluence:StackPanel` spaces the button, `InfoBar`, and progress indicator. `Save_Click` starts `SaveAsync`, which waits for `ContentDialog.ShowAsync()` to return. When you confirm, the example sets progress to 100 and shows **Saved**. When you cancel, it reports that nothing was saved. The handler also shows `InvalidOperationException` and `OperationCanceledException` in the `InfoBar`. The example simulates saving by updating the UI.
 
 ## See the result
-
-The screenshots show the standalone sample, which uses the same controls with its own window shell.
 
 ![Show a dialog and feedback in light mode](../screenshots/tutorials/dialogs-and-feedback-light.png)
 
 ![Show a dialog and feedback in dark mode](../screenshots/tutorials/dialogs-and-feedback-dark.png)
 
-See [ContentDialog](../controls/content-dialog.md), [InfoBar](../controls/info-bar.md), and the [control catalog](../controls.md) for adjacent feedback controls.
+Look up dialog results in [ContentDialog](../controls/content-dialog.md), choose a severity in [InfoBar](../controls/info-bar.md), or browse the [control catalog](../controls.md) for other ways to report status.

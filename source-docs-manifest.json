@@ -976,7 +976,7 @@
     {
       "path": "docs/api/Fluence.Wpf/ApplicationThemeManager.md",
       "kind": "reference",
-      "sha256": "325b048a7dbedc01e004a1bb7c8c1bd3a1650dd6650528ccc36545b2b2a84ded",
+      "sha256": "049138ffc30a30828033367041f07dfa1f0db862f8c0345979b38b17cf5adbee",
       "provenance": "source-generated"
     },
     {
@@ -1342,7 +1342,7 @@
     {
       "path": "docs/controls.md",
       "kind": "reference",
-      "sha256": "81ba42b551c9e3a3b7ff0d072d3fdeeb81a4db227499833ac7a273cb9a09527d",
+      "sha256": "163bf36467f071d50b9d4e95bf210450d844293f89b3f49b1893cd4bc50ae0da",
       "provenance": "source-generated"
     },
     {
@@ -1392,8 +1392,8 @@
     {
       "path": "docs/powershell/images/dialog-form-dark.png",
       "kind": "capture",
-      "sha256": "826f10fe21d7b928f45989305fc3192468210f80fc829da1147c9ec5d963e0b7",
-      "provenance": "Side-by-side review retained the published state. Differences are attributable to capture accent, framing, shadows or animation timing.",
+      "sha256": "9aafdb71f84ebae5712a237d20d5a197025c6d2b8c7fd46539201cc79dfaff8f",
+      "provenance": "Reviewed live WPF capture imported in website commit 91930ae. Updates the checked glyph to the current library.",
       "theme": "dark",
       "state": "default",
       "mode": "WpfRender",
@@ -1411,16 +1411,16 @@
         "Fluence.Wpf/Themes/Generic.xaml",
         "Fluence.Wpf/Themes/Typography/Typography.xaml"
       ],
-      "checkedVisualInputSha256": "da96e44d3eefe6b50548837dd2a8fc4a76797a2e4b8ac6a7a3340a47847bd316",
-      "pngSha256": "826f10fe21d7b928f45989305fc3192468210f80fc829da1147c9ec5d963e0b7",
-      "decodedPixelSha256": "87dcc2e7f25646b874527540ba44dfe00f583837cf3865805fc320d4a7598889",
-      "decision": "visually-unchanged"
+      "checkedVisualInputSha256": "96f9fff8c9cf36658fe5a9de6d513ba56736719e774ec555ee1e4b5470cd3a76",
+      "pngSha256": "9aafdb71f84ebae5712a237d20d5a197025c6d2b8c7fd46539201cc79dfaff8f",
+      "decodedPixelSha256": "39d7835a36614c587bd398316e3ddc59e71b7eafb2062b6aaa7f7dd5a51914ad",
+      "decision": "material-change"
     },
     {
       "path": "docs/powershell/images/dialog-form-light.png",
       "kind": "capture",
-      "sha256": "3cca9d07fdfb9f1c6dae6ab95e3899c3a86c9e85c0319b4859ceaacd4059eae9",
-      "provenance": "Side-by-side review retained the published state. Differences are attributable to capture accent, framing, shadows or animation timing.",
+      "sha256": "c56f45833fb6e52f16620aa34300989104c00a6fd4b2b7acbc5eba90180cb504",
+      "provenance": "Reviewed live WPF capture imported in website commit 91930ae. Updates the checked glyph to the current library.",
       "theme": "light",
       "state": "default",
       "mode": "WpfRender",
@@ -1438,10 +1438,10 @@
         "Fluence.Wpf/Themes/Generic.xaml",
         "Fluence.Wpf/Themes/Typography/Typography.xaml"
       ],
-      "checkedVisualInputSha256": "7bee565898f7582c83f6d940f3fea2ffc1d8830b27cb1b7a5396602856032968",
-      "pngSha256": "3cca9d07fdfb9f1c6dae6ab95e3899c3a86c9e85c0319b4859ceaacd4059eae9",
-      "decodedPixelSha256": "cf3031e33a3504fd49649f7ac216bf527a0c5c3126cb998d4b8859e6a01ec24e",
-      "decision": "visually-unchanged"
+      "checkedVisualInputSha256": "f4fd4d8783702ac755163ccc52c22a14fc1d0f8068236f6d17a35078964f6fac",
+      "pngSha256": "c56f45833fb6e52f16620aa34300989104c00a6fd4b2b7acbc5eba90180cb504",
+      "decodedPixelSha256": "209c36e179912d4d3f004984acd75c79bcb2a56de61e799b7bc0614e21a9a68f",
+      "decision": "material-change"
     },
     {
       "path": "docs/powershell/images/dialog-image-dark.png",
@@ -1741,8 +1741,8 @@
     {
       "path": "docs/powershell/images/xaml-window-dark.png",
       "kind": "capture",
-      "sha256": "bf484147b1d5ef0557ffd472580e5cdffcb736c6d09bf4c8cd4fe3566c54d50d",
-      "provenance": "Side-by-side review retained the published state. Differences are attributable to capture accent, framing, shadows or animation timing.",
+      "sha256": "01437de7ab8b7736c0bd41b75be72ad8eea17f895400ead6f16d9dac9350393e",
+      "provenance": "Reviewed live WPF capture imported in website commit 91930ae. Updates the checked glyph to the current library. The capture window was widened to 900 DIPs so the preview shows the full sample.",
       "theme": "dark",
       "state": "default",
       "mode": "WpfRender",
@@ -1756,16 +1756,16 @@
         "Fluence.Wpf/Themes/Generic.xaml",
         "Fluence.Wpf/Themes/Typography/Typography.xaml"
       ],
-      "checkedVisualInputSha256": "f49e493c2e654dc5a107982c3d719a57203ce9c43d0036ed60270ada763692ab",
-      "pngSha256": "bf484147b1d5ef0557ffd472580e5cdffcb736c6d09bf4c8cd4fe3566c54d50d",
-      "decodedPixelSha256": "140a344f9213bb3ad3db60b299b272cfbfb1c95e8c72cbf4c22988f24e9fa697",
-      "decision": "visually-unchanged"
+      "checkedVisualInputSha256": "c0189053c6618ecff544f964d23b326b8584b37fa5fbf130af61e62043ed62fc",
+      "pngSha256": "01437de7ab8b7736c0bd41b75be72ad8eea17f895400ead6f16d9dac9350393e",
+      "decodedPixelSha256": "61dd8266416e7ccb78753065cbd96e3d518d9db2785122f17ef5ad9bd8c70a92",
+      "decision": "material-change"
     },
     {
       "path": "docs/powershell/images/xaml-window-light.png",
       "kind": "capture",
-      "sha256": "a63a9b7192822770be64563308619d2be923f34876830f8558f4e0367bc2c249",
-      "provenance": "Side-by-side review retained the published state. Differences are attributable to capture accent, framing, shadows or animation timing.",
+      "sha256": "972f0ea5ec76d20ad06ed2942ac44fff3379abe4f6f4aca523441e893f59f590",
+      "provenance": "Reviewed live WPF capture imported in website commit 91930ae. Updates the checked glyph to the current library. The capture window was widened to 900 DIPs so the preview shows the full sample.",
       "theme": "light",
       "state": "default",
       "mode": "WpfRender",
@@ -1779,10 +1779,10 @@
         "Fluence.Wpf/Themes/Generic.xaml",
         "Fluence.Wpf/Themes/Typography/Typography.xaml"
       ],
-      "checkedVisualInputSha256": "a5985cfa30d23e5e0310b269f2e460b9300e771e47e19af839ba66964e8fb94b",
-      "pngSha256": "a63a9b7192822770be64563308619d2be923f34876830f8558f4e0367bc2c249",
-      "decodedPixelSha256": "06355ecd8fcf606b3308423808d0f1f61033c4b4afd4fb419b3aa98aebeb1d84",
-      "decision": "visually-unchanged"
+      "checkedVisualInputSha256": "a907d6dd15fd9022b388c39607f2671aaa7110c15b4bf90f089cefd1dc5913f6",
+      "pngSha256": "972f0ea5ec76d20ad06ed2942ac44fff3379abe4f6f4aca523441e893f59f590",
+      "decodedPixelSha256": "0669f5020b838e24565f0f39b184b5380692ce04e29f58b0fc9fa27e181927df",
+      "decision": "material-change"
     },
     {
       "path": "docs/powershell/reference/Close-FluenceProgress.mdx",
@@ -1823,7 +1823,7 @@
     {
       "path": "docs/powershell/reference/README.md",
       "kind": "reference",
-      "sha256": "3c05ffea09a8535162881af893d7b40b623b4f8ab2b8318fa96912475f3cfd10",
+      "sha256": "201ac978b399f700441ce3e7d60a174f90c158e89b230240679d912bbe63cc3c",
       "provenance": "source-generated"
     },
     {
@@ -13601,13 +13601,13 @@
     {
       "path": "docs/theming.md",
       "kind": "reference",
-      "sha256": "a06bc3b6a93c60028ef01e66968ef0d2b5ec39aec6ddf3c424e8ffbfce6e90c5",
+      "sha256": "0d0620f88fe164eb8649033d98e4b0934c08951fb41812fe7f1dfbeba8c7085f",
       "provenance": "source-generated"
     },
     {
       "path": "docs/winui-parity.md",
       "kind": "reference",
-      "sha256": "1e8fc1d87b39d42bc187dcdb8c5e690cd40e09d156c53480b33a5583196f6caa",
+      "sha256": "7617839ef648d4a30497eb1b0080ca609b28169d56206da9e5c71a695f59f31e",
       "provenance": "source-generated"
     }
   ]

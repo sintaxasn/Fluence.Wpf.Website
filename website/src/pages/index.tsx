@@ -8,10 +8,10 @@ import statusDark from '@site/../docs/screenshots/gallery/status-dark.png';
 import styles from './index.module.css';
 
 const benefits = [
-  {title: 'Controls for everyday work', description: 'Build forms, navigation, dialogs, and feedback with Fluent styled WPF controls.'},
-  {title: 'One theme across the app', description: 'Use light, dark, or high contrast, with the Windows accent or a custom color.'},
-  {title: 'Windows that fit the system', description: 'Add a Fluent title bar and request Mica or Acrylic where Windows supports it.'},
-  {title: 'WPF across three targets', description: 'Use the same library on .NET Framework 4.7.2, .NET 8 for Windows, or .NET 10 for Windows.'},
+  {title: 'Controls for forms and navigation', description: 'Build a form with pickers and validation, or add tabs, navigation, and dialogs to an existing window.'},
+  {title: 'Light, dark, and high contrast', description: 'Follow the Windows accent or choose your own color. Change the theme while the app is open.'},
+  {title: 'Title bars and backdrops', description: 'Add your own content to the title bar. Request Mica or Acrylic on Windows versions that support it.'},
+  {title: 'Supported .NET versions', description: 'Use Fluence.Wpf on .NET Framework 4.7.2 or .NET 10 for Windows.'},
 ];
 
 function Arrow() {
@@ -95,7 +95,7 @@ export default function Home() {
   }, []);
 
   return (
-    <Layout title="Fluence.Wpf" description="Fluence.Wpf brings native Windows 11-style (Fluent) windows and controls - including automatic light / dark mode and customisable accent colors - without requiring you to rewrite your app for WinUI or upgrade to the latest .NET release. Fluent controls, themes, and window chrome for WPF, plus a companion PowerShell module for dialogs and windows.">
+    <Layout title="Fluence.Wpf" description="Windows 11-style controls, automatic light and dark themes, and custom accent colors for WPF. The PowerShell module adds dialogs and windows to scripts.">
       <main ref={pageRef} className={styles.page}>
         <section className={styles.hero} aria-labelledby="hero-title">
           <div className={styles.heroLogoBanner}>
@@ -125,12 +125,11 @@ export default function Home() {
         <section className={styles.benefits} aria-labelledby="benefits-title" data-reveal="section">
           <div className={styles.contentWidth}>
             <div className={styles.benefitsHeading}>
-              <div><span className={styles.kicker}>WHAT YOU CAN BUILD</span><Heading as="h2" id="benefits-title">Modern user experiences.</Heading></div>
-              <p>Modernize your existing WPF application in record time, or start new ones with over 60 different control types.</p>            </div>
+              <Heading as="h2" id="benefits-title">Update an existing WPF app</Heading>
+              <p>Keep your XAML, bindings, and commands. Choose from over 60 controls when adding to an existing app or starting a new one.</p>            </div>
             <div className={styles.benefitGrid}>
-              {benefits.map((benefit, index) => (
+              {benefits.map((benefit) => (
                 <article className={styles.benefitCard} key={benefit.title}>
-                  <span className={styles.benefitNumber}>{String(index + 1).padStart(2, '0')}</span>
                   <Heading as="h3">{benefit.title}</Heading>
                   <p>{benefit.description}</p>
                 </article>
@@ -141,20 +140,19 @@ export default function Home() {
         </section>
         <section className={styles.paths} aria-labelledby="paths-title" data-reveal="section">
           <div className={styles.contentWidth}>
-            <span className={styles.kicker}>DIVE INTO DOCUMENTATION</span>
-            <Heading as="h2" id="paths-title">Pick a path to get started.</Heading>
+            <Heading as="h2" id="paths-title">Get started</Heading>
             <div className={styles.pathGrid}>
               <article className={styles.pathCard}>
                 <span className={styles.pathLabel}>C# LIBRARY</span>
                 <Heading as="h3">Build a Fluent WPF window</Heading>
-                <p>Set up the theme, open a window, and add your first controls in the basic walkthrough.</p>
-                <Link className={styles.textLink} to="/docs/csharp/usage">Follow the C# walkthrough <Arrow /></Link>
+                <p>Apply a theme before opening your first window, then add controls in XAML.</p>
+                <Link className={styles.textLink} to="/docs/csharp/usage">Open the C# walkthrough <Arrow /></Link>
               </article>
               <article className={styles.pathCard}>
                 <span className={styles.pathLabel}>POWERSHELL MODULE</span>
                 <Heading as="h3">Show a dialog from a script</Heading>
                 <p>Import the module, show a message, and read validated input from a form.</p>
-                <Link className={styles.textLink} to="/docs/powershell/usage">Follow the PowerShell guide <Arrow /></Link>
+                <Link className={styles.textLink} to="/docs/powershell/usage">Open the PowerShell guide <Arrow /></Link>
               </article>
             </div>
           </div>

@@ -1,10 +1,10 @@
 ﻿# Running the Gallery
 
-The Fluence.Wpf Gallery is the quickest way to inspect controls, theme states, and working XAML and C# examples. Its pages demonstrate window chrome, navigation, inputs, dialogs, and layout. The [control catalog](../controls.md) links individual examples.
+Run the Fluence.Wpf Gallery to try controls in different themes and read the XAML and C# behind each example. It covers window chrome, navigation, inputs, dialogs, and layout. Find a specific example through the [control catalog](../controls.md).
 
 ## Download a release
 
-Open [Fluence.Wpf releases](https://github.com/sintaxasn/Fluence.Wpf/releases) and choose a release with a Gallery ZIP whose name starts with `Fluence.Wpf.Demo-v`. Check the target framework in the asset name, extract the ZIP, and run the Gallery executable. Use the runtime requirements and instructions for the selected release.
+Pick a [Fluence.Wpf release](https://github.com/sintaxasn/Fluence.Wpf/releases) with a ZIP that starts with `Fluence.Wpf.Demo-v`. Choose the target framework in the filename that matches your runtime. Follow that release's runtime requirements, extract the ZIP, and run the Gallery executable.
 
 ## Build from source
 
@@ -17,7 +17,7 @@ dotnet build Fluence.Wpf.Demo/Fluence.Wpf.Demo.csproj -c Release -f net10.0-wind
 dotnet run --project Fluence.Wpf.Demo/Fluence.Wpf.Demo.csproj -c Release -f net10.0-windows10.0.26100.0
 ```
 
-The Gallery also targets `net472`; select that target if you are developing with .NET Framework 4.7.2. Its project source is in [`Fluence.Wpf.Demo`](../../Fluence.Wpf.Demo/). Browse the page XAML and code-behind beside the running example, or follow the source links on a control guide. Build and run the app on Windows, where WPF and the Windows visual effects are available.
+If you're developing for .NET Framework 4.7.2, build the Gallery with `net472`. You can read the page XAML and code-behind in [`Fluence.Wpf.Demo`](../../Fluence.Wpf.Demo/) while you try the controls, or open the source links in each guide. Use Windows to build and run the Gallery with WPF and the native visual effects.
 
 The home page uses a themed Fluence illustration with acrylic in the featured row above the solid control catalog. High Contrast uses solid surfaces.
 

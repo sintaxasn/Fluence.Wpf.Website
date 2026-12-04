@@ -1,12 +1,12 @@
 ﻿# Install Fluence.Wpf in a project
 
-Fluence.Wpf is published on [nuget.org](https://www.nuget.org/packages/Fluence.Wpf) with the package ID `Fluence.Wpf`. Add the latest stable release to your WPF application project:
+Add the latest stable `Fluence.Wpf` package from [nuget.org](https://www.nuget.org/packages/Fluence.Wpf) to your WPF app project.
 
 ```powershell
 dotnet package add Fluence.Wpf --project YourApp.csproj
 ```
 
-The `dotnet package add` form uses the .NET 10 SDK. With the .NET 9 SDK or earlier, use `dotnet add YourApp.csproj package Fluence.Wpf`. Add `--version <version>` to either command to pin a specific release. See the [Microsoft CLI reference](https://learn.microsoft.com/dotnet/core/tools/dotnet-package-add).
+Use `dotnet package add` with the .NET 10 SDK. With the .NET 9 SDK or earlier, use `dotnet add YourApp.csproj package Fluence.Wpf`. Add `--version <version>` to either command to pin a release. See the [Microsoft CLI reference](https://learn.microsoft.com/dotnet/core/tools/dotnet-package-add).
 
 In Visual Studio, open **Manage NuGet Packages** for the WPF project, search for **Fluence.Wpf**, choose a version, and install. In Package Manager Console:
 
@@ -18,7 +18,7 @@ After adding the package, [build a first app](usage.md).
 
 ## Use a source checkout
 
-To build against unreleased changes, clone the [Fluence.Wpf library repository](https://github.com/sintaxasn/Fluence.Wpf) separately from this website. Run the commands in the next two sections from the library checkout root, with `$appProject` set to the actual path of your WPF application's `.csproj` file. If you already have the library checkout, use it instead of cloning again.
+To try unreleased changes, work from a checkout of the [Fluence.Wpf library repository](https://github.com/sintaxasn/Fluence.Wpf). Run the project reference or packing commands below from the library checkout root. Set `$appProject` to the path of your WPF app's `.csproj`.
 
 ```powershell
 git clone https://github.com/sintaxasn/Fluence.Wpf.git
@@ -46,7 +46,7 @@ dotnet add $appProject package Fluence.Wpf --version $version --no-restore
 dotnet restore $appProject --source $packageSource --source https://api.nuget.org/v3/index.json
 ```
 
-The Fluence package comes from the local output directory. The additional source lets NuGet resolve its package dependencies; use your configured dependency feed instead if required by your environment.
+NuGet reads the Fluence package from the local output directory and uses the additional feed to resolve dependencies. If your environment requires a specific dependency feed, use that feed in the command.
 
 ## Initialize resources
 

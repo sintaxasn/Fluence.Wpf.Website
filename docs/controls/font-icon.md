@@ -2,9 +2,7 @@
 
 ## Description
 
-FontIcon displays a symbol from the Segoe Fluent icon font.
-
-Use it for compact action or navigation icons that use the Segoe Fluent font.
+Use `FontIcon` to show a Segoe Fluent symbol next to an action or navigation item.
 
 | Light | Dark |
 | --- | --- |
