@@ -231,7 +231,7 @@ export default function FeaturesPage() {
         <header className={styles.header}>
           <div className={styles.contentWidth}>
             <Heading as="h1">Features</Heading>
-            <p>See the controls in a running WPF window, then watch what changes when you switch themes, accents, or backdrops. The PowerShell example loads a window from XAML.</p>
+            <p>See the controls in a running WPF window, then watch what changes when you switch themes, accents, or backdrops. Feature clips use captured states with transitions added for presentation. The PowerShell example loads a window from XAML.</p>
           </div>
         </header>
         <div className={styles.groupList}>
