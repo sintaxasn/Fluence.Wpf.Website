@@ -19,7 +19,7 @@ dotnet run --project Fluence.Wpf.Demo/Fluence.Wpf.Demo.csproj -c Release -f net1
 
 If you're developing for .NET Framework 4.7.2, build the Gallery with `net472`. You can read the page XAML and code-behind in [`Fluence.Wpf.Demo`](../../Fluence.Wpf.Demo/) while you try the controls, or open the source links in each guide. Use Windows to build and run the Gallery with WPF and the native visual effects.
 
-The home page uses a themed Fluence illustration with acrylic in the featured row above the solid control catalog. High Contrast uses solid surfaces.
+The home page shows the Fluence lockup for the current theme, the supported frameworks, and the control catalog. High Contrast replaces the lockup artwork with text.
 
 ![Gallery home in light mode](../screenshots/gallery/home-light.png)
 
@@ -27,7 +27,9 @@ The home page uses a themed Fluence illustration with acrylic in the featured ro
 
 ## Compare acrylic material
 
-Open **Acrylic** to compare the fixed direct brush with a host that follows a theme recipe. Switch between Default and Base or force the solid fallback. The popup sample shows the solid fallback when the source lives in the main window. [AcrylicElement guide](../controls/acrylic-element.md)
+Open **Acrylic** to compare a Default host that follows the current theme with custom tint and luminosity examples. Change the tint, opacity, or fallback color, and preview the custom material's solid fallback. [AcrylicElement guide](../controls/acrylic-element.md)
+
+The Acrylic route images in the [screenshot manifest](../screenshots/gallery/manifest.json) show the previous Gallery layout.
 
 Open **Colors > Background** to compare the Default and Base recipes in **Acrylic Background** and **Accent Acrylic Background**. Choose a different accent in **Settings** to see the accent recipes update. The adjacent swatches show the solid paint tokens.
 

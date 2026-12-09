@@ -32,14 +32,14 @@ The [Controls Tour script](https://github.com/sintaxasn/Fluence.Wpf/blob/main/Fl
 | Status | Progress states, InfoBar severities, count, dot, and icon badges, and profile pictures. |
 | Surfaces | ContentDialog with Save, Discard, and Cancel actions; TeachingTip; Expander; borders; TitleBar; and FlyoutPresenter. |
 | Layout | DockPanel, StackPanel, separators, SmoothScrollViewer with themed scrollbar, icons, Image, typography, and all four Card styles. |
-| Acrylic | Moving source colors and a solid fallback switch for an in-app acrylic surface. |
+| Acrylic | Default, custom tint, and luminosity surfaces with moving source colors and a solid fallback switch. |
 | Workflows | Workspace details, loading placeholders, a budget range, date and color choices, segmented views, a persistent split pane, a preview carousel, and keyboard-scoped commands. |
 | Editing | Rich text notes, recipient tokens, tab reordering, image cropping, metadata actions, and a finite animated status icon. |
 | Panels | Wrap and staggered layouts, relative positioning, a resizeable preview, and a virtualized uniform grid with 10,000 items. |
 
 `Show-FluenceDialog` is usually enough when the built-in prompts collect the values your script needs. Use `Show-FluenceWindow` to lay out your own controls or handle their events. The [Windows from XAML guide](how-to/windows-from-xaml.md) walks through loading a custom window.
 
-On **Acrylic**, select **Move source colors** to see the backdrop change and **Use solid fallback** to switch it to an opaque fill. The current mode appears beside the sample. The Acrylic captures show the solid fallback selected. [Add in-app acrylic to a custom window](how-to/windows-from-xaml.md#add-an-in-app-acrylic-surface)
+On **Acrylic**, compare the Default, custom tint, and luminosity surfaces. Change the tint and fallback colors or the opacity sliders, select **Move source colors** to change the Default backdrop, and select **Use solid fallback** to compare opaque fills. The mode indicator reports the Default surface. The Acrylic captures below show solid fallback selected. [Add in-app acrylic to a custom window](how-to/windows-from-xaml.md#add-an-in-app-acrylic-surface)
 
 ### Tour appearance by category
 

@@ -136,7 +136,7 @@ See the [theme resource reference](../theming.md) and [theme pipeline](../explan
 
 ## Gallery appearance examples
 
-The Gallery home page uses the system accent in both screenshots. Controls resolve that accent through the shared resources.
+The Gallery home screenshots show the themed lockup and control catalog. The button examples resolve the system accent through the shared resources.
 
 ![Fluence gallery home using the light theme](../screenshots/gallery/home-light.png)
 
