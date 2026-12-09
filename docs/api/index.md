@@ -25,7 +25,12 @@ Default control templates live in `Themes/Controls/` and are merged by `Themes/G
 
 ## Namespaces
 
-- [Fluence.Wpf](Fluence.Wpf/index.md) (56 types)
+- [Fluence.Wpf](Fluence.Wpf/index.md) (63 types)
 - [Fluence.Wpf.Automation](Fluence.Wpf.Automation/index.md) (28 types)
-- [Fluence.Wpf.Controls](Fluence.Wpf.Controls/index.md) (70 types)
-- [Fluence.Wpf.Markup](Fluence.Wpf.Markup/index.md) (4 types)
+- [Fluence.Wpf.Collections](Fluence.Wpf.Collections/index.md) (3 types)
+- [Fluence.Wpf.Commands](Fluence.Wpf.Commands/index.md) (2 types)
+- [Fluence.Wpf.Controls](Fluence.Wpf.Controls/index.md) (102 types)
+- [Fluence.Wpf.Converters](Fluence.Wpf.Converters/index.md) (3 types)
+- [Fluence.Wpf.Helpers](Fluence.Wpf.Helpers/index.md) (1 types)
+- [Fluence.Wpf.Icons](Fluence.Wpf.Icons/index.md) (6 types)
+- [Fluence.Wpf.Markup](Fluence.Wpf.Markup/index.md) (5 types)

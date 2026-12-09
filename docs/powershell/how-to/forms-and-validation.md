@@ -33,8 +33,6 @@ if ($result.Connect)
 
 Prompt and button names must be unique without regard to case. `Cancelled`, `TimedOut`, and `PSTypeName` are reserved. A bare string prompt creates a text field with a generated `Input_` name, so use `New-FluencePrompt -Name` when scripts need the value.
 
-The form dialog is available in both captured themes.
-
 ![Form dialog in light mode](../images/dialog-form-light.png)
 
 ![Form dialog in dark mode](../images/dialog-form-dark.png)
@@ -50,7 +48,7 @@ $prompts = @(
 )
 ```
 
-`-ValidatePattern` allows an empty value. Pair it with `-ValidateNotEmpty` to require one. A custom validator passes when its last output is truthy; an exception fails validation. On MTA hosts its scriptblock is recreated on the UI runspace, so keep it self-contained.
+Pair `-ValidatePattern` with `-ValidateNotEmpty` if the field is required. The pattern check alone accepts an empty value. A custom validator passes if its last output is truthy. Throwing an exception fails validation. On an MTA host, the module recreates the validator’s scriptblock in the UI runspace, so keep it self-contained.
 
 ## Offer choices and lists
 
@@ -73,13 +71,9 @@ if ($null -eq $features)
 
 The list command returns `$null` on cancel or timeout. An OK response requires at least one selection.
 
-The standalone list selection dialog is shown in both themes.
-
 ![List selection dialog in light mode](../images/list-selection-light.png)
 
 ![List selection dialog in dark mode](../images/list-selection-dark.png)
-
-This capture shows multiple selected items.
 
 ![List selection dialog with multiple selections in dark mode](../images/list-selection-multiple-dark.png)
 

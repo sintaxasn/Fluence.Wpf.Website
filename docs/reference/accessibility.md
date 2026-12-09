@@ -1,14 +1,12 @@
 ﻿# Accessibility
 
-Fluence.Wpf controls follow WPF keyboard, focus, and UI Automation patterns where their base control supplies them. Custom controls add peers in `Fluence.Wpf.Automation` for their own behavior. The Gallery's Accessibility page exercises focus order, high contrast, automation, and right-to-left layout.
+Fluence.Wpf inherits keyboard, focus, and UI Automation behavior where the WPF base control provides it. Custom controls expose their own behavior through peers in `Fluence.Wpf.Automation`. Open the Gallery's Accessibility page to try focus order, High Contrast, automation, and right-to-left layout.
 
 ![Gallery accessibility page in light mode](../screenshots/gallery/accessibility-light.png)
 
 ![Gallery accessibility page in dark mode](../screenshots/gallery/accessibility-dark.png)
 
 ## Provide names and keyboard paths
-
-Use this checklist when building an application:
 
 - Give icon-only and otherwise unlabeled controls an accessible name with `AutomationProperties.Name`. Check that the name describes the action rather than the icon.
 - Check the Tab order and complete each task using a keyboard. Include custom content in title bars, navigation panes, dialogs, and flyouts.
@@ -28,7 +26,7 @@ For example, give an icon-only button a name:
 
 ## Check custom controls
 
-The following custom peers are defined in [`Fluence.Wpf.Automation`](https://github.com/sintaxasn/Fluence.Wpf/tree/main/Fluence.Wpf/Automation). The peer is created by its owning control; inherited WPF automation behavior may also apply. Consult the peer and its XML comments for its exact provider and pattern behavior.
+Each control creates its peer, and it may also inherit WPF automation behavior. The peer implementations and their XML comments document the providers and patterns they expose. [Fluence.Wpf.Automation](https://github.com/sintaxasn/Fluence.Wpf/tree/main/Fluence.Wpf/Automation)
 
 | Control | Custom automation peer |
 | --- | --- |
@@ -65,4 +63,4 @@ The [automation peer tests](../../Fluence.Wpf.Tests/Control/Rules/AutomationPeer
 
 ## Test appearance as well as events
 
-The theme engine republishes High Contrast brushes from Windows system colors. Verify your own controls and overrides in each theme as well as with keyboard navigation and a screen reader. The [Gallery](../../Fluence.Wpf.Demo/README.md) provides a visual starting point.
+High Contrast brushes update from Windows system colors. Try your own controls and overrides in each theme, then use the keyboard and a screen reader to check interaction. Use the [Gallery](../../Fluence.Wpf.Demo/README.md) as a visual reference.

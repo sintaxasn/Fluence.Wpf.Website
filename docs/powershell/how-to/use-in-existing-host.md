@@ -1,6 +1,6 @@
 ﻿# Use Fluence from an existing PowerShell host
 
-Use this guide when a script runs inside another WPF application or PowerShell host. The module can use an existing WPF application only when the Fluence command runs on that application's dispatcher thread.
+If your script runs inside a host that already has a WPF application, call Fluence on that application’s dispatcher thread. Check the calling thread before opening a window.
 
 ## Import the module
 
@@ -13,7 +13,7 @@ Import-Module Fluence.Wpf.PowerShell
 Import-Module (Join-Path $PSScriptRoot 'Fluence.Wpf.PowerShell/Fluence.Wpf.PowerShell.psd1')
 ```
 
-Windows PowerShell 5.1 uses the `net472` library build. PowerShell 7.4 or later uses `net8.0-windows10.0.26100.0`.
+Windows PowerShell 5.1 uses the `net472` library build. PowerShell 7.6 or later uses `net10.0-windows10.0.26100.0`.
 
 <span id="understand-which-thread-displays-the-window"></span>
 
@@ -77,7 +77,7 @@ A timeout handles an interactive session where nobody responds. See [dialog and 
 
 ## Clean up an application you own
 
-If a standalone script owns the WPF application and has finished every UI operation, call `[System.Windows.Application]::Current.Dispatcher.InvokeShutdown()` on its dispatcher thread. This is terminal cleanup: do not open another WPF window in that process afterward. An embedded script must leave shutdown to its host.
+If your standalone script owns the WPF application, wait until the last UI operation finishes. Then call `[System.Windows.Application]::Current.Dispatcher.InvokeShutdown()` on that dispatcher thread. Do not open another WPF window in that process afterward. In an embedded script, leave shutdown to the host.
 
 ## Related guides
 

@@ -67,7 +67,7 @@ Gets or sets the step between the offered minute values (for example 15 offers 0
 public string PlaceholderText { get; set; }
 ```
 
-Gets or sets the placeholder text shown in the field while [SelectedTime](TimePicker.md#api-c44ee1688947) is `null` (for example "Pick a time").
+Gets or sets a prompt to show while [SelectedTime](TimePicker.md#api-c44ee1688947) is `null`. The default empty string displays separate hour and minute labels, with the period in 12-hour mode.
 
 <a id="api-c44ee1688947"></a>
 

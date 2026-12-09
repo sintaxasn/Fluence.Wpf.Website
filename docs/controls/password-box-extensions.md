@@ -4,9 +4,7 @@
 
 ## Description
 
-PasswordBoxExtensions adds Fluent placeholder, reveal, and feedback properties to native PasswordBox. The screenshots show `PasswordBoxExtensions` inside `PasswordBox`.
-
-The images show the styled PasswordBox with its placeholder.
+Use the `PasswordBoxExtensions` attached properties to add a placeholder, a reveal button, or feedback to WPF's `PasswordBox`. The screenshots show the placeholder.
 
 | Light | Dark |
 | --- | --- |

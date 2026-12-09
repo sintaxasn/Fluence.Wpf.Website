@@ -1,10 +1,10 @@
 ﻿# PowerShell architecture
 
-This page explains the design of `Fluence.Wpf.PowerShell`: why the module is shaped the way it is and what that means when you use it. For task instructions, see the [walkthroughs](README.md#walkthroughs).
+The module runs in your PowerShell process. That matters when the host already has a WPF application, or when an event handler needs variables from your script. For a runnable example, start with the [walkthroughs](README.md#walkthroughs).
 
 ## One module, two library builds
 
-Windows PowerShell 5.1 runs on the .NET Framework; PowerShell 7 runs on modern .NET. This module requires PowerShell 7.4 or later because its Core build targets .NET 8. A WPF assembly compiled for one does not load in the other, so the module ships two builds of the same library, `lib/net472` and `lib/net8.0-windows10.0.26100.0`, and a loader that picks one by `$PSEdition` at import. The .NET 8 build rolls forward onto the .NET 9 and 10 runtimes that PowerShell 7.5 and 7.6 use, which is why there is no third folder.
+At import, the module uses `$PSEdition` to pick one of its two library builds. Windows PowerShell 5.1 loads the .NET Framework build from `lib/net472`. PowerShell 7.6 and later load the .NET 10 build from `lib/net10.0-windows10.0.26100.0`.
 
 The loader loads the chosen folder's sibling assemblies first and then `Fluence.Wpf.dll`. It deliberately does not hook `AppDomain.AssemblyResolve`: a PowerShell scriptblock used as a resolve handler can be invoked on a thread with no PowerShell context, and the runtime's attempt to build an error record for it re-enters the resolver and overflows the stack. Eager loading has no such failure mode.
 
@@ -12,11 +12,11 @@ If the process already holds a `Fluence.Wpf` assembly, the loader reuses it. The
 
 ## Where the UI thread comes from
 
-WPF wants a single-threaded apartment and one `Application` per process. The module checks the owning dispatcher on each call and chooses an inline STA thread or its own persistent STA runspace.
+WPF needs a single-threaded apartment (STA) and one `Application` per process. The module checks the owning dispatcher on each call and chooses an inline STA thread or its own persistent STA runspace.
 
-**Inline.** The calling thread is STA, which is the default for Windows PowerShell started from a console and for `pwsh`. The module creates the application on that thread the first time it needs one and shows dialogs there. A modal dialog therefore blocks the script, which is the behavior a script expects. The progress window is the exception: it is non-modal and shares your thread, so it repaints only when a module cmdlet runs, which is why `Update-FluenceProgress` also pumps the dispatcher.
+**Inline.** The calling thread is STA, which is the default for Windows PowerShell started from a console and for `pwsh`. The module creates the application on that thread the first time it needs one and shows dialogs there. The script waits for a modal dialog to close. A progress window shares the same thread and lets the script continue. Call `Update-FluenceProgress` during long work so WPF can process pending updates and repaint the window.
 
-**Runspace.** The calling thread is MTA (`pwsh -MTA`, some hosting scenarios). WPF cannot run there, so the module opens one STA runspace, imports itself into it and shows every window on that thread. The runspace is published in `AppDomain` data so a later `Import-Module -Force` in the same process adopts it rather than starting a second UI thread, which WPF would refuse. Because scriptblocks run over there, the `-Initialize`, `-Content` and handler blocks cannot see your functions or variables; the `-Data` hashtable is the channel across. On unload the module closes its progress window and retains an Application-owning runspace for reuse until the process exits.
+**Runspace.** The calling thread is MTA (`pwsh -MTA`, some hosting scenarios). WPF cannot run there, so the module opens one STA runspace, imports itself into it and shows every window on that thread. The runspace is published in `AppDomain` data so a later `Import-Module -Force` in the same process adopts it rather than starting a second UI thread, which WPF would refuse. The `-Initialize`, `-Content`, and handler blocks run in that UI runspace. Pass values through `-Data` because those blocks cannot see the caller’s functions or variables. On unload the module closes its progress window and retains an Application-owning runspace for reuse until the process exits.
 
 For the primary `ConsoleHost` session, the module registers `PowerShell.Exiting` to close progress and shut down its owned secondary dispatcher before PowerShell disposes that runspace. Reimporting or removing the module does not end the application. A child runspace, a pushed session, or a custom host does not receive this terminal cleanup hook, because closing one of those sessions need not mean the process is ending. The engine event also does not cover forced process termination or closing the terminal window.
 
@@ -24,23 +24,25 @@ An inline STA dispatcher belongs to the caller. For terminal cleanup and host re
 
 **Existing application.** A host application can be reused when the calling PowerShell runspace executes on its dispatcher thread. An application on another foreign thread is rejected with an actionable error. Passing a PowerShell delegate to that dispatcher would not establish a PowerShell execution context, so the module does not attempt it.
 
-Closures on a separate UI runspace and pumping on the inline thread follow different rules; the how-to guides call those out.
-
 ## Theme seeding and the three slots
 
 The library publishes theme resources in application dictionaries. See [Theme resources](../theming.md) for the dictionary slots.
 
-This is why the module creates the application before it applies a theme, applies a theme before it shows anything, and never merges a dictionary itself. `-Theme`, `-Backdrop`, and `-Accent` on one dialog set process state that later dialogs inherit. `Set-FluenceTheme` can change windows that are already open through dynamic resources. A dialog applies an appearance option only when you pass it, so it does not undo an earlier `Set-FluenceTheme` or `Set-FluenceAccent`. The first Fluence call seeds `Auto`, `Mica`, and the system accent; the flag recording that lives in an AppDomain data slot shared with the UI runspace on an MTA host.
+The module creates the WPF application and asks the library to apply a theme before opening the first window. The library handles the dictionary merges. The first Fluence call sets `Auto`, `Mica`, and the system accent, and records that setup in an AppDomain data slot shared with the MTA host’s UI runspace.
+
+When you pass `-Theme`, `-Backdrop`, or `-Accent` to a dialog, later dialogs inherit those settings. Leave an option out to keep the current value, including values set by `Set-FluenceTheme` or `Set-FluenceAccent`. Dynamic resources let `Set-FluenceTheme` update windows that are already open.
 
 ## Why specifications are plain objects
 
-`New-FluencePrompt` and `New-FluenceButton` return `PSCustomObject`s tagged with a `PSTypeName`, not instances of .NET classes, and the dialog result is another `PSCustomObject` whose properties are named after your prompts and buttons. The reasons are practical. A spec built in your runspace has to cross to the UI runspace on an MTA host, and plain objects can be passed by reference to the local UI runspace without defining and loading a custom type in both. A result with one property per prompt name is natural to read (`$result.Server`, `$result.Install`) and cannot be modeled as a fixed class. And a script can build a spec from a hashtable or JSON without calling the constructor cmdlets at all, as long as the shape matches the one in the [reference](reference/result-objects.md).
+`New-FluencePrompt` and `New-FluenceButton` return `PSCustomObject`s tagged with a `PSTypeName`. On an MTA host, the module can pass those objects by reference to the local UI runspace without loading a custom .NET class in both places.
+
+The result is also a `PSCustomObject`. Your prompt and button names determine which properties it has, so you can read values like `$result.Server` and flags like `$result.Install` directly. You can also build a specification from a hashtable or JSON if it matches the shape in the [reference](reference/result-objects.md).
 
 ## Why the module runs in-process
 
-The module could have started a separate process for the UI and talked to it over a pipe. It runs the dialogs in the calling process instead, for three reasons. A host calling from its WPF dispatcher can share its application and theme with the module; a second process could not share them. A prompt specification carries live values, including `-ValidateScript` scriptblocks that run against the entered input, which a process boundary would complicate. And the failure mode of an in-process dialog is an exception the script can catch, rather than an orphaned window.
+Running dialogs in the caller’s process lets the module share an application and theme when the host calls from its WPF dispatcher. A prompt can carry a live `-ValidateScript` block that runs against the entered value. If the dialog fails, the caller can catch the exception in the same script.
 
-The cost is the threading model above and the single-assembly rule: the process decides which library is loaded, not the module.
+The trade-off is that calls have to follow the dispatcher rules above, and the host can already have a copy of the library loaded. In that case the module uses the host’s copy.
 
 <span id="why-the-module-is-not-in-the-solution"></span>
 

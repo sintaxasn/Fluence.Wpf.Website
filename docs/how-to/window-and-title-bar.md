@@ -1,10 +1,10 @@
 ﻿# Configure a window and title bar
 
-This standalone window shows how to put controls in a `FluenceWindow` title bar and respond to its requests. It has a back button, a pane toggle button, and a search box in the chrome. Start with the [Basic walkthrough](../csharp/usage.md), then replace the window content and code-behind with the examples below. Replace `MyApp` with your project namespace.
+Add a Back button, pane toggle, and search box to the title bar of the window from the [Basic walkthrough](../csharp/usage.md). Use your project namespace in place of `MyApp`.
 
 ## Declare the window
 
-Set `ExtendsContentIntoTitleBar="True"` on the tutorial window and replace its content with these title-bar and content elements. The [standalone sample](https://github.com/sintaxasn/Fluence.Wpf.Website/blob/main/samples/Fluence.Wpf.Docs.Walkthroughs/WindowAndTitleBarWindow.xaml) contains the complete window.
+Set `ExtendsContentIntoTitleBar="True"` on your window. Replace its content with the title bar and document panel below. See the [standalone sample](https://github.com/sintaxasn/Fluence.Wpf.Website/blob/main/samples/Fluence.Wpf.Docs.Walkthroughs/WindowAndTitleBarWindow.xaml) for the full window.
 
 ~~~xml
 <fluence:FluenceWindow.TitleBar>
@@ -29,7 +29,7 @@ Set `ExtendsContentIntoTitleBar="True"` on the tutorial window and replace its c
 
 ## Wire the interaction
 
-[WindowAndTitleBarWindow.xaml.cs](https://github.com/sintaxasn/Fluence.Wpf.Website/blob/main/samples/Fluence.Wpf.Docs.Walkthroughs/WindowAndTitleBarWindow.xaml.cs) contains the code-behind. Replace `MainWindow.xaml.cs` with the following code and use the same namespace as your XAML.
+Put the handlers into `MainWindow.xaml.cs` with the namespace from your XAML. The standalone sample uses [WindowAndTitleBarWindow.xaml.cs](https://github.com/sintaxasn/Fluence.Wpf.Website/blob/main/samples/Fluence.Wpf.Docs.Walkthroughs/WindowAndTitleBarWindow.xaml.cs).
 
 ~~~csharp
 using System.Windows;
@@ -67,11 +67,11 @@ namespace MyApp
 }
 ~~~
 
-`TitleSearch` is placed in `TitleBar.CustomContent`. `WindowChrome.IsHitTestVisibleInChrome="True"` lets the text box receive input even though it sits in the draggable title area. `fluence:StackPanel` spaces the window content without margins on each child. The constructor handles `BackRequested` by returning to the document list and `PaneToggleRequested` by showing or hiding it. Selecting **Search documents** reads the search box and updates `DocumentStatus`; it does not open a file.
+Put `TitleSearch` in `TitleBar.CustomContent` and set `WindowChrome.IsHitTestVisibleInChrome="True"` so the search box receives input in the draggable area. `fluence:StackPanel` handles spacing between the controls.
+
+Select **Search documents** to display the query in `DocumentStatus`. The search is a text-only demo. The `BackRequested` handler returns to the document list. The `PaneToggleRequested` handler shows or hides it.
 
 ## See the result
-
-The screenshots show the standalone sample, which uses the same controls with its own window shell.
 
 ![Configure a window and title bar in light mode](../screenshots/tutorials/window-and-title-bar-light.png)
 

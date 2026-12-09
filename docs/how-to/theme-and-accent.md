@@ -1,10 +1,10 @@
 ﻿# Change theme, accent and backdrop
 
-This standalone window lets you change the application theme and accent, then toggle this window's backdrop. Its buttons make the difference between application resources and a window property visible. Start with the [Basic walkthrough](../csharp/usage.md), then replace the window content and code-behind with the examples below. Replace `MyApp` with your project namespace.
+Theme and accent settings update shared application resources. The backdrop button changes a property on just this window. To try all three, start with the [Basic walkthrough](../csharp/usage.md) and use your project namespace in place of `MyApp`.
 
 ## Declare the window
 
-Replace the existing content inside the `FluenceWindow` from the tutorial with the following layout. The standalone [ThemeAndAccentWindow.xaml](https://github.com/sintaxasn/Fluence.Wpf.Website/blob/main/samples/Fluence.Wpf.Docs.Walkthroughs/ThemeAndAccentWindow.xaml) contains the complete sample.
+Replace the contents of the tutorial window with the controls below. The complete window is in [ThemeAndAccentWindow.xaml](https://github.com/sintaxasn/Fluence.Wpf.Website/blob/main/samples/Fluence.Wpf.Docs.Walkthroughs/ThemeAndAccentWindow.xaml).
 
 ~~~xml
 <fluence:StackPanel Width="460" HorizontalAlignment="Center" VerticalAlignment="Center" Spacing="16">
@@ -26,7 +26,7 @@ Replace the existing content inside the `FluenceWindow` from the tutorial with t
 
 ## Wire the interaction
 
-[ThemeAndAccentWindow.xaml.cs](https://github.com/sintaxasn/Fluence.Wpf.Website/blob/main/samples/Fluence.Wpf.Docs.Walkthroughs/ThemeAndAccentWindow.xaml.cs) contains the code-behind. Replace `MainWindow.xaml.cs` with the following code and use the same namespace as your XAML.
+Use these handlers in `MainWindow.xaml.cs` with the namespace from your XAML. See [ThemeAndAccentWindow.xaml.cs](https://github.com/sintaxasn/Fluence.Wpf.Website/blob/main/samples/Fluence.Wpf.Docs.Walkthroughs/ThemeAndAccentWindow.xaml.cs) for the standalone sample.
 
 ~~~csharp
 using System.Windows;
@@ -85,7 +85,9 @@ namespace MyApp
 }
 ~~~
 
-`fluence:StackPanel` provides a 16-pixel gap between the controls and button rows. The Light, Dark, and System handlers call `ApplicationThemeManager.Apply`. The System handler also returns to the Windows accent with `ApplySystemAccent`; the blue and purple buttons pin a custom accent. Their `Appearance="Accent"` makes the active accent visible on both buttons as it changes. `Backdrop_Click` changes this window's `SystemBackdropType` between `Mica` and `None`. `ApplicationThemeManager.Apply` also accepts an optional backdrop argument; this example changes the window property directly.
+`fluence:StackPanel` leaves 16 device-independent pixels between the controls and button rows. Light, Dark, and System call `ApplicationThemeManager.Apply`. Choose blue or purple to pin an accent. Both buttons show the current color because they use `Appearance="Accent"`. Choose System to return to the Windows accent through `ApplySystemAccent`.
+
+`Backdrop_Click` switches this window's `SystemBackdropType` between `Mica` and `None`. You can also pass a backdrop when you call `ApplicationThemeManager.Apply`.
 
 ## Pin a brand accent
 
@@ -126,8 +128,6 @@ Put application-specific values in a `ThemeDictionary` and consume them with `Dy
 
 ## See the result
 
-The screenshots show the standalone sample, which uses the same controls with its own window shell.
-
 ![Change theme, accent and backdrop in light mode](../screenshots/tutorials/theme-and-accent-light.png)
 
 ![Change theme, accent and backdrop in dark mode](../screenshots/tutorials/theme-and-accent-dark.png)
@@ -136,13 +136,13 @@ See the [theme resource reference](../theming.md) and [theme pipeline](../explan
 
 ## Gallery appearance examples
 
-These captures demonstrate the gallery's light and dark appearance. They show the system accent in the captured environment; the controls use the shared accent resources described above.
+The Gallery home screenshots show the themed lockup and control catalog. The button examples resolve the system accent through the shared resources.
 
 ![Fluence gallery home using the light theme](../screenshots/gallery/home-light.png)
 
 ![Fluence gallery home using the dark theme](../screenshots/gallery/home-dark.png)
 
-The button samples also show themed control surfaces and accent styling:
+Compare the button surfaces and accent shades in Light and Dark.
 
 ![Gallery button examples using the light theme](../screenshots/gallery/buttons-light.png)
 

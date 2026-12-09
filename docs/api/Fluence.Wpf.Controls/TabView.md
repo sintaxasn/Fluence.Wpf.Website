@@ -15,7 +15,7 @@ A `TabControl` aligned with the WinUI 3 TabView: per-tab close buttons, a traili
 
 
 
-Listen to [AddTabButtonClick](TabView.md#api-1644932d5df8) to create new tabs and to [TabCloseRequested](TabView.md#api-a9b5ddee74ed) to remove a tab; this control does not itself mutate the items collection so applications remain in full control of their data model.
+Listen to [AddTabButtonClick](TabView.md#api-1644932d5df8) to create new tabs and to [TabCloseRequested](TabView.md#api-a9b5ddee74ed) to remove a tab. An item move is available only after enabling [CanReorderTabs](TabView.md#api-285188855c2b).
 
 
 
@@ -38,6 +38,26 @@ public TabView()
 Initializes a new instance of the [TabView](TabView.md) class and subscribes to child [CloseRequested](TabViewItem.md#api-be21ac4f070a) events for aggregation.
 
 ## Properties
+
+<a id="api-285188855c2b"></a>
+
+### CanReorderTabs
+
+```csharp
+public bool CanReorderTabs { get; set; }
+```
+
+Gets or sets whether tabs can be reordered by dragging within the header strip or by pressing Control+Shift+Left or Control+Shift+Right on a header.
+
+<a id="api-b9d0997a1db3"></a>
+
+### CanTransferTabs
+
+```csharp
+public bool CanTransferTabs { get; set; }
+```
+
+Gets or sets whether this view can send and receive data tabs through drag and drop.
 
 <a id="api-08cfe6ed2b35"></a>
 
@@ -101,12 +121,82 @@ public override void OnApplyTemplate()
 
 Documentation inherited from the [`TabControl` API](https://learn.microsoft.com/dotnet/api/system.windows.controls.tabcontrol).
 
+<a id="api-265323ee7d1f"></a>
+
+### OnDragLeave
+
+```csharp
+protected override void OnDragLeave(DragEventArgs e)
+```
+
+Documentation inherited from the [`TabControl` API](https://learn.microsoft.com/dotnet/api/system.windows.controls.tabcontrol).
+
+<a id="api-3af847660ba5"></a>
+
+### OnDragOver
+
+```csharp
+protected override void OnDragOver(DragEventArgs e)
+```
+
+Documentation inherited from the [`TabControl` API](https://learn.microsoft.com/dotnet/api/system.windows.controls.tabcontrol).
+
+<a id="api-d37f7b76eb00"></a>
+
+### OnDrop
+
+```csharp
+protected override void OnDrop(DragEventArgs e)
+```
+
+Documentation inherited from the [`TabControl` API](https://learn.microsoft.com/dotnet/api/system.windows.controls.tabcontrol).
+
 <a id="api-6ecf2dcc0628"></a>
 
 ### OnItemsChanged
 
 ```csharp
 protected override void OnItemsChanged(NotifyCollectionChangedEventArgs e)
+```
+
+Documentation inherited from the [`TabControl` API](https://learn.microsoft.com/dotnet/api/system.windows.controls.tabcontrol).
+
+<a id="api-db4c9fe4c53a"></a>
+
+### OnLostMouseCapture
+
+```csharp
+protected override void OnLostMouseCapture(MouseEventArgs e)
+```
+
+Documentation inherited from the [`TabControl` API](https://learn.microsoft.com/dotnet/api/system.windows.controls.tabcontrol).
+
+<a id="api-a69771863909"></a>
+
+### OnPreviewMouseLeftButtonDown
+
+```csharp
+protected override void OnPreviewMouseLeftButtonDown(MouseButtonEventArgs e)
+```
+
+Documentation inherited from the [`TabControl` API](https://learn.microsoft.com/dotnet/api/system.windows.controls.tabcontrol).
+
+<a id="api-daa772c6e0dc"></a>
+
+### OnPreviewMouseLeftButtonUp
+
+```csharp
+protected override void OnPreviewMouseLeftButtonUp(MouseButtonEventArgs e)
+```
+
+Documentation inherited from the [`TabControl` API](https://learn.microsoft.com/dotnet/api/system.windows.controls.tabcontrol).
+
+<a id="api-6838d8fcc96b"></a>
+
+### OnPreviewMouseMove
+
+```csharp
+protected override void OnPreviewMouseMove(MouseEventArgs e)
 ```
 
 Documentation inherited from the [`TabControl` API](https://learn.microsoft.com/dotnet/api/system.windows.controls.tabcontrol).
@@ -131,6 +221,40 @@ protected override void PrepareContainerForItemOverride(DependencyObject element
 
 Documentation inherited from the [`TabControl` API](https://learn.microsoft.com/dotnet/api/system.windows.controls.tabcontrol).
 
+<a id="api-f5b33bdca4f9"></a>
+
+### TryReorderTab
+
+```csharp
+public bool TryReorderTab(int oldIndex, int newIndex)
+```
+
+Requests moving an item to a new index in this tab view.
+
+**Parameter `oldIndex`:** The index of the item to move.
+
+**Parameter `newIndex`:** The item's index in the resulting order.
+
+**Returns:** Whether the move was handled or applied.
+
+<a id="api-09840bf6dde4"></a>
+
+### TryTransferTabTo
+
+```csharp
+public bool TryTransferTabTo(int oldIndex, TabView destination, int newIndex)
+```
+
+Transfers a data item to another opted-in view with a writable, unshaped list.
+
+**Parameter `oldIndex`:** Source index.
+
+**Parameter `destination`:** Destination view.
+
+**Parameter `newIndex`:** Destination insertion index.
+
+**Returns:** True when the item was moved exactly once.
+
 ## Events
 
 <a id="api-1644932d5df8"></a>
@@ -153,9 +277,59 @@ public event EventHandler<TabViewTabCloseRequestedEventArgs> TabCloseRequested
 
 Raised when the user clicks the close (×) button of a [TabViewItem](TabViewItem.md). The event args include the container and the bound item; consumers decide whether to remove it.
 
+<a id="api-d8e87858bb0b"></a>
+
+### TabReorderRequested
+
+```csharp
+public event EventHandler<TabViewTabReorderRequestedEventArgs> TabReorderRequested
+```
+
+Occurs before an item is moved. Set Cancel to reject the move or Handled to manage the source directly. The built-in move supports inline items, observable collections with a native move, and mutable non-notifying list sources when the view is unfiltered, unsorted, and ungrouped.
+
+<a id="api-8546b2a08358"></a>
+
+### TabTearOutRequested
+
+```csharp
+public event EventHandler<TabViewTabTransferRequestedEventArgs>? TabTearOutRequested
+```
+
+Occurs when a data tab is dropped outside a tab strip. The application can create a destination window and call [TryTransferTabTo](TabView.md#api-09840bf6dde4).
+
+<a id="api-6535820666dd"></a>
+
+### TabTransferRequested
+
+```csharp
+public event EventHandler<TabViewTabTransferRequestedEventArgs>? TabTransferRequested
+```
+
+Occurs before a data tab is inserted into this view. Set Cancel to reject it.
+
 ## Dependency property identifiers
 
 Use these identifiers with WPF property APIs. The matching CLR properties appear above when the control exposes them.
+
+<a id="api-2d5940136495"></a>
+
+### CanReorderTabsProperty
+
+```csharp
+public static readonly DependencyProperty CanReorderTabsProperty
+```
+
+Identifies the dependency property that enables tab reordering.
+
+<a id="api-0c7bae5bd3e0"></a>
+
+### CanTransferTabsProperty
+
+```csharp
+public static readonly DependencyProperty CanTransferTabsProperty
+```
+
+Identifies the opt-in property for transferring data tabs between views.
 
 <a id="api-dcf02f97949f"></a>
 
@@ -209,8 +383,20 @@ public static readonly RoutedEvent TabCloseRequestedEvent
 
 Identifies the [TabCloseRequested](TabView.md#api-a9b5ddee74ed) routed event.
 
+<a id="api-3c316563158c"></a>
+
+### TabReorderRequestedEvent
+
+```csharp
+public static readonly RoutedEvent TabReorderRequestedEvent
+```
+
+Identifies the bubbling tab reorder request event.
+
 ## Related types
 
 - [Fluence.Wpf.TabViewCloseButtonOverlayMode](../Fluence.Wpf/TabViewCloseButtonOverlayMode.md)
 - [Fluence.Wpf.TabViewTabCloseRequestedEventArgs](../Fluence.Wpf/TabViewTabCloseRequestedEventArgs.md)
+- [Fluence.Wpf.TabViewTabReorderRequestedEventArgs](../Fluence.Wpf/TabViewTabReorderRequestedEventArgs.md)
+- [Fluence.Wpf.TabViewTabTransferRequestedEventArgs](../Fluence.Wpf/TabViewTabTransferRequestedEventArgs.md)
 - [Fluence.Wpf.TabViewWidthMode](../Fluence.Wpf/TabViewWidthMode.md)

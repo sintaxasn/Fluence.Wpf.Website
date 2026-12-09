@@ -25,7 +25,7 @@ A text input control that shows a light-dismiss list of suggestions while the us
 public AutoSuggestBox()
 ```
 
-Creates a new `AutoSuggestBox` instance.
+Initializes a new instance of the [AutoSuggestBox](AutoSuggestBox.md) class.
 
 ## Properties
 
@@ -58,6 +58,16 @@ public IEnumerable? ItemsSource { get; set; }
 ```
 
 Gets or sets the collection of suggestions shown in the suggestion list. Replace this collection from a [TextChanged](AutoSuggestBox.md#api-e7db91ba4290) handler to filter suggestions as the user types.
+
+<a id="api-9ba368b000d9"></a>
+
+### LookupDelay
+
+```csharp
+public TimeSpan LookupDelay { get; set; }
+```
+
+Gets or sets the quiet interval before [LookupRequested](AutoSuggestBox.md#api-4ca37d1b90c3) is raised for user input. Zero disables the lookup event.
 
 <a id="api-d4894bcaf06e"></a>
 
@@ -173,6 +183,16 @@ Documentation inherited from the [`Control` API](https://learn.microsoft.com/dot
 
 ## Events
 
+<a id="api-4ca37d1b90c3"></a>
+
+### LookupRequested
+
+```csharp
+public event EventHandler<AutoSuggestBoxTextChangedEventArgs>? LookupRequested
+```
+
+Occurs after a quiet interval following user edits. [TextChanged](AutoSuggestBox.md#api-e7db91ba4290) remains synchronous for every edit and commitment.
+
 <a id="api-3eca4afc52ef"></a>
 
 ### QuerySubmitted
@@ -236,6 +256,16 @@ public static readonly DependencyProperty ItemsSourceProperty
 ```
 
 Identifies the [ItemsSource](AutoSuggestBox.md#api-50a8615da178) dependency property.
+
+<a id="api-2e9000643ab2"></a>
+
+### LookupDelayProperty
+
+```csharp
+public static readonly DependencyProperty LookupDelayProperty
+```
+
+Identifies the [LookupDelay](AutoSuggestBox.md#api-9ba368b000d9) dependency property.
 
 <a id="api-d040817614d8"></a>
 

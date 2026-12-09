@@ -9,7 +9,7 @@
 public class RatingControl : Control
 ```
 
-A Fluent Design star-based rating control. Renders up to [MaxRating](RatingControl.md#api-4d1b9e3d0bdb) star glyphs using Segoe Fluent Icons (U+E734 StarEmpty / U+E735 StarFilled). Authority: WinUI 3 RatingControl_themeresources.xaml + RatingControl.xaml. Brush states: `AccentFillColorDefaultBrush` (set, and while hovering to preview a higher rating, still-set stars at or below the current value), `ControlAltFillColorTertiaryBrush` (the hover-preview stars above the current value), `TextFillColorSecondaryBrush` (unset), `TextFillColorDisabledBrush` (disabled, set stars only - disabled unset stars stay TextFillColorSecondaryBrush).
+A Fluent Design star-based rating control. Renders up to [MaxRating](RatingControl.md#api-4d1b9e3d0bdb) star glyphs using Segoe Fluent Icons (U+E734 StarEmpty / U+E735 StarFilled). Authority: WinUI 3 RatingControl_themeresources.xaml + RatingControl.xaml.
 
 **Base type:** [`Control`](https://learn.microsoft.com/dotnet/api/system.windows.controls.control) (including inherited WPF and .NET members)
 

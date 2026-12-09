@@ -2,9 +2,7 @@
 
 ## Description
 
-DataGrid extends the WPF `DataGrid` to display bound data in rows and columns. It covers the WinUI 3 `TableView` scenarios with WPF names.
-
-Use it for tables that people sort, group, filter, or edit.
+Use `DataGrid` for bound rows and columns that users can sort, group, filter, or edit. It extends WPF's `DataGrid` and covers the WinUI 3 `TableView` scenarios using WPF names.
 
 | Light | Dark |
 | --- | --- |
@@ -61,7 +59,7 @@ view.Filter = item => ((Product)item).InStock;
 ProductsGrid.ItemsSource = view;
 ```
 
-Grouping turns off row virtualization unless `VirtualizingPanel.IsVirtualizingWhenGrouping` is `true`. Set it for a large grouped source.
+The stock Fluence grid sets `VirtualizingPanel.IsVirtualizingWhenGrouping=True`. Keep the grid in a height-constrained viewport and use a virtualization-compatible group template for a large grouped source. An application style that overrides the property to `False` returns to WPF's physical-scrolling fallback.
 
 Row objects that implement `INotifyDataErrorInfo` report validation errors. An invalid cell shows its error message as a tooltip, and a failed commit keeps the editor open.
 

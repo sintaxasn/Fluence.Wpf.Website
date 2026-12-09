@@ -25,6 +25,16 @@ The cost of that numbering is that `default` is not a declared member: it is the
 
 ## Values
 
+<a id="api-44190acbb6e0"></a>
+
+### Fade
+
+```csharp
+Fade = 3
+```
+
+Crossfades the old and new content without translation.
+
 <a id="api-9281828995c5"></a>
 
 ### FromLeft
@@ -44,3 +54,13 @@ FromRight = 2
 ```
 
 The incoming content enters from the right and the outgoing content leaves to the left, the effect WinUI uses when moving forward through a set of peers.
+
+<a id="api-777ac0cb3d97"></a>
+
+### None
+
+```csharp
+None = 4
+```
+
+Replaces the content immediately.

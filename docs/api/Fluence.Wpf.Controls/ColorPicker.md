@@ -11,7 +11,7 @@ public class ColorPicker : Control
 
 A control that lets the user pick a color from a saturation/value spectrum, a hue slider, an optional alpha slider, a current/previous preview swatch row, and a text-entry area with an RGB/HSV representation selector, per-channel inputs, an alpha percentage input, and a hex input, mirroring the WinUI 3 `ColorPicker`. The picker keeps hue, saturation, value, and alpha as its internal source of truth so dragging across the grey axis does not accumulate RGB round-trip drift, the same approach WinUI uses.
 
-**Remarks:** Scope notes: WinUI's `ColorSpectrumShape` (the Ring spectrum), the `ColorSpectrumComponents` permutations, `Orientation`, and the Min/Max channel range properties are deliberately omitted. The spectrum is fixed to saturation on the x axis by value on the y axis at the selected hue, with hue on a horizontal slider serving as the third-dimension color slider. Channel and alpha text inputs commit live on every valid keystroke like WinUI; the hex input commits on Enter or focus loss, a deliberate deviation from WinUI's live hex commit.
+**Remarks:** The default spectrum places saturation on the x axis and value on the y axis. Alternate axis order and live hex publication are opt-in.
 
 **Base type:** [`Control`](https://learn.microsoft.com/dotnet/api/system.windows.controls.control) (including inherited WPF and .NET members)
 
@@ -119,7 +119,17 @@ Gets or sets a value indicating whether the saturation/value spectrum square is 
 public bool IsHexInputVisible { get; set; }
 ```
 
-Gets or sets a value indicating whether the hex text input is shown. The input accepts `#RRGGBB` and `#AARRGGBB` (the leading `#` is optional) and commits on Enter or when keyboard focus leaves the box.
+Gets or sets a value indicating whether the hex text input is shown. The input accepts `#RRGGBB` and `#AARRGGBB` (the leading `#` is optional) and commits on Enter or when keyboard focus leaves the box. Enable [IsLiveHexInputEnabled](ColorPicker.md#api-b23a36df20ea) to publish complete valid values while typing.
+
+<a id="api-b23a36df20ea"></a>
+
+### IsLiveHexInputEnabled
+
+```csharp
+public bool IsLiveHexInputEnabled { get; set; }
+```
+
+Gets or sets whether complete valid hex text changes the color before commit.
 
 <a id="api-46f64e383937"></a>
 
@@ -131,6 +141,66 @@ public bool IsMoreButtonVisible { get; set; }
 
 Gets or sets a value indicating whether the text-entry area collapses behind a More/Less toggle button. When `false` (the default) the text inputs are always visible and no toggle is shown; when `true` the toggle appears and the text-entry area stays collapsed until it is checked, matching WinUI.
 
+<a id="api-a48c926da07d"></a>
+
+### MaximumHue
+
+```csharp
+public double MaximumHue { get; set; }
+```
+
+Gets or sets the upper hue limit in degrees for spectrum and channel interaction.
+
+<a id="api-fa5d58f0a41f"></a>
+
+### MaximumSaturation
+
+```csharp
+public double MaximumSaturation { get; set; }
+```
+
+Gets or sets the upper saturation limit used for picker interaction.
+
+<a id="api-c2730a2d73ce"></a>
+
+### MaximumValue
+
+```csharp
+public double MaximumValue { get; set; }
+```
+
+Gets or sets the upper value limit used for picker interaction.
+
+<a id="api-b123d6ed6217"></a>
+
+### MinimumHue
+
+```csharp
+public double MinimumHue { get; set; }
+```
+
+Gets or sets the lower hue limit in degrees for spectrum and channel interaction.
+
+<a id="api-7c587e8a1af4"></a>
+
+### MinimumSaturation
+
+```csharp
+public double MinimumSaturation { get; set; }
+```
+
+Gets or sets the lower saturation limit used for picker interaction.
+
+<a id="api-3616618ccab2"></a>
+
+### MinimumValue
+
+```csharp
+public double MinimumValue { get; set; }
+```
+
+Gets or sets the lower value limit used for picker interaction.
+
 <a id="api-4edff306ba03"></a>
 
 ### PreviousColor
@@ -140,6 +210,26 @@ public Color? PreviousColor { get; set; }
 ```
 
 Gets or sets the comparison color shown next to the current color in the preview swatch row, or `null` to hide the comparison swatch.
+
+<a id="api-d30c4aed6e89"></a>
+
+### SpectrumAxes
+
+```csharp
+public ColorSpectrumAxes SpectrumAxes { get; set; }
+```
+
+Gets or sets the horizontal and vertical spectrum channel order.
+
+<a id="api-d79e5b9e85f6"></a>
+
+### SpectrumShape
+
+```csharp
+public ColorSpectrumShape SpectrumShape { get; set; }
+```
+
+Gets or sets the spectrum shape. The default is a rectangle.
 
 ## Methods
 
@@ -281,6 +371,16 @@ public static readonly DependencyProperty IsHexInputVisibleProperty
 
 Identifies the [IsHexInputVisible](ColorPicker.md#api-c02ebdc93a4f) dependency property.
 
+<a id="api-496622156415"></a>
+
+### IsLiveHexInputEnabledProperty
+
+```csharp
+public static readonly DependencyProperty IsLiveHexInputEnabledProperty
+```
+
+Identifies the [IsLiveHexInputEnabled](ColorPicker.md#api-b23a36df20ea) dependency property.
+
 <a id="api-3779fcf0bf14"></a>
 
 ### IsMoreButtonVisibleProperty
@@ -290,6 +390,66 @@ public static readonly DependencyProperty IsMoreButtonVisibleProperty
 ```
 
 Identifies the [IsMoreButtonVisible](ColorPicker.md#api-46f64e383937) dependency property.
+
+<a id="api-12d663619a87"></a>
+
+### MaximumHueProperty
+
+```csharp
+public static readonly DependencyProperty MaximumHueProperty
+```
+
+Identifies the [MaximumHue](ColorPicker.md#api-a48c926da07d) dependency property.
+
+<a id="api-74996622689b"></a>
+
+### MaximumSaturationProperty
+
+```csharp
+public static readonly DependencyProperty MaximumSaturationProperty
+```
+
+Identifies the [MaximumSaturation](ColorPicker.md#api-fa5d58f0a41f) dependency property.
+
+<a id="api-675e5ace9dcf"></a>
+
+### MaximumValueProperty
+
+```csharp
+public static readonly DependencyProperty MaximumValueProperty
+```
+
+Identifies the [MaximumValue](ColorPicker.md#api-c2730a2d73ce) dependency property.
+
+<a id="api-a11d829f39b9"></a>
+
+### MinimumHueProperty
+
+```csharp
+public static readonly DependencyProperty MinimumHueProperty
+```
+
+Identifies the [MinimumHue](ColorPicker.md#api-b123d6ed6217) dependency property.
+
+<a id="api-afa279b874f9"></a>
+
+### MinimumSaturationProperty
+
+```csharp
+public static readonly DependencyProperty MinimumSaturationProperty
+```
+
+Identifies the [MinimumSaturation](ColorPicker.md#api-7c587e8a1af4) dependency property.
+
+<a id="api-7fe216da5c83"></a>
+
+### MinimumValueProperty
+
+```csharp
+public static readonly DependencyProperty MinimumValueProperty
+```
+
+Identifies the [MinimumValue](ColorPicker.md#api-3616618ccab2) dependency property.
 
 <a id="api-95ac2bfa9caf"></a>
 
@@ -301,6 +461,28 @@ public static readonly DependencyProperty PreviousColorProperty
 
 Identifies the [PreviousColor](ColorPicker.md#api-4edff306ba03) dependency property.
 
+<a id="api-b571cbe80d81"></a>
+
+### SpectrumAxesProperty
+
+```csharp
+public static readonly DependencyProperty SpectrumAxesProperty
+```
+
+Identifies the [SpectrumAxes](ColorPicker.md#api-d30c4aed6e89) dependency property.
+
+<a id="api-bcbabca986de"></a>
+
+### SpectrumShapeProperty
+
+```csharp
+public static readonly DependencyProperty SpectrumShapeProperty
+```
+
+Identifies the [SpectrumShape](ColorPicker.md#api-d79e5b9e85f6) dependency property.
+
 ## Related types
 
 - [Fluence.Wpf.ColorPickerColorChangedEventArgs](../Fluence.Wpf/ColorPickerColorChangedEventArgs.md)
+- [Fluence.Wpf.ColorSpectrumAxes](../Fluence.Wpf/ColorSpectrumAxes.md)
+- [Fluence.Wpf.ColorSpectrumShape](../Fluence.Wpf/ColorSpectrumShape.md)

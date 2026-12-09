@@ -34,11 +34,12 @@ tree.Items.Add(new Fluence.Wpf.Controls.TreeViewItem { Header = "Workspace" });
 | Property | Default | Purpose |
 | --- | --- | --- |
 | `SelectionMode` | `Single` | Selects single, multiple, or no selection. |
-| `SelectedItems` | Empty collection | Stays the same list instance while the tree updates its contents. In Multiple mode it contains the checked items represented by current containers. |
+| `SelectedItems` | Empty collection | Stays the same list instance while the tree updates its contents. With a data adapter, it includes checked items even before their containers are realized. |
+| `DataSelectionAdapter` | `null` | Supplies the complete hierarchy and persistent check state for data-owned Multiple selection. |
 
 ## State and behavior
 
-In Multiple mode, check a branch to apply the same state to its descendants. Collapsed data-bound descendants receive a pending check or uncheck when WPF creates their containers. Until then, their bound values and `SelectedItems` can still omit the pending state. If a command needs the full checked hierarchy before expansion, keep that state in the data model. [Selection of unrealized descendants](https://github.com/sintaxasn/Fluence.Wpf/blob/main/KNOWN_ISSUES.md#treeview-selection-can-omit-unrealized-descendants)
+In Multiple mode without an adapter, checking a branch applies the state to realized descendants. Collapsed data-bound descendants receive a pending check or uncheck when WPF creates their containers. Until then, their bound values and `SelectedItems` can omit the pending state. For a complete selection before expansion, implement `ITreeViewSelectionAdapter`: return every child in display order, read and persist each item's nullable check state, and raise `StateChanged` after external model changes. Set `DataSelectionAdapter` and bind generated `TreeViewItem.IsSelectionChecked` to that same model state. The adapter lets `SelectedItems` include checked descendants without realizing them. [Selection of unrealized descendants](https://github.com/sintaxasn/Fluence.Wpf/blob/main/KNOWN_ISSUES.md#treeview-selection-can-omit-unrealized-descendants)
 
 ## Events
 
@@ -84,7 +85,7 @@ See the parent control captures above for this part in context.
 
 ## Additional behavior
 
-`TreeView` uses physical scrolling by default. With `SelectionMode="Single"` or `"None"`, set `VirtualizingPanel.IsVirtualizing="True"` to opt in. Set `VirtualizingPanel.VirtualizationMode="Recycling"` to reuse containers. Bind selection and expansion to the data model if they must survive recycling. The shipped Multiple template keeps physical scrolling because checked selection and parent state depend on realized containers. [Multiple-selection virtualization limit](https://github.com/sintaxasn/Fluence.Wpf/blob/main/KNOWN_ISSUES.md#treeview-multiple-selection-can-realize-every-root-item)
+`TreeView` uses physical scrolling by default. Set `VirtualizingPanel.IsVirtualizing="True"` on a height-constrained tree to opt in; use `VirtualizingPanel.VirtualizationMode="Recycling"` to reuse containers. In Multiple mode, also supply `DataSelectionAdapter` so check state survives container recycling and the template enables logical scrolling. Multiple mode without an adapter keeps the physical-scrolling fallback. Bind expansion state to the data model if it must survive recycling. [Multiple-selection virtualization limit](https://github.com/sintaxasn/Fluence.Wpf/blob/main/KNOWN_ISSUES.md#treeview-multiple-selection-can-realize-every-root-item)
 
 ## Reference
 

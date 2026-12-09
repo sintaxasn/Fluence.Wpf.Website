@@ -91,7 +91,7 @@ public void ExpandAllGroups()
 
 Expands every realized group header of this grid that uses the built-in group header. Groups of a grid nested in a cell or the row details are left as they are.
 
-**Remarks:** Grouping turns off row virtualization unless `IsVirtualizingWhenGroupingProperty` is set, so by default every group is realized.
+**Remarks:** The Fluence theme enables `IsVirtualizingWhenGroupingProperty`. Group headers outside the realized range are left as they are.
 
 <a id="api-5cbd64b878b2"></a>
 

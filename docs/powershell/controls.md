@@ -1,6 +1,6 @@
 ﻿# PowerShell controls and dialogs
 
-Choose the interface that gives your script the answer it needs. Images illustrate the type of interface; actual fields and options vary:
+If you need one answer, start with `Get-FluenceInput`. For several named fields with validation, use `Show-FluenceDialog`. The screenshots show example layouts. The fields and options depend on the command and what you pass to it.
 
 | Need | Start with |
 | --- | --- |
@@ -15,11 +15,11 @@ Choose the interface that gives your script the answer it needs. Images illustra
 
 The [input type reference](reference/input-types.md) lists prompt types, values, defaults, and validation behavior. The [result object reference](reference/result-objects.md) explains what commands return.
 
-For examples, use the [dialogs](how-to/dialogs.md), [forms](how-to/forms-and-validation.md), [progress](how-to/progress.md), and [custom window](how-to/windows-from-xaml.md) walkthroughs. The [ControlsTour example](https://github.com/sintaxasn/Fluence.Wpf/blob/main/Fluence.Wpf.PowerShell.Module/examples/06-ControlsTour.ps1) shows the visual surface. Browse the [control catalog](../controls.md) when you need underlying C# controls for a custom window.
+To see what the commands return, run one of the [dialogs](how-to/dialogs.md), [forms](how-to/forms-and-validation.md), [progress](how-to/progress.md), or [custom window](how-to/windows-from-xaml.md) examples. The [ControlsTour example](https://github.com/sintaxasn/Fluence.Wpf/blob/main/Fluence.Wpf.PowerShell.Module/examples/06-ControlsTour.ps1) puts the controls in a window you can open and try. Browse the [control catalog](../controls.md) for the C# controls you can use in your own XAML.
 
 ## Explore the Controls Tour
 
-The [Controls Tour script](https://github.com/sintaxasn/Fluence.Wpf/blob/60a59e29ee7e9fb206003e3759e369f85f704b90/Fluence.Wpf.PowerShell.Module/examples/06-ControlsTour.ps1#L31-L37) opens on Inputs and uses ten category buttons to switch between pages. It demonstrates the controls together with common variations and event handling. The examples are composed in a custom `FluenceWindow`; the prompt commands above remain the shorter choice when their built-in interaction fits your task.
+The [Controls Tour script](https://github.com/sintaxasn/Fluence.Wpf/blob/main/Fluence.Wpf.PowerShell.Module/examples/06-ControlsTour.ps1) opens on Inputs in a custom `FluenceWindow`. Pick one of the thirteen category buttons to switch pages. Each page has two columns, where you can try different settings and see how the controls respond.
 
 | Category | Examples and variations |
 | --- | --- |
@@ -32,11 +32,14 @@ The [Controls Tour script](https://github.com/sintaxasn/Fluence.Wpf/blob/60a59e2
 | Status | Progress states, InfoBar severities, count, dot, and icon badges, and profile pictures. |
 | Surfaces | ContentDialog with Save, Discard, and Cancel actions; TeachingTip; Expander; borders; TitleBar; and FlyoutPresenter. |
 | Layout | DockPanel, StackPanel, separators, SmoothScrollViewer with themed scrollbar, icons, Image, typography, and all four Card styles. |
-| Acrylic | Moving source colors and a solid fallback switch for an in-app acrylic surface. |
+| Acrylic | Default, custom tint, and luminosity surfaces with moving source colors and a solid fallback switch. |
+| Workflows | Workspace details, loading placeholders, a budget range, date and color choices, segmented views, a persistent split pane, a preview carousel, and keyboard-scoped commands. |
+| Editing | Rich text notes, recipient tokens, tab reordering, image cropping, metadata actions, and a finite animated status icon. |
+| Panels | Wrap and staggered layouts, relative positioning, a resizeable preview, and a virtualized uniform grid with 10,000 items. |
 
-Use a prompt command such as `Show-FluenceDialog` when its supported prompts and result object match the interaction you need. Use `Show-FluenceWindow` when you need to arrange controls in your own XAML or create a different interaction with event handlers. The [Windows from XAML guide](how-to/windows-from-xaml.md) explains those patterns.
+`Show-FluenceDialog` is usually enough when the built-in prompts collect the values your script needs. Use `Show-FluenceWindow` to lay out your own controls or handle their events. The [Windows from XAML guide](how-to/windows-from-xaml.md) walks through loading a custom window.
 
-On **Acrylic**, select **Move source colors** to see the backdrop change and **Use solid fallback** to switch it to an opaque fill. The current mode appears beside the sample. The Acrylic captures show the solid fallback selected. [Add in-app acrylic to a custom window](how-to/windows-from-xaml.md#add-an-in-app-acrylic-surface)
+On **Acrylic**, compare the Default, custom tint, and luminosity surfaces. Change the tint and fallback colors or the opacity sliders, select **Move source colors** to change the Default backdrop, and select **Use solid fallback** to compare opaque fills. The mode indicator reports the Default surface. The Acrylic captures below show solid fallback selected. [Add in-app acrylic to a custom window](how-to/windows-from-xaml.md#add-an-in-app-acrylic-surface)
 
 ### Tour appearance by category
 
@@ -110,4 +113,25 @@ Each category has a Light and Dark capture. Expand a category to compare its pag
 
 ![Controls Tour acrylic fallback in Light](../screenshots/powershell-acrylic-light.png)
 ![Controls Tour acrylic fallback in Dark](../screenshots/powershell-acrylic-dark.png)
+</details>
+
+<details>
+<summary>Workflows</summary>
+
+![Controls Tour Workflows page in Light theme](../screenshots/powershell-workflows-light.png)
+![Controls Tour Workflows page in Dark theme](../screenshots/powershell-workflows-dark.png)
+</details>
+
+<details>
+<summary>Editing</summary>
+
+![Controls Tour Editing page in Light theme](../screenshots/powershell-editing-light.png)
+![Controls Tour Editing page in Dark theme](../screenshots/powershell-editing-dark.png)
+</details>
+
+<details>
+<summary>Panels</summary>
+
+![Controls Tour Panels page in Light theme](../screenshots/powershell-panels-light.png)
+![Controls Tour Panels page in Dark theme](../screenshots/powershell-panels-dark.png)
 </details>

@@ -2,9 +2,7 @@
 
 ## Description
 
-Set ItemsLayout to Grid when items read better as tiles that wrap across the list; List keeps one item per row.
-
-Use it for a list of items, switching to a grid when tiles suit the content.
+`ListView` displays one item per row by default. Set `ItemsLayout="Grid"` when you want tiles that wrap across the available width.
 
 | Light | Dark |
 | --- | --- |

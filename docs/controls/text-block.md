@@ -2,9 +2,7 @@
 
 ## Description
 
-Fluence TextBlock presents text using the Fluent typography ramp.
-
-Use it for read-only text that should follow the Fluent typography ramp.
+Use the Fluence `TextBlock` for read-only text that follows the theme's typography sizes.
 
 | Light | Dark |
 | --- | --- |
